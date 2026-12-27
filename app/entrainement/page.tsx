@@ -1,7 +1,14 @@
 import Link from "next/link";
-import { Arrow, Quill, Target } from "@/components/icons";
+import { Arrow, Quill, Scales, Target } from "@/components/icons";
 
 const MODULES = [
+  {
+    href: "/entrainement/type-exam",
+    hue: "green",
+    Icon: Scales,
+    title: "Exercices type examen",
+    text: "Fiches d'arrêt, syllogismes, questions de cours, cas pratiques, dissertations : corrigés par l'IA, avec la réponse attendue.",
+  },
   {
     href: "/entrainement/intro-generale",
     hue: "gold",

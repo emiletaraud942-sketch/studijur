@@ -1,0 +1,1005 @@
+{
+ "conseilHistoire": "Pour la partie 2, ne racontez jamais ce que dit l'extrait : le correcteur le connaît déjà. Repérez le terme ou la formule précis à expliquer, puis mobilisez le cours pour le définir, le resituer dans sa période et l'articuler avec les notions voisines (ce qu'il suppose, ce à quoi il s'oppose, ce qu'il deviendra). Une bonne copie cite les notions exactes du cours (dates, noms, termes techniques) sans jamais reformuler la phrase du texte avec d'autres mots : c'est précisément cette reformulation qui caractérise la paraphrase sanctionnée.",
+ "formules": [
+  {
+   "id": "form-syllogisme",
+   "titre": "Le syllogisme (cas pratique) — les mots qui déclenchent chaque étape",
+   "contenu": "MAJEURE (la règle, toujours générale et abstraite)\n— Formules d'ouverture : « En vertu de l'article… », « Selon l'article…, », « Aux termes de l'article… », « La règle de droit applicable dispose que… », « Il résulte de l'article… que… ».\n— Ce qu'il NE FAUT JAMAIS mettre dans la majeure : un nom de partie, un fait de l'espèce, la date des faits. Si la règle est subordonnée à un acte complémentaire (décret d'application, etc.), ce conditionnement fait partie de la majeure : « …n'est pleinement applicable qu'à compter de… ».\n\nMINEURE (les faits qualifiés juridiquement)\n— Formule d'ouverture quasi obligatoire : « En l'espèce, » ou « Or, en l'espèce, ». C'est le signal qui dit au correcteur « je qualifie maintenant les faits ».\n— On y reprend les faits en les qualifiant avec le VOCABULAIRE de la majeure (pas en répétant l'énoncé mot à mot) : si la majeure parle de « préjudice réparable », la mineure dit « en l'espèce, X a subi un préjudice… », pas « en l'espèce, X est tombé ».\n\nCONCLUSION (la solution)\n— Formules d'ouverture : « Il en résulte que… », « Par conséquent, … », « Dès lors, … », « Il s'ensuit que… ».\n— La conclusion répond strictement à la question posée, sans ajouter un élément qui ne découle pas de majeure + mineure.\n\nPiège le plus fréquent : confondre la question de droit (ce qu'on cherche à savoir, qui ouvre le raisonnement) et la majeure (la règle qui permet d'y répondre). Les deux doivent apparaître séparément."
+  },
+  {
+   "id": "form-fiche-arret",
+   "titre": "La fiche d'arrêt — rubriques et vocabulaire imposés",
+   "contenu": "ORDRE FIXE, toujours le même, jamais de rubrique sautée :\n1. Faits — résumé chronologique et objectif, SANS jugement de valeur. On désigne les parties par leur QUALITÉ PROCÉDURALE (demandeur, défendeur), pas en répétant leur nom à chaque phrase.\n2. Procédure — qui a saisi quelle juridiction, dans quel ordre : 1ère instance → appel → cassation. Vocabulaire à utiliser : « demandeur au pourvoi » (celui qui conteste l'arrêt d'appel) / « défendeur au pourvoi » (celui qui l'a obtenu).\n3. Prétentions et moyens — ce que chaque partie demande + le « moyen » (= l'argument de droit invoqué au soutien du pourvoi). Vérifier si la Cour relève un moyen D'OFFICE, en plus de celui de la partie.\n4. Problème de droit — UNE question synthétique. Ne JAMAIS reprendre les faits de l'espèce dans sa formulation : elle doit pouvoir se poser indépendamment du cas.\n5. Solution — le dispositif exact : cassation (avec ou sans renvoi) ou rejet du pourvoi ; confirmation ou infirmation du jugement/arrêt. Le « chapeau » est la formule de principe placée en tête de certains arrêts.\n\nRègle d'or : on ne critique RIEN dans une fiche d'arrêt — c'est un résumé neutre. L'appréciation personnelle, c'est la note d'arrêt, pas la fiche."
+  },
+  {
+   "id": "form-note-arret",
+   "titre": "La note d'arrêt — l'enchaînement de l'introduction et les 3 interdits",
+   "contenu": "INTRODUCTION, dans cet ordre exact :\n1. Accroche (jamais « de tout temps »)\n2. Fiche d'arrêt condensée en quelques lignes (faits, procédure, moyen)\n3. Annonce du sens de la décision — UNE phrase disant ce que tranche la cour, SANS développer le raisonnement (ça viendra dans le corps)\n4. Intérêt de l'arrêt (revirement, précision inédite, solution controversée en doctrine)\n5. Problématique — reformule le problème de droit en question qui engage un débat\n6. Annonce de plan (impersonnelle : jamais « nous verrons »)\n\nDeux architectures de plan qui reviennent le plus souvent :\n— « Le principe posé par la cour » (I) / « La portée de ce principe » (II)\n— « Les conditions de la solution » (I) / « Les effets de la solution » (II)\n\nLES 3 CHOSES QU'ON NE FAIT JAMAIS :\n1. Critiquer les faits — ils sont donnés, non discutables.\n2. Rejuger l'affaire à sa place (« si j'avais été juge, j'aurais décidé… ») — interdit.\n3. Reprocher à la cour de ne pas avoir statué sur une question qu'elle n'avait pas à trancher — elle répond au moyen qui lui était soumis, pas à tout ce que l'espèce aurait pu soulever.\n\nChaque sous-partie doit CITER un extrait précis des motifs (entre guillemets, ou le § numéroté pour un arrêt post-2019), puis l'expliquer et l'apprécier."
+  },
+  {
+   "id": "form-dissertation",
+   "titre": "La dissertation — les 6 alinéas de l'intro et les règles des titres",
+   "contenu": "INTRODUCTION, 6 alinéas séparés, toujours dans cet ordre :\n1. Accroche (adage, actualité, décision récente, citation — reliée explicitement au sujet dans la phrase suivante)\n2. Contexte (historique et juridique)\n3. Définition des termes (séparer les notions si l'intitulé en recouvre deux)\n4. Intérêt du sujet (le paradoxe/la tension qu'il soulève)\n5. Problématique (une seule question précise)\n6. Annonce de plan — TOUJOURS impersonnelle, modèle exact : « Il conviendra d'étudier… (I), avant d'envisager… (II). » — jamais « nous verrons », jamais « je montrerai ».\n\nRègle d'or : tout ce qui est dans l'intro doit servir dans le développement ; rien dans le développement ne doit surgir sans avoir été annoncé en intro.\n\nTITRES (I, II, A, B) :\n— Affirmatifs, JAMAIS une question\n— Nominaux, SANS verbe conjugué\n— Courts (une ligne max)\n— JAMAIS de « et » ni d'énumération dans un titre\n— I et II doivent être APPARIÉS (ex : « affirmée » / « relativisée », « consacrée » / « limitée »)\n\nCHAPEAU (sous le titre de partie, avant A) : 2-3 phrases, se termine par « …(A), avant d'examiner… (B). »\n\nPAS DE CONCLUSION en dissertation juridique (contrairement à la philo/HGGSP) : le raisonnement s'arrête à la fin du II-B."
+  },
+  {
+   "id": "form-commentaire",
+   "titre": "Le commentaire de texte — ne jamais paraphraser",
+   "contenu": "Ce n'est NI une paraphrase (redire le texte autrement) NI une dissertation déguisée (réciter le cours sur le thème). C'est : EXPLIQUER puis APPRÉCIER.\n\nLe réflexe anti-paraphrase : toujours CITER (entre guillemets, avec le numéro de ligne) avant d'expliquer.\n— Paraphrase (à éviter) : « Le texte dit que le pouvoir vient du peuple. »\n— Commentaire (correct) : « En affirmant que le pouvoir « vient du peuple » (l. 3), l'auteur reprend, sans le nommer, le principe de souveraineté populaire. »\n\nChoix du plan :\n— LINÉAIRE (suit l'ordre du texte) : pour un discours, un texte chronologique.\n— THÉMATIQUE (regroupe par thème) : pour un texte doctrinal, une décision de justice.\n\nIntroduction du commentaire (7 étapes) : accroche → situer le texte → présentation (auteur, nature, date, source) → définitions des notions → intérêt du texte → problématique → annonce de plan.\n\nMême architecture que la dissertation (I/A/B, II/A/B, chapeaux, transitions) et PAS de conclusion non plus."
+  },
+  {
+   "id": "form-plan-general",
+   "titre": "Règles transversales à tous les exercices rédigés",
+   "contenu": "— Plan toujours BINAIRE : 2 parties, 2 sous-parties chacune, ÉQUILIBRÉES. Jamais 3 parties.\n— Jamais de plan thèse/antithèse pur : chaque partie doit DÉMONTRER quelque chose, pas seulement s'opposer à l'autre.\n— Transition entre A et B : une phrase suffit.\n— Transition entre I et II : un vrai paragraphe — bilan de ce qui vient d'être démontré, puis annonce du basculement (jamais un simple « Cependant » isolé).\n— Vérifier systématiquement les dates avant de rédiger : l'anachronisme (attribuer à un texte un événement postérieur à sa rédaction) est l'erreur la plus sanctionnée en histoire du droit et en commentaire.\n— Un plan qui reprend les cas/arguments du texte un par un, dans l'ordre du texte, n'est qu'une paraphrase déguisée en plan : chaque partie doit défendre une IDÉE, pas résumer un passage."
+  }
+ ],
+ "exercices": [
+  {
+   "id": "intro-fa-1",
+   "matiere": "intro-droit",
+   "type": "Fiche d'arrêt",
+   "categorie": "Fiche d'arrêt · Facile",
+   "question": "Faites la fiche d'arrêt de la décision suivante (5 points).\n\nCour d'appel de Thouville, 2e chambre civile, 14 mars 2023 (arrêt fictif). M. Berthier prétend avoir prêté 1 800 euros en espèces à son voisin, M. Castan, sans rédiger aucun écrit. Six mois plus tard, M. Castan refuse de rembourser et conteste l'existence même du prêt. M. Berthier l'assigne devant le tribunal judiciaire en paiement de la somme, en produisant seulement deux messages téléphoniques dans lesquels M. Castan évoquait « l'argent que tu m'as avancé ». Le tribunal judiciaire déboute M. Berthier de sa demande, au motif que l'existence d'un prêt de plus de 1 500 euros ne peut être prouvée que par un écrit et que les messages produits ne constituent pas un écrit probatoire suffisant. M. Berthier interjette appel, soutenant que ces messages constituent un commencement de preuve par écrit qui, combiné à des éléments complémentaires, rend la preuve du prêt recevable. La cour d'appel de Thouville infirme le jugement : elle retient que les messages, émanant du débiteur lui-même et rendant vraisemblable l'existence du prêt, constituent un commencement de preuve par écrit au sens de l'article 1361 du Code civil, et que ce commencement, corroboré par l'absence de toute autre explication plausible de M. Castan sur l'origine des fonds reçus, suffit à établir l'existence du prêt. Elle condamne M. Castan à rembourser la somme de 1 800 euros.",
+   "reponse": "**Faits :** M. Berthier affirme avoir prêté 1 800 euros en espèces à M. Castan, sans écrit. M. Castan conteste l'existence du prêt. M. Berthier ne dispose que de deux messages téléphoniques de M. Castan évoquant « l'argent que tu m'as avancé ».\n\n**Procédure :** Le tribunal judiciaire déboute M. Berthier en première instance, faute de preuve écrite suffisante d'un acte juridique de plus de 1 500 euros. M. Berthier interjette appel devant la cour d'appel de Thouville, qui infirme le jugement.\n\n**Problème de droit :** L'existence d'un prêt de plus de 1 500 euros, acte juridique, peut-elle être prouvée en l'absence d'écrit, au moyen d'un commencement de preuve par écrit complété par d'autres éléments ?\n\n**Solution :** La cour d'appel infirme le jugement et fait droit à la demande de M. Berthier. Attendu de principe attendu : un prêt, acte juridique dont le montant excède 1 500 euros, doit en principe être prouvé par écrit (art. 1359 C. civ.) ; toutefois, un commencement de preuve par écrit émanant de celui contre qui la demande est formée, rendant vraisemblable le fait allégué (art. 1361 C. civ.), complété par des éléments extrinsèques, suffit à rapporter cette preuve.\n\n**Barème :** /5 — faits : 1 pt ; procédure : 1 pt ; problème de droit : 1,5 pt ; solution et attendu de principe : 1,5 pt (répartition indicative)"
+  },
+  {
+   "id": "intro-fa-2",
+   "matiere": "intro-droit",
+   "type": "Fiche d'arrêt",
+   "categorie": "Fiche d'arrêt · Facile",
+   "question": "Faites la fiche d'arrêt de la décision suivante (5 points).\n\nTribunal judiciaire de Vernoncourt, jugement du 9 janvier 2024 (arrêt fictif). Mme Allard et M. Perrotin se sont accordés oralement, lors d'un dîner, sur la vente d'une tondeuse à gazon pour 400 euros, livrée et payée le jour même, sans qu'aucun écrit ne soit rédigé. Un an plus tard, la tondeuse tombe en panne ; Mme Allard découvre qu'elle était en réalité défectueuse dès la vente et assigne M. Perrotin en garantie des vices cachés. M. Perrotin soutient qu'aucun contrat de vente ne saurait être invoqué puisqu'aucun écrit n'a jamais été signé entre les parties, et qu'en l'absence d'un tel « instrumentum », l'opération ne peut produire aucun effet juridique. Le tribunal judiciaire rejette cette argumentation : il retient que l'accord de volontés sur la chose et sur le prix, intervenu lors du dîner, a suffi à former le contrat de vente dès cet instant, l'écrit n'étant que le moyen d'en rapporter la preuve et non une condition de son existence, sauf disposition légale contraire inapplicable en l'espèce. Le tribunal fait droit à la demande de Mme Allard sur le fondement de la garantie des vices cachés.",
+   "reponse": "**Faits :** Mme Allard et M. Perrotin concluent oralement une vente de tondeuse à gazon pour 400 euros, livrée et payée sur-le-champ, sans écrit. La tondeuse se révèle défectueuse un an plus tard.\n\n**Procédure :** Mme Allard assigne M. Perrotin devant le tribunal judiciaire de Vernoncourt en garantie des vices cachés ; M. Perrotin conteste l'existence même du contrat faute d'écrit.\n\n**Problème de droit :** Un contrat de vente conclu oralement, sans instrumentum, peut-il exister et produire des effets de droit, alors même qu'aucun écrit ne le constate ?\n\n**Solution :** Le tribunal fait droit à la demande de Mme Allard. Attendu de principe attendu : le contrat (negotium) se forme par le seul accord des volontés sur la chose et sur le prix ; l'écrit (instrumentum) n'en est que la preuve, non une condition d'existence, sauf lorsque la loi exige un écrit à peine de nullité, ce qui n'est pas le cas de la vente de meubles.\n\n**Barème :** /5 — faits : 1 pt ; procédure : 1 pt ; problème de droit : 1,5 pt ; solution et attendu de principe : 1,5 pt (répartition indicative)"
+  },
+  {
+   "id": "intro-fa-3",
+   "matiere": "intro-droit",
+   "type": "Fiche d'arrêt",
+   "categorie": "Fiche d'arrêt · Moyen",
+   "question": "Faites la fiche d'arrêt de la décision suivante (5 points).\n\nCour d'appel de Riomville, chambre sociale, 2 mai 2022 (arrêt fictif). Mme Soubise, salariée d'une entreprise de transport, est sanctionnée par son employeur pour avoir publié, sur son compte personnel de réseau social accessible uniquement à ses proches, une photographie critiquant vivement la nouvelle organisation des plannings de l'entreprise. Le règlement intérieur de l'entreprise interdit « toute critique publique de l'employeur, y compris sur les réseaux sociaux ». Mme Soubise conteste son licenciement devant le conseil de prud'hommes, qui le juge fondé en se bornant à constater que la publication entrait dans les prévisions du règlement intérieur. Mme Soubise fait appel, soutenant que le licenciement constitue une ingérence disproportionnée dans sa liberté d'expression. La cour d'appel infirme le jugement : elle relève que si la clause du règlement intérieur poursuit un but légitime (la préservation de l'image de l'entreprise), son application à ce cas précis constitue une ingérence disproportionnée dans la liberté d'expression de la salariée, dès lors que la publication, à diffusion restreinte, ne visait pas le public et ne causait aucun trouble avéré au fonctionnement de l'entreprise. Elle juge le licenciement sans cause réelle et sérieuse.",
+   "reponse": "**Faits :** Mme Soubise publie, sur un compte à diffusion restreinte, une critique des plannings de son employeur. Elle est licenciée sur le fondement d'une clause du règlement intérieur interdisant toute critique publique sur les réseaux sociaux.\n\n**Procédure :** Le conseil de prud'hommes juge le licenciement fondé. Mme Soubise interjette appel devant la cour d'appel de Riomville, qui infirme le jugement.\n\n**Problème de droit :** L'application d'une clause de règlement intérieur restreignant la liberté d'expression d'un salarié doit-elle être examinée au regard de sa seule conformité générale à cette liberté, ou aussi au regard des circonstances concrètes de l'espèce ?\n\n**Solution :** La cour d'appel juge le licenciement sans cause réelle et sérieuse. Attendu de principe attendu : une ingérence dans l'exercice de la liberté d'expression doit être prévue par un texte, poursuivre un but légitime et rester proportionnée ; il appartient au juge d'apprécier concrètement, au regard des circonstances de l'espèce (diffusion restreinte, absence de trouble avéré), si l'application de la clause à ce cas précis ne porte pas une atteinte disproportionnée à cette liberté.\n\n**Barème :** /5 — faits : 1 pt ; procédure : 1 pt ; problème de droit : 1,5 pt ; solution et attendu de principe : 1,5 pt (répartition indicative)"
+  },
+  {
+   "id": "intro-fa-4",
+   "matiere": "intro-droit",
+   "type": "Fiche d'arrêt",
+   "categorie": "Fiche d'arrêt · Moyen",
+   "question": "Faites la fiche d'arrêt de la décision suivante (5 points).\n\nConseil d'État, 3e et 8e chambres réunies, 11 octobre 2021 (arrêt fictif). Une société d'importation de jouets conteste devant le tribunal administratif une taxe spéciale, instaurée par une loi de 2019, frappant plus lourdement les jouets importés que les jouets fabriqués sur le territoire national, au motif que cette différence de traitement serait contraire à un accord commercial international ratifié par la France et publié au Journal officiel antérieurement à la loi de 2019. L'administration fiscale soutient que la loi, postérieure au traité, doit prévaloir, et qu'il n'appartient pas au juge administratif de se prononcer sur la compatibilité d'une loi avec un traité. Le tribunal administratif rejette cette fin de non-recevoir et écarte l'application de la taxe à la société requérante, estimant la différence de traitement contraire à l'accord international. Sur appel du ministre, la cour administrative d'appel confirme. Le Conseil d'État, saisi d'un pourvoi, rejette celui-ci : il juge qu'il appartient à tout juge, y compris administratif, de vérifier la compatibilité d'une loi, même postérieure, avec un traité international régulièrement ratifié et publié, et d'écarter son application au litige dont il est saisi en cas de contrariété, sans pour autant annuler ni abroger la loi elle-même.",
+   "reponse": "**Faits :** Une société conteste une taxe instaurée par une loi de 2019, frappant plus lourdement les jouets importés, au motif de sa contrariété à un accord commercial international ratifié et publié antérieurement.\n\n**Procédure :** Le tribunal administratif, puis la cour administrative d'appel, écartent l'application de la taxe. Le ministre forme un pourvoi devant le Conseil d'État, qui le rejette.\n\n**Problème de droit :** Le juge administratif peut-il écarter l'application d'une loi, même postérieure à un traité international, lorsqu'il la juge contraire à celui-ci ?\n\n**Solution :** Le Conseil d'État rejette le pourvoi. Attendu de principe attendu : il appartient à tout juge, saisi d'un litige, de vérifier la compatibilité d'une loi, fût-elle postérieure, avec un traité international régulièrement ratifié et publié (art. 55 de la Constitution), et d'en écarter l'application dans le litige en cas de contrariété — sans que cette mise à l'écart emporte annulation ni abrogation de la loi, qui demeure en vigueur.\n\n**Barème :** /5 — faits : 1 pt ; procédure : 1 pt ; problème de droit : 1,5 pt ; solution et attendu de principe : 1,5 pt (répartition indicative)"
+  },
+  {
+   "id": "intro-fa-5",
+   "matiere": "intro-droit",
+   "type": "Fiche d'arrêt",
+   "categorie": "Fiche d'arrêt · Difficile",
+   "question": "Faites la fiche d'arrêt de la décision suivante (5 points).\n\nCour de cassation, 3e chambre civile, 5 septembre 2024 (arrêt fictif). En 2012, les époux Garnault concluent un contrat de bail commercial de neuf ans pour l'exploitation d'une boulangerie, prévoyant un loyer librement fixé et renvoyant, pour les modalités de révision triennale, au mécanisme légal alors en vigueur. En 2021, une loi nouvelle modifie substantiellement l'indice légal de révision des loyers commerciaux, sans comporter aucune disposition transitoire, et précise en outre, dans son article 3, qu'elle « ne remet pas en cause la validité des baux conclus avant son entrée en vigueur ». En 2023, à l'occasion d'une révision triennale du loyer, le bailleur réclame l'application du nouvel indice ; les preneurs s'y opposent, invoquant la survie de la loi ancienne et soutenant que le contrat demeure régi, pour l'ensemble de ses effets, par la loi en vigueur lors de sa conclusion en 2012. La cour d'appel fait droit à la demande des preneurs et refuse l'application du nouvel indice. Le bailleur forme un pourvoi. La Cour de cassation casse l'arrêt : elle retient que si les effets voulus par les parties lors de la conclusion du bail demeurent régis par la loi ancienne, le mode de calcul de la révision triennale du loyer, dès lors qu'il résulte de la seule loi et non d'une stipulation contractuelle autonome, constitue un effet légal du contrat qui, comme toute situation juridique en cours, doit être immédiatement saisi par la loi nouvelle à compter de son entrée en vigueur, sans qu'il soit besoin d'une disposition transitoire expresse en ce sens — la précision de l'article 3 de la loi de 2021 ne concernant, quant à elle, que la validité du bail lui-même, non ses effets futurs.",
+   "reponse": "**Faits :** Les époux Garnault concluent en 2012 un bail commercial de neuf ans renvoyant, pour la révision triennale du loyer, au mécanisme légal alors en vigueur. Une loi de 2021 modifie cet indice légal, sans disposition transitoire, en précisant seulement qu'elle ne remet pas en cause la validité des baux antérieurs.\n\n**Procédure :** À l'occasion d'une révision triennale en 2023, le bailleur réclame l'application du nouvel indice ; la cour d'appel refuse, retenant la survie de la loi ancienne. Le bailleur forme un pourvoi en cassation, qui aboutit à la cassation de l'arrêt.\n\n**Problème de droit :** Le mode de calcul légal de la révision triennale du loyer d'un bail commercial conclu avant l'entrée en vigueur d'une loi nouvelle doit-il suivre la survie de la loi ancienne applicable aux effets voulus par les parties, ou l'application immédiate réservée aux effets légaux du contrat ?\n\n**Solution :** La Cour de cassation casse l'arrêt et fait prévaloir l'application immédiate du nouvel indice. Attendu de principe attendu : si les effets voulus par les parties lors de la conclusion du contrat demeurent régis par la loi en vigueur à cette date (survie de la loi ancienne), les effets que la loi attache elle-même au contrat, indépendamment de la volonté des parties, constituent des effets légaux qui, comme toute situation juridique en cours, sont immédiatement saisis par la loi nouvelle dès son entrée en vigueur — la mention, par la loi nouvelle, de l'absence de remise en cause de la validité des baux antérieurs, étant sans incidence sur le sort de leurs effets futurs.\n\n**Barème :** /5 — faits : 1 pt ; procédure : 1 pt ; problème de droit : 1,5 pt ; solution et attendu de principe : 1,5 pt (répartition indicative)"
+  },
+  {
+   "id": "intro-qc-1",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Pourquoi est-il difficile de définir le droit, et quelle définition retenir ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Le paradoxe est que le droit se pratique quotidiennement sans qu'aucune définition ne fasse consensus (Kant). La difficulté vient de ce qu'il faut écarter des notions voisines sans les confondre : le droit n'est pas la loi (lex n'est qu'une source), ni la justice (jus/justitia : il existe des lois injustes), ni la morale ou la religion, qui organisent aussi la société sans être du droit (panjurisme nuancé par Carbonnier, notion de non-droit). Deux critères permettent de le cerner : la contrainte et la justiciabilité. La définition retenue : le droit est un ordre, un ensemble organisé et hiérarchisé de règles de conduite, socialement édictées et sanctionnées."
+  },
+  {
+   "id": "intro-qc-2",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Distinguez le positivisme et le jusnaturalisme, et situez ces deux courants dans le débat sur les rapports entre droit et morale. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Lorsque le droit n'est pas moral se pose la question de la désobéissance (illustrée par le mythe d'Antigone). Le positivisme est attaché à l'application de la norme positive telle qu'elle est édictée, indépendamment de sa conformité à une morale supérieure. Le jusnaturalisme, à l'inverse, défend l'existence d'un droit naturel supérieur au droit positif, auquel celui-ci ne pourrait déroger. Ces deux courants s'opposent sur la légitimité de désobéir à une règle de droit jugée immorale."
+  },
+  {
+   "id": "intro-qc-3",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Présentez le principe de laïcité posé par la loi du 9 décembre 1905, et la distinction entre liberté de conscience et liberté de manifestation. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "La loi du 9 décembre 1905 organise la séparation des Églises et de l'État : elle garantit le libre exercice des cultes, sous réserve de l'ordre public, et l'État ne subventionne aucun culte. L'État n'est pas athée mais neutre : il ne peut ni imposer ni interdire une religion. La liberté de conscience (croire ou ne pas croire) est absolue ; seule la liberté de manifester sa religion est relative et peut être limitée par l'ordre public, sous réserve d'un contrôle de proportionnalité à triple critère : nécessaire, adaptée, proportionnée."
+  },
+  {
+   "id": "intro-qc-4",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Quels sont les trois principaux caractères de la règle de droit, et en quoi le caractère de contrainte étatique n'est-il pas absolu ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "La règle de droit est générale et abstraite (elle vise des catégories, jamais des personnes nommées, art. 6 DDHC 1789), permanente et obligatoire (elle peut être abrogée, y compris tacitement, mais ne tombe pas en désuétude), et sanctionnée par la contrainte étatique (exécution forcée, nullité, réparation, punition). Ce dernier critère, bien que dominant, n'est pas exclusif : trois contre-exemples le nuancent — le droit international (peu de gendarme mondial), les obligations naturelles (exécutées sans contrainte possible) et le soft law (sans sanction directe mais tenu pour du droit)."
+  },
+  {
+   "id": "intro-qc-5",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Présentez la pyramide de Kelsen et la grille de Delmas-Marty permettant d'identifier un ordre juridique. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Kelsen représente l'ordre juridique comme une pyramide posée sur sa pointe : chaque norme tire sa validité de sa conformité à la norme supérieure, d'où trois contrôles de conformité descendante (constitutionnalité, conventionnalité, légalité). Une règle est valide si elle est conforme à la norme supérieure et si elle est effective. La grille de Delmas-Marty permet de reconnaître un ordre juridique au-delà du seul État : elle exige un groupe social identifiable, un intérêt commun, une structure unitaire et trois pouvoirs (produire, appliquer, faire respecter le droit) — ce qui explique le pluralisme juridique (ordre international, européen, religieux, sportif)."
+  },
+  {
+   "id": "intro-qc-6",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Présentez les quatre grandes familles de droit distinguées par la doctrine dans l'espace. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Le droit civil, droit rationnel symbolisé par le Code civil, commandé par la loi, en Europe continentale et en Amérique latine. La common law, droit pragmatique symbolisé par le précédent, commandée par l'action en justice, en Angleterre et dans le Commonwealth — mais elle comprend aussi une part importante de loi écrite. Le droit musulman, droit révélé symbolisé par la charia, fondé sur le Coran et la Sunna. Les droits traditionnels, droit ancestral symbolisé par la coutume, commandés par la tradition du groupe, en Afrique et en Océanie. Ces familles ne sont pas cloisonnées : des démarches de rapprochement existent, notamment au sein de l'Union européenne."
+  },
+  {
+   "id": "intro-qc-7",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Distinguez le negotium et l'instrumentum d'un acte juridique. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "L'acte juridique est une manifestation de volonté destinée à produire des effets de droit. Le negotium est l'acte comme opération intellectuelle : l'accord de volontés lui-même. L'instrumentum est l'acte comme écrit qui le constate, le support matériel. L'instrumentum n'est que la preuve du negotium : un contrat peut exister sans écrit, sauf lorsque la loi exige un écrit à peine de nullité. Confondre les deux conduit à l'erreur de croire qu'un accord verbal ne serait pas un vrai contrat."
+  },
+  {
+   "id": "intro-qc-8",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Présentez la summa divisio du droit privé et du droit public, et les trois critères permettant d'en tracer la frontière. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Le droit privé régit les rapports entre personnes privées ; le droit public régit l'organisation de l'État et ses rapports avec les particuliers. Cette distinction commande la compétence juridictionnelle (loi des 16 et 24 août 1790), fondée notamment sur l'arrêt Blanco (TC, 8 février 1873). Trois critères permettent d'en apprécier la frontière, aujourd'hui brouillée par des matières mixtes (droit pénal, droit du travail) : le critère organique (qui agit, personne publique ou privée ?), le critère matériel (quelle est la nature de l'activité, service public ou gestion privée ?) et le critère finaliste (quel but est poursuivi, intérêt général ou intérêts privés ?)."
+  },
+  {
+   "id": "intro-qc-9",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Présentez la classification des droits subjectifs selon leur source, et la conséquence de cette classification en matière de preuve. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Les droits subjectifs se classent selon leur source : l'acte juridique est une manifestation de volonté destinée à produire des effets de droit (contrat, testament) ; le fait juridique est un événement, volontaire ou non, auquel la loi attache des effets de droit sans qu'ils aient été recherchés (accident, naissance). Conséquence pratique : l'acte juridique portant sur une somme supérieure à 1 500 euros doit en principe être prouvé par écrit (art. 1359 C. civ.), les parties ayant pu se ménager une preuve ; le fait juridique se prouve par tout moyen (témoignages, présomptions), puisque personne ne prévoit un événement non voulu."
+  },
+  {
+   "id": "intro-qc-10",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Comment le bloc de constitutionnalité s'est-il constitué, et que contient-il ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "À l'origine, en 1958, le contrôle de constitutionnalité ne portait que sur le texte même de la Constitution. La décision Liberté d'association du 16 juillet 1971 reconnaît valeur contraignante au préambule de la Constitution, qui renvoie à la DDHC de 1789 et au préambule de 1946, et crée ainsi le bloc de constitutionnalité, complété par les principes fondamentaux reconnus par les lois de la République (PFRLR) puis, depuis le 1er mars 2005, par la Charte de l'environnement. Ce bloc porte des principes concrets (non-discrimination, dignité humaine, liberté du mariage) invocables notamment par la voie de la QPC."
+  },
+  {
+   "id": "intro-qc-11",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Le contrôle de conventionnalité a-t-il mis du temps à s'imposer en France, et en quoi se distingue-t-il structurellement du contrôle de constitutionnalité ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "L'article 55 pose, dès 1958, la supériorité des traités sur la loi, mais le Conseil constitutionnel refuse d'exercer ce contrôle par sa décision du 15 janvier 1975, le jugeant relatif et contingent. La Cour de cassation l'accepte dès 1975 (Jacques Vabre), le Conseil d'État seulement en 1989 (Nicolo), après quatorze ans de théorie de la loi-écran. Ce contrôle de conventionnalité est diffus (exercé par tout juge) et ne fait qu'écarter la loi contraire pour le litige en cours, sans l'abroger : elle reste en vigueur et peut être appliquée ailleurs. Le contrôle de constitutionnalité, au contraire, est concentré (réservé au Conseil constitutionnel) et, en QPC, abroge la disposition pour tous."
+  },
+  {
+   "id": "intro-qc-12",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "La jurisprudence est-elle une source du droit en France ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "En théorie, la jurisprudence est une source refusée : elle n'apparaît pas dans la pyramide de Kelsen, l'article 5 du Code civil interdit les arrêts de règlement, et l'article 1355 limite l'autorité d'une décision aux seules parties. Mais l'article 4 interdit au juge le déni de justice, ce qui l'oblige de fait à créer du droit face au silence de la loi. En pratique, elle est une source bien réelle : le législateur intervient pour la renverser (arrêt Perruche suivi de la loi du 4 mars 2002, censurée par la CEDH ; arrêt Desmares suivi de la loi Badinter de 1985), preuve qu'elle a une autorité de persuasion et de fait, sans avoir la force obligatoire de la loi."
+  },
+  {
+   "id": "intro-qc-13",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Distinguez le contrôle a priori et la question prioritaire de constitutionnalité (QPC). (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Le contrôle a priori (art. 61) s'exerce avant la promulgation de la loi ; réservé en 1958 au Président de la République, au Premier ministre et aux présidents des assemblées, il a été ouvert par la révision du 29 octobre 1974 à 60 députés ou 60 sénateurs. La QPC (art. 61-1), issue de la révision du 23 juillet 2008 et entrée en vigueur le 1er mars 2010, ouvre une voie a posteriori à tout justiciable, à l'occasion d'un procès ; elle franchit un double filtre (juge du fond, puis Cour de cassation ou Conseil d'État) sous trois conditions de renvoi. Les décisions du Conseil, insusceptibles de recours (art. 62), ont pour effet, en QPC, d'abroger la disposition censurée, avec une modulation possible dans le temps."
+  },
+  {
+   "id": "intro-qc-14",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Comment une loi française entre-t-elle en vigueur, et comment distingue-t-on la non-rétroactivité et l'application immédiate de la loi nouvelle ? (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Selon l'article 1er du Code civil, une loi entre en vigueur à la date fixée par le législateur ou, à défaut, le lendemain de sa publication au Journal officiel (immédiatement en cas d'urgence). L'article 2 du Code civil pose ensuite deux règles distinctes : la non-rétroactivité, qui interdit à la loi nouvelle de ressaisir le passé (les situations déjà définitivement réalisées restent régies par la loi ancienne), et l'application immédiate, qui est au contraire le principe pour l'avenir : la loi nouvelle saisit les situations en cours, non encore définitivement réalisées (Cass., ch. mixte, 13 mars 1981)."
+  },
+  {
+   "id": "intro-qc-15",
+   "matiere": "intro-droit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Présentez la grille de Roubier et son application à la matière de la prescription. (/5 (question de cours notée sur 5 dans l'épreuve))",
+   "reponse": "Le doyen Roubier raisonne sur des situations juridiques plutôt que sur la notion fuyante de « droits acquis ». La situation accomplie reste régie par la loi ancienne (non-rétroactivité) ; la situation en cours est saisie par la loi nouvelle pour ses effets futurs (application immédiate) ; pour le contrat, l'effet voulu par les parties survit à la loi en vigueur lors de sa conclusion, tandis que l'effet légal suit la loi nouvelle. Cette grille s'applique au temps lui-même en matière de prescription : selon l'article 2222 du Code civil, la loi qui allonge un délai de prescription est sans effet sur une prescription déjà acquise (situation accomplie), mais saisit le délai encore en cours ; la loi qui réduit le délai le fait courir à compter de son entrée en vigueur, sans excéder la durée prévue par la loi ancienne."
+  },
+  {
+   "id": "intro-syl-1",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Facile",
+   "question": "Un magazine publie, sans son accord, une photographie prise au domicile de Mme Lantier, montrant l'intérieur de son salon. Mme Lantier n'avait donné aucune autorisation de publication et considère que sa vie privée a été violée.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** L'article 9 du Code civil dispose que chacun a droit au respect de sa vie privée et que les juges peuvent, sans préjudice de la réparation du dommage subi, prescrire toutes mesures propres à empêcher ou faire cesser une atteinte à l'intimité de la vie privée.\n\n**Mineure :** La publication, sans autorisation, d'une photographie prise à l'intérieur du domicile de Mme Lantier constitue une divulgation d'éléments relevant de sa sphère privée, à laquelle elle n'a pas consenti.\n\n**Conclusion :** Mme Lantier est fondée à obtenir réparation de son préjudice et à demander la cessation de la diffusion de cette photographie, sur le fondement de l'article 9 du Code civil."
+  },
+  {
+   "id": "intro-syl-2",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Facile",
+   "question": "M. Dufraisse a prêté 2 000 euros à son cousin sans rédiger aucun écrit. Le cousin refuse aujourd'hui de rembourser et conteste l'existence du prêt. M. Dufraisse ne détient aucun document relatif à cette opération.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** L'article 1359 du Code civil exige que tout acte juridique portant sur une somme supérieure à 1 500 euros soit prouvé par écrit.\n\n**Mineure :** Le prêt de 2 000 euros consenti par M. Dufraisse à son cousin est un acte juridique d'un montant supérieur à 1 500 euros, et aucun écrit n'a été rédigé pour le constater.\n\n**Conclusion :** En l'absence d'écrit et de tempérament applicable (commencement de preuve par écrit ou impossibilité morale de se procurer un écrit), M. Dufraisse ne pourra pas, en principe, rapporter la preuve de ce prêt devant le juge."
+  },
+  {
+   "id": "intro-syl-3",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Moyen",
+   "question": "M. Vasseur voit son voisin, M. Ribot, tomber dans une rivière en crue et se noyer progressivement sous ses yeux, sans qu'aucun danger particulier ne menace celui qui porterait secours. M. Vasseur, qui savait nager, ne fait rien et s'éloigne.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** L'article 223-6 du Code pénal réprime le fait de s'abstenir volontairement de porter à une personne en péril l'assistance que, sans risque pour soi ou pour les tiers, on pouvait lui prêter, soit par son action personnelle, soit en provoquant un secours.\n\n**Mineure :** M. Vasseur a sciemment choisi de ne porter aucun secours à M. Ribot, en train de se noyer sous ses yeux, alors qu'il savait nager et qu'aucun risque particulier ne s'opposait à une intervention ou à l'appel des secours.\n\n**Conclusion :** M. Vasseur a commis le délit de non-assistance à personne en danger et engage sa responsabilité pénale sur le fondement de l'article 223-6 du Code pénal."
+  },
+  {
+   "id": "intro-syl-4",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Moyen",
+   "question": "Un maire interdit par arrêté, dans sa commune, la tenue d'un spectacle de « lancer de nains » organisé dans une salle des fêtes municipale, au motif que cette attraction porte atteinte à la dignité de la personne humaine, alors même que la personne concernée avait donné son consentement et qu'aucun trouble à la sécurité ou à la tranquillité n'était à craindre.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** La police administrative peut interdire une activité portant atteinte à l'ordre public, lequel repose sur la sécurité, la tranquillité, la salubrité et, depuis l'arrêt Commune de Morsang-sur-Orge (CE, Ass., 27 octobre 1995), le respect de la dignité de la personne humaine, sans que le consentement de l'intéressé ne puisse y faire obstacle.\n\n**Mineure :** Le spectacle de « lancer de nains » porte, par sa nature même, atteinte à la dignité de la personne humaine, indépendamment du consentement donné par la personne qui s'y prête et de l'absence de trouble à la sécurité ou à la tranquillité.\n\n**Conclusion :** Le maire pouvait légalement interdire ce spectacle sur le fondement de ses pouvoirs de police administrative, la dignité humaine constituant une composante autonome de l'ordre public."
+  },
+  {
+   "id": "intro-syl-5",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Difficile",
+   "question": "Une société importatrice conteste devant le juge judiciaire l'application d'une taxe instaurée par une loi française de 2020, qu'elle estime contraire à un traité international ratifié et publié en 2015. Le juge saisi constate effectivement une contrariété entre la loi de 2020 et le traité de 2015.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** En application de l'article 55 de la Constitution et de la jurisprudence Jacques Vabre (Cass., ch. mixte, 24 mai 1975), tout juge saisi d'un litige doit écarter l'application d'une loi, même postérieure, lorsqu'elle est contraire à un traité international régulièrement ratifié et publié, sans pour autant l'annuler ni l'abroger.\n\n**Mineure :** La loi de 2020 instaurant la taxe contestée est contraire au traité international de 2015, ratifié et publié antérieurement à cette loi.\n\n**Conclusion :** Le juge doit écarter l'application de la loi de 2020 dans ce litige et dispenser la société requérante du paiement de la taxe, la loi demeurant toutefois en vigueur et pouvant être appliquée dans un autre litige où la contrariété ne serait pas soulevée ou retenue."
+  },
+  {
+   "id": "intro-syl-6",
+   "matiere": "intro-droit",
+   "type": "Syllogisme",
+   "categorie": "Syllogisme · Difficile",
+   "question": "Une créancière n'a engagé aucune action pour recouvrer une créance de droit commun née en 2016. En 2023, une loi nouvelle allonge de cinq à huit ans le délai de prescription applicable à cette catégorie de créances, sans disposition transitoire particulière.\n\nRédigez le syllogisme juridique : majeure, mineure, conclusion (/5).",
+   "reponse": "**Majeure :** Selon l'article 2222 du Code civil, la loi qui allonge un délai de prescription est sans effet sur une prescription déjà acquise, mais saisit le délai de prescription encore en cours à la date de son entrée en vigueur.\n\n**Mineure :** Le délai de prescription de cinq ans applicable à la créance née en 2016 était déjà acquis en 2021, soit avant l'entrée en vigueur de la loi de 2023 qui porte ce délai à huit ans.\n\n**Conclusion :** La prescription étant déjà acquise en 2021, la loi de 2023 est sans effet sur elle : la créancière ne peut plus agir, la loi nouvelle ne pouvant profiter qu'à un délai encore en cours à la date de son entrée en vigueur."
+  },
+  {
+   "id": "intro-cp-1",
+   "matiere": "intro-droit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le prêt sans écrit et la chute sur le palier\n\nLéa prête 1 800 euros en espèces à son frère, sans rédiger aucun écrit. Six mois plus tard, celui-ci refuse de la rembourser et nie l'existence du prêt. Par ailleurs, en sortant de chez lui, Léa a trébuché sur une marche d'escalier dégradée de l'immeuble et s'est blessée au genou.\n\nComment Léa peut-elle prouver, respectivement, l'existence du prêt et les circonstances de sa chute ?",
+   "reponse": "Il faut qualifier chaque prétention avant de raisonner sur la preuve, car acte et fait juridiques obéissent à des régimes opposés. Le prêt est un acte juridique (manifestation de volonté destinée à produire des effets de droit, art. 1100-1 C. civ.) ; son montant dépassant 1 500 euros, il doit en principe être prouvé par écrit (art. 1359 C. civ.). À défaut, Léa peut invoquer un commencement de preuve par écrit (SMS, virement) complété par témoignages, ou l'impossibilité morale de se procurer un écrit entre proches parents, ce qui rend alors la preuve libre. La chute, en revanche, est un fait juridique (événement non recherché auquel la loi attache des effets, art. 1100-2 C. civ.) : elle se prouve par tout moyen — certificat médical, photographies de la marche dégradée, témoignages des voisins, constat d'huissier."
+  },
+  {
+   "id": "intro-cp-2",
+   "matiere": "intro-droit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le bail et la réforme du dépôt de garantie\n\nUn couple a signé un contrat de bail d'habitation en 2019. En 2023, une loi nouvelle modifie le régime du dépôt de garantie des baux (une règle que la loi attache elle-même au contrat, indépendamment de ce que les parties ont prévu), tandis qu'une autre de ses dispositions ne concerne que le montant du loyer librement fixé par les parties à la signature.\n\nLa loi de 2023 s'applique-t-elle à ce bail conclu en 2019, et de la même manière pour les deux dispositions en cause ?",
+   "reponse": "Il faut distinguer, selon la grille de Roubier, l'effet voulu et l'effet légal du contrat. Le montant du loyer librement négocié relève de l'effet voulu par les parties : il reste soumis à la loi en vigueur lors de la conclusion du bail, en vertu de la survie de la loi ancienne (Civ. 3e, 3 juillet 1979 ; Civ. 1re, 4 décembre 2001), sauf disposition expresse contraire ou considérations d'ordre public particulièrement impératives. Le régime du dépôt de garantie, en revanche, est un effet légal : la loi l'attache au contrat indépendamment de la volonté des parties, de sorte qu'il suit, comme toute situation en cours, la loi nouvelle dès son entrée en vigueur (Civ. 3e, 8 février 1989). La loi de 2023 s'applique donc immédiatement au dépôt de garantie, mais pas au loyer convenu en 2019."
+  },
+  {
+   "id": "intro-cp-3",
+   "matiere": "intro-droit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Un mariage entre alliés devant le juge\n\nEn 1995, un homme épouse la mère de son ex-épouse. L'union, célébrée sans opposition, dure plus de vingt-cinq ans. Au décès du mari, un enfant issu d'un premier mariage demande l'annulation de cette union sur le fondement de l'article 161 du Code civil, qui prohibe le mariage entre alliés en ligne directe.\n\nLe juge peut-il prononcer l'annulation sans autre examen que la constatation de la contrariété à l'article 161 du Code civil ?",
+   "reponse": "Non : le juge ne peut se limiter à un contrôle in abstracto de la règle. Depuis 2013, la Cour de cassation exige aussi un contrôle in concreto : il doit vérifier que l'application de l'article 161 à ce cas précis ne porte pas une atteinte disproportionnée au droit au respect de la vie privée et familiale (art. 8 de la Convention européenne). Il doit dérouler les trois tests de proportionnalité : la mesure (l'annulation) est-elle adaptée à l'objectif de sauvegarde de l'intégrité de la famille, est-elle nécessaire, et reste-t-elle proportionnée au regard de la durée de l'union, de l'absence d'opposition et de l'ancienneté des faits ? Sur le modèle de Civ. 1re, 4 décembre 2013 (union de plus de vingt ans, annulation jugée disproportionnée), une union de vingt-cinq ans, célébrée sans opposition, plaide fortement contre l'annulation : l'article 161 n'est pas remis en cause en lui-même, mais son application à ce cas précis devrait être écartée."
+  },
+  {
+   "id": "intro-cp-4",
+   "matiere": "intro-droit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Une créance oubliée et une loi qui allonge le délai\n\nUn créancier n'a engagé aucune action pour recouvrer une créance née en 2015, relevant du délai de prescription de droit commun de cinq ans (art. 2224 C. civ.). En 2023, une loi allonge ce délai à huit ans pour cette catégorie de créances.\n\nLe créancier peut-il encore agir après l'entrée en vigueur de la loi de 2023 ?",
+   "reponse": "Il faut d'abord dater précisément l'écoulement du délai. La prescription de cinq ans, partie en 2015, était acquise en 2020 — avant l'entrée en vigueur de la loi de 2023. Or l'article 2222 du Code civil est clair : la loi qui allonge un délai de prescription est sans effet sur une prescription déjà acquise, laquelle constitue une situation accomplie que rien ne défait. Le créancier ne peut donc plus agir : la loi nouvelle n'aurait pu profiter qu'à un délai encore en cours à la date de son entrée en vigueur, ce qui n'est pas le cas ici."
+  },
+  {
+   "id": "intro-cp-5",
+   "matiere": "intro-droit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Une décision d'un hôpital public contestée\n\nUn patient s'estime victime d'une erreur médicale commise lors de son hospitalisation dans un hôpital public et souhaite engager une action en responsabilité.\n\nDevant quel ordre de juridiction doit-il porter son action, et sur quel fondement jurisprudentiel ?",
+   "reponse": "L'hôpital public étant une personne publique gérant une activité de service public, le critère organique et le critère matériel convergent vers le droit public : l'action relève de l'ordre administratif, non de l'ordre judiciaire. Cette solution trouve son fondement dans l'arrêt Blanco (TC, 8 février 1873) : la responsabilité de l'État et des personnes publiques ne peut être régie par les règles du Code civil, elle a ses règles propres, dégagées par le juge administratif. Le patient doit donc saisir le tribunal administratif, et non le tribunal judiciaire."
+  },
+  {
+   "id": "intro-diss-1",
+   "matiere": "intro-droit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « La contrainte étatique est-elle le critère de la règle de droit ? »",
+   "reponse": "**I. La contrainte étatique, critère opératoire de la juridicité**\nA. Une palette de sanctions propre au droit : Exécution forcée, effacement (nullité), réparation, punition ; Le droit remplace la violence privée par le procès ; L'exception de la légitime défense\nB. Un critère extérieur et vérifiable : Opposé à la sanction intérieure de la morale (le remords, for interne) ; Une autorité légitime, une procédure organisée (for externe) ; Intérêt pratique : le justiciable sait ce qu'il risque\n**II. Un critère dominant mais non exclusif**\nA. Trois contre-exemples embarrassants : Le droit international, peu de gendarme mondial ; Les obligations naturelles, exécutées sans contrainte possible ; Le soft law, sans sanction directe mais tenu pour du droit\nB. Une juridicité graduée : Les degrés de normativité : soft law, règles supplétives, règles impératives, principes ; Les règles supplétives, obligatoires à défaut de volonté contraire ; Conclusion : un critère dominant, la juridicité reste affaire de degré\n\n**Conseil :** Le piège classique est de présenter la contrainte étatique comme absolue : la correction attend que tu mobilises les trois contre-exemples (droit international, obligation naturelle, soft law) pour nuancer, sans pour autant rejeter le critère."
+  },
+  {
+   "id": "intro-diss-2",
+   "matiere": "intro-droit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Existe-t-il un sommet unique de la hiérarchie des normes en droit français ? »",
+   "reponse": "**I. Une pyramide à deux supériorités de nature différente**\nA. La Constitution, fondement de validité : Une loi contraire à la Constitution est abrogée, elle disparaît de l'ordre juridique ; Contrôle de constitutionnalité, concentré, réservé au Conseil constitutionnel ; La Constitution, véritable étage de la pyramide de Kelsen\nB. Le traité, simple cause d'éviction : Une loi contraire à un traité reste en vigueur, seulement écartée (contrôle diffus) ; Le contrôle de conventionnalité, exercé par tout juge ; Le traité, ordre voisin accepté par le nôtre, non un étage supplémentaire\n**II. Trois gardiens, trois sommets**\nA. Chaque juge suprême protège sa propre norme : CE et Cass. : primauté de la Constitution dans l'ordre interne (Sarran, 1998 ; Fraisse, 2000) ; CJUE : primauté du droit de l'Union, y compris sur les constitutions nationales (Costa c/ ENEL, 1964) ; CEDH : aucune règle interne n'exonère l'État de ses engagements conventionnels\nB. Un conflit réel, un modèle à repenser : Le conflit ouvert par le Tribunal constitutionnel polonais en 2021 ; La réserve française d'identité constitutionnelle : un déplacement du conflit, non une solution ; Conclusion : le modèle du réseau (Ost et van de Kerchove), plusieurs hiérarchies plutôt qu'aucune\n\n**Conseil :** Ne tombe pas dans le piège de présenter la Constitution comme universellement « au sommet » : c'est vrai pour le juge français, mais la CJUE et la CEDH ont chacune leur propre sommet — c'est précisément ce que le correcteur attend que tu démontres."
+  },
+  {
+   "id": "intro-diss-3",
+   "matiere": "intro-droit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « La jurisprudence est-elle une source du droit en France ? »",
+   "reponse": "**I. Une source refusée en théorie**\nA. Une place absente de la hiérarchie des normes : La jurisprudence ne figure pas dans la pyramide de Kelsen ; Article 5 du Code civil : interdiction des arrêts de règlement ; Article 1355 du Code civil : autorité relative de la chose jugée\nB. Un juge pourtant tenu de statuer : Article 4 du Code civil : interdiction du déni de justice ; Le juge doit trancher même en cas de silence de la loi ; Cette obligation le conduit de fait à créer du droit\n**II. Une source réelle en pratique**\nA. Le rapport de force avec le législateur : Arrêt Perruche (2000) suivi de la loi du 4 mars 2002, censurée par la CEDH pour sa rétroactivité ; Arrêt Desmares (1982) suivi de la loi Badinter du 5 juillet 1985 ; Le législateur n'interviendrait pas s'il n'y avait aucune autorité à renverser\nB. Une autorité de persuasion et de fait : Crainte de la cassation pour les juges du fond ; Souci de cohérence du droit entre juridictions ; Conclusion : ni loi, ni simple fait, un statut intermédiaire\n\n**Conseil :** Le correcteur attend une démonstration en deux temps (théorie / pratique) plutôt qu'une réponse binaire : insiste sur l'écart entre le statut formel de la jurisprudence et son autorité réelle, illustrée par Perruche et Desmares."
+  },
+  {
+   "id": "constit-b-1",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Distinguez la conception organiciste et la conception normative de la Constitution selon Paolo Comanducci.",
+   "reponse": "La conception organiciste voit dans la Constitution la loi naturelle de la société, qui structurerait la communauté politique selon des règles naturelles — on la retrouve chez Montesquieu (De l'esprit des lois, 1748). La conception normative, dominante depuis la Révolution française, fait au contraire de la Constitution une règle de droit positif, posée par la volonté de l'homme et suprême dans l'ordre juridique, conformément à l'article 16 de la DDHC du 26 août 1789."
+  },
+  {
+   "id": "constit-b-2",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Qu'est-ce que le modèle agonistique de formation de l'État ?",
+   "reponse": "Le modèle agonistique (du grec agôn, le combat) désigne le processus par lequel les royaumes les plus faibles sont éliminés, par la guerre et l'alliance, au profit des familles les plus puissantes. L'unification progressive de vastes royaumes crée un besoin nouveau : justifier un pouvoir qui ne repose plus sur des liens personnels (féodaux) mais sur la domination d'un territoire — besoin auquel répondront Machiavel puis Bodin."
+  },
+  {
+   "id": "constit-b-3",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que la raison d'État chez Machiavel ?",
+   "reponse": "La raison d'État est le principe selon lequel le maintien de l'État peut justifier que le prince s'affranchisse de la morale chrétienne ordinaire, dès lors que cela sert la stabilité du pouvoir. Elle découle de la sécularisation du pouvoir opérée par Machiavel dans Le Prince : le politique, séparé du religieux, obéit à une logique propre. Machiavel n'est donc pas immoral au sens vulgaire : il décrit ce qui est, non ce qui devrait être."
+  },
+  {
+   "id": "constit-b-4",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le droit de résistance chez Locke ?",
+   "reponse": "C'est la faculté reconnue au peuple, dans le Traité du gouvernement civil (1689), de renverser le gouvernement qui viole les droits naturels (vie, liberté, propriété) qu'il avait mission de protéger. Il découle du transfert partiel et conditionnel du pouvoir : les hommes n'ont confié au gouvernant que la fonction d'arbitrer, et retrouvent leur liberté d'action s'il manque à cette mission."
+  },
+  {
+   "id": "constit-b-5",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Définissez l'État selon Max Weber.",
+   "reponse": "Pour Weber, l'État est la communauté humaine qui revendique avec succès le monopole de la violence physique légitime sur un territoire donné. Trois mots comptent : monopole (nul autre ne peut user légitimement de la force), légitime (la contrainte est acceptée comme fondée) et avec succès (c'est l'effectivité, non le droit, qui fait l'État)."
+  },
+  {
+   "id": "constit-b-6",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que la « compétence de la compétence » ?",
+   "reponse": "C'est l'aptitude de l'État souverain à déterminer lui-même l'étendue de ses propres compétences, sans qu'une autorité supérieure ne les lui assigne. C'est ce critère, propre à la souveraineté (élément formel de l'État selon Carré de Malberg), qui distingue l'État souverain de l'État fédéré, dont les compétences sont fixées par la constitution fédérale."
+  },
+  {
+   "id": "constit-b-7",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le mandat impératif, et pourquoi est-il déclaré nul par la Constitution française ?",
+   "reponse": "Le mandat impératif est un mandat assorti d'instructions précises, dont le non-respect permet la révocation de l'élu : il est caractéristique de la souveraineté populaire théorisée par Rousseau. L'article 27 de la Constitution de 1958 le déclare nul, en cohérence avec la logique de souveraineté nationale de Sieyès, selon laquelle l'élu, porteur d'un mandat représentatif, représente la Nation entière et non ses seuls électeurs."
+  },
+  {
+   "id": "constit-b-8",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Distinguez déconcentration et décentralisation.",
+   "reponse": "La déconcentration transfère des pouvoirs à des agents locaux de l'État, nommés et soumis au pouvoir hiérarchique (le préfet). La décentralisation transfère des compétences à des collectivités territoriales dotées de la personnalité morale, administrées par des organes élus, sous simple contrôle de légalité. Ce sont deux logiques distinctes, non deux degrés l'une de l'autre."
+  },
+  {
+   "id": "constit-b-9",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le légicentrisme ?",
+   "reponse": "Le légicentrisme est la conception, dominante en France du XIXe siècle au milieu du XXe, selon laquelle la loi, expression de la volonté générale votée par le Parlement, constitue la norme de référence incontestable devant les tribunaux. La Constitution y reste un texte politique d'organisation des pouvoirs, écarté des prétoires, jusqu'au basculement de 1958 vers le constitutionnalisme."
+  },
+  {
+   "id": "constit-b-10",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Qu'est-ce qu'une clause d'éternité ? Donnez un exemple français.",
+   "reponse": "Une clause d'éternité est une disposition constitutionnelle soustraite à toute révision future par le pouvoir constituant dérivé, qu'elle soit de droit (interdiction textuelle) ou de fait (procédure rendue impraticable). En France, l'article 89 de la Constitution interdit toute révision portant sur la forme républicaine du gouvernement — on peut aussi citer l'article 79, alinéa 3, de la Loi fondamentale allemande, qui protège l'organisation fédérale."
+  },
+  {
+   "id": "constit-b-11",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Qu'est-ce que le paradoxe de l'omnipotence d'Alf Ross ?",
+   "reponse": "C'est la difficulté selon laquelle le peuple souverain, détenteur d'un pouvoir absolu que lui a donné sa propre souveraineté, ne peut être limité de l'extérieur sans cesser d'être souverain : il ne peut donc que s'autolimiter. L'État de droit n'est ainsi jamais qu'une autolimitation, fragile face à des forces politiques qui s'estiment légitimes pour en changer le paradigme."
+  },
+  {
+   "id": "constit-b-12",
+   "matiere": "constit",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Qu'est-ce que la question prioritaire de constitutionnalité (QPC), et depuis quand s'applique-t-elle ?",
+   "reponse": "La QPC est une procédure qui permet à tout justiciable de soutenir, à l'occasion d'un procès, qu'une disposition législative porte atteinte aux droits et libertés garantis par la Constitution. Créée par la révision constitutionnelle de 2008, elle est entrée en application en 2010 et a rétrogradé la loi dans la hiérarchie des normes, en combinant un déclenchement à l'américaine (filtrage par la Cour de cassation ou le Conseil d'État) et un traitement kelsénien (seul le Conseil constitutionnel tranche)."
+  },
+  {
+   "id": "constit-bd-1",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Moyen",
+   "question": "[Exercice d'entraînement — extrait fictif d'une décision de justice constitutionnelle imaginaire, à ne pas citer comme une source réelle] « Considérant que le préambule de la Constitution, ainsi que les textes auxquels il renvoie, revêtent une valeur constitutionnelle et s'imposent, au même titre que les articles de la Constitution elle-même, à toutes les autorités publiques... »\n\nQuelle notion vue en cours ce considérant fictif illustre-t-il, et à quelle décision réelle du Conseil constitutionnel peut-on le rattacher ?",
+   "reponse": "Ce considérant illustre la notion de bloc de constitutionnalité : l'ensemble des normes de référence du contrôle de constitutionnalité, élargi au-delà du seul texte de 1958 pour inclure le préambule et les textes qu'il vise (DDHC de 1789, préambule de 1946, Charte de l'environnement de 2005). Il se rattache à la véritable décision Liberté d'association du Conseil constitutionnel, du 16 juillet 1971, qui a le premier reconnu une valeur contraignante au préambule de la Constitution."
+  },
+  {
+   "id": "constit-bd-2",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Difficile",
+   "question": "[Exercice d'entraînement — extrait fictif d'un article constitutionnel étranger imaginaire, à ne pas citer comme une source réelle] « Les régions disposent, dans les matières énumérées au présent titre, d'un pouvoir législatif qu'elles exercent par leurs propres assemblées délibérantes. Chaque région est dotée d'un statut d'autonomie, approuvé par les autorités centrales, qui en précise les compétences. »\n\nD'après les critères du cours, cet État est-il un État fédéral, un État régional ou un État unitaire décentralisé ? Justifiez.",
+   "reponse": "C'est un État régional : les régions disposent d'un pouvoir législatif propre dans certaines matières (ce qui exclut l'État unitaire, où les collectivités n'ont qu'un pouvoir réglementaire), mais seulement par des statuts d'autonomie négociés et approuvés par le pouvoir central, et non par une Constitution propre à chaque région — ce qui exclut l'État fédéral. C'est le schéma de l'Espagne (1978) et de l'Italie (1947), forme intermédiaire entre l'État unitaire et l'État fédéral."
+  },
+  {
+   "id": "constit-bd-3",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Moyen",
+   "question": "[Exercice d'entraînement — extrait fictif d'un discours politique imaginaire, à ne pas citer comme une source réelle] « Le pouvoir n'appartient à aucun homme ; il appartient à la Nation tout entière, entité une et indivisible, qui ne peut l'exercer que par les représentants qu'elle choisit. C'est pourquoi le droit de vote n'est pas un droit de chacun, mais une fonction confiée à ceux que la Nation juge aptes à l'exercer. »\n\nQuelle doctrine de la souveraineté ce discours fictif met-il en œuvre, et quelle conséquence sur le suffrage en découle logiquement ?",
+   "reponse": "Ce discours met en œuvre la doctrine de la souveraineté nationale théorisée par Sieyès, qui attribue la souveraineté à la Nation, entité abstraite et indivisible représentée par des élus. La conséquence logique énoncée dans le texte est l'électorat-fonction : le vote n'étant pas un droit individuel mais une fonction, cela autorise le suffrage restreint (censitaire), à l'opposé de l'électorat-droit et du suffrage universel qu'impose la souveraineté populaire de Rousseau."
+  },
+  {
+   "id": "constit-bd-4",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Facile",
+   "question": "[Exercice d'entraînement — extrait doctrinal fictif, à ne pas citer comme une source réelle] « Il convient de distinguer, dans l'étude d'un texte constitutionnel, son contenu — l'ensemble des règles qui organisent les institutions et garantissent les droits — et la procédure solennelle selon laquelle ce texte est adopté et peut être révisé. »\n\nQuelle distinction du cours cet extrait fictif reformule-t-il ?",
+   "reponse": "Cet extrait reformule la distinction entre la Constitution au sens matériel, ensemble des règles, écrites ou coutumières, qui fixent la structure de l'État et garantissent les droits fondamentaux, et la Constitution au sens formel, norme juridique suprême définie par son mode d'adoption et de révision propre, plus ou moins rigide ou souple."
+  },
+  {
+   "id": "constit-bd-5",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Difficile",
+   "question": "[Exercice d'entraînement — extrait fictif d'un arrêt imaginaire, à ne pas citer comme une source réelle] « L'assemblée délibérante dispose du pouvoir de mettre en cause la responsabilité du gouvernement par un vote de défiance ; réciproquement, le chef de l'État peut, dans les conditions prévues par la Constitution, prononcer la dissolution de cette assemblée avant le terme de son mandat. »\n\nCe mécanisme fictif illustre quel type de régime au sens de la classification d'Adhémar Esmein, et quelle notion du cours désigne cette capacité réciproque de blocage ?",
+   "reponse": "Ce mécanisme illustre le régime parlementaire selon la classification d'Esmein : une séparation souple des pouvoirs caractérisée par une collaboration négative entre exécutif et législatif, chacun pouvant contrôler ou renverser l'autre (motion de censure contre dissolution). Cette capacité réciproque de blocage correspond à la notion de faculté d'empêcher théorisée par Montesquieu, condition pour qu'aucun organe n'abuse de son pouvoir sans contrôle."
+  },
+  {
+   "id": "constit-bd-6",
+   "matiere": "constit",
+   "type": "Analyse de document",
+   "categorie": "Analyse de document · Moyen",
+   "question": "[Exercice d'entraînement — extrait fictif d'un commentaire de procédure juridictionnelle imaginaire, à ne pas citer comme une source réelle] « Le justiciable peut, à l'occasion de tout procès devant n'importe quelle juridiction ordinaire, contester la conformité à la Constitution de la loi dont on lui demande l'application ; la juridiction saisie du procès ne tranche cependant jamais elle-même cette question, qu'elle transmet, si elle la juge sérieuse, à une juridiction supérieure chargée de décider s'il y a lieu de la renvoyer au juge constitutionnel. »\n\nÀ quel modèle de contrôle de constitutionnalité ce mécanisme fictif correspond-il, et pourquoi ?",
+   "reponse": "Ce mécanisme correspond au modèle mixte, celui de la QPC française depuis 2008 : le déclenchement emprunte au modèle américain (tout justiciable peut soulever l'inconstitutionnalité d'une loi à l'occasion d'un procès ordinaire), mais le traitement reste fidèle à la logique kelsénienne, puisque la juridiction du procès ne tranche jamais elle-même et doit transmettre la question à une juridiction de filtrage (en France, la Cour de cassation ou le Conseil d'État) avant un éventuel renvoi au seul juge constitutionnel compétent."
+  },
+  {
+   "id": "constit-cp-1",
+   "matiere": "constit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Régime parlementaire ou régime présidentiel ?\n\nDans un État pluraliste, le chef du gouvernement est systématiquement issu du parti majoritaire à l'assemblée ; le Parlement peut, par un vote, contraindre ce gouvernement à démissionner ; en retour, le chef de l'État dispose du pouvoir de dissoudre l'assemblée avant le terme normal de son mandat.\n\nEn vous appuyant sur la classification d'Adhémar Esmein, qualifiez ce régime et justifiez votre réponse à partir des deux critères qui le définissent.",
+   "reponse": "Il s'agit d'un régime parlementaire. Esmein distingue les régimes selon le degré de séparation des pouvoirs : une séparation souple produit le régime parlementaire, une séparation stricte le régime présidentiel. Ce qui caractérise le régime parlementaire n'est pas la simple existence d'un parlement (les régimes présidentiels en ont aussi), mais une double collaboration entre exécutif et législatif : une collaboration positive, le gouvernement étant issu de la majorité parlementaire et agissant avec elle, et une collaboration négative, c'est-à-dire la possibilité d'un contrôle réciproque — le Parlement peut renverser le gouvernement, le chef de l'État peut dissoudre l'assemblée. Les deux éléments de l'énoncé (renversement du gouvernement, dissolution) illustrent précisément cette collaboration négative, typique du modèle né au Royaume-Uni par la voie de la coutume."
+  },
+  {
+   "id": "constit-cp-2",
+   "matiere": "constit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Mandat impératif et souveraineté\n\nUn candidat à une élection législative signe, devant ses électeurs, un engagement écrit détaillant le vote qu'il promet de tenir sur chaque texte à venir, et s'engage à démissionner si les électeurs, réunis en assemblée, estiment qu'il n'a pas respecté ses engagements.\n\nQualifiez juridiquement cet engagement au regard du droit constitutionnel français, et rattachez-le à l'une des deux doctrines de la souveraineté étudiées en cours.",
+   "reponse": "Cet engagement constitue un mandat impératif : il est assorti d'instructions précises et prévoit la révocabilité de l'élu en cas de manquement. Un tel mandat est la traduction institutionnelle de la souveraineté populaire théorisée par Rousseau, pour qui chaque citoyen détient une part égale de souveraineté et peut donc contraindre son représentant. Or l'article 27 de la Constitution française, héritier de la doctrine de la souveraineté nationale de Sieyès, déclare nul tout mandat impératif : l'élu représente la Nation entière et non ses seuls électeurs, et reçoit un mandat représentatif, général et non révocable. Un tel engagement serait donc dépourvu de toute valeur juridique en droit positif français, même s'il peut avoir une portée politique ou morale. Cette solution illustre la synthèse opérée par l'article 3 de la Constitution, qui combine les deux doctrines sans faire disparaître la logique représentative héritée de 1789."
+  },
+  {
+   "id": "constit-cp-3",
+   "matiere": "constit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Contrôle a priori ou a posteriori ?\n\nUne loi, promulguée depuis plusieurs années sans avoir jamais été déférée au Conseil constitutionnel avant son entrée en vigueur, est appliquée par un tribunal correctionnel à l'encontre d'un prévenu. Celui-ci soutient, par l'intermédiaire de son avocat, que cette loi porte atteinte à des droits garantis par la Constitution.\n\nQuel mécanisme permet, en droit français, de contester la constitutionnalité de cette loi à ce stade ? Précisez la nature du contrôle ainsi exercé et les étapes de son déclenchement.",
+   "reponse": "Le mécanisme applicable est la question prioritaire de constitutionnalité (QPC), créée par la révision de 2008 et entrée en application en 2010. Il s'agit d'un contrôle mixte : le déclenchement emprunte à la logique américaine (décentralisé, concret, a posteriori), puisque tout justiciable peut soulever la question à l'occasion d'un procès devant un tribunal ordinaire ; mais le traitement reste fidèle à la logique kelsénienne, puisque ce tribunal ne tranche jamais lui-même — il transmet la question, si elle lui paraît sérieuse, à la Cour de cassation (le tribunal correctionnel relevant de l'ordre judiciaire), qui décide seule s'il y a lieu de la renvoyer au Conseil constitutionnel, unique juge de la constitutionnalité de la loi. Si la loi est jugée inconstitutionnelle, elle n'est pas annulée rétroactivement comme dans le modèle kelsénien a priori, mais abrogée conformément à l'article 62 de la Constitution ; le Conseil peut, comme dans la décision Garde à vue du 30 juillet 2010, différer la date de cette abrogation pour éviter un vide juridique."
+  },
+  {
+   "id": "constit-cp-4",
+   "matiere": "constit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Identifier une forme d'État\n\nPlusieurs États, restés pleinement souverains sur le plan interne comme externe, s'unissent par un traité international pour créer une assemblée commune. Dans cette assemblée, chaque État dispose d'une voix égale et les décisions ne sont prises qu'à l'unanimité. Les citoyens de chaque État ne se voient appliquer que le droit de leur propre État, jamais directement celui de l'organisation commune.\n\nQualifiez cette forme d'organisation étatique et distinguez-la de l'État fédéral à partir des critères du cours.",
+   "reponse": "Il s'agit d'une confédération. Trois indices le montrent : l'union résulte d'un traité international (donc du droit international, et non d'une constitution commune) ; chaque État conserve sa souveraineté pleine et entière, interne et externe ; les décisions de la diète se prennent à l'unanimité, et le droit de l'organisation commune ne s'applique jamais directement aux citoyens. L'État fédéral s'en distingue nettement : il repose sur une Constitution fédérale, superpose deux ordres juridiques complets qui s'appliquent tous deux directement aux citoyens (principe de superposition de Georges Scelle), organise la participation des fédérés aux organes fédéraux, et surtout prive les États fédérés de leur souveraineté externe, qui ne subsiste plus qu'au niveau de l'État fédéral lui-même. L'organisation décrite, faute de ce dernier trait, reste donc au stade confédéral."
+  },
+  {
+   "id": "constit-cp-5",
+   "matiere": "constit",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Pouvoir constituant originaire ou dérivé ?\n\nUn État doté d'une Constitution en vigueur depuis plusieurs décennies modifie l'un de ses articles en suivant scrupuleusement la procédure de révision que cette même Constitution organise (vote à la majorité qualifiée du Parlement puis adoption par référendum).\n\nQualifiez le pouvoir à l'œuvre dans cette opération et indiquez une limite à laquelle il pourrait se heurter.",
+   "reponse": "Il s'agit d'un exercice du pouvoir constituant dérivé (ou institué), et non du pouvoir constituant originaire. Le pouvoir dérivé, selon la distinction popularisée par Roger Bonnard en 1940, s'exerce « en vertu » d'une constitution déjà en vigueur, avec mission de la modifier selon la procédure qu'elle fixe elle-même — ici, majorité qualifiée puis référendum. Il n'est donc pas pleinement souverain, à la différence du pouvoir constituant originaire qui, lui, est inconditionné puisqu'il fonde la toute première règle du système juridique. Une limite classique à laquelle ce pouvoir dérivé pourrait se heurter est l'existence d'une clause d'éternité, qui soustrait certaines dispositions à toute révision : en droit français, l'article 89 interdit ainsi toute révision portant sur la forme républicaine du gouvernement, de même que l'article 79, alinéa 3, de la Loi fondamentale allemande interdit toute modification touchant à l'organisation de la Fédération en Länder."
+  },
+  {
+   "id": "constit-diss-1",
+   "matiere": "constit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « La Constitution est-elle réellement la norme suprême de l'ordre juridique français ? »",
+   "reponse": "**I. Une suprématie aujourd'hui organisée et justifiée**\nA. Une place au sommet de la hiérarchie des normes : Les quatre blocs : constitutionnalité, conventionnalité, légalité, réglementaire ; Distinction Constitution formelle (norme suprême, révision propre) / matérielle (contenu) ; Depuis 2010, la QPC permet de sanctionner la méconnaissance de la Constitution par la loi\nB. Une suprématie fondée en raison : L'argument de définition : une norme des normes est logiquement nécessaire ; L'argument de souveraineté : la Constitution émane du pouvoir constituant, autorité suprême ; La théorie normativiste de Kelsen : chaque norme concrétise la norme supérieure\n**II. Une suprématie historiquement récente et toujours disputée**\nA. Le long règne du légicentrisme : Le Serment du Jeu de Paume et l'article 6 DDHC : la loi, expression de la volonté générale ; La Constitution écartée des tribunaux, réduite à un texte d'organisation politique ; Le basculement de 1958 : la Ve République et le passage au constitutionnalisme\nB. Une suprématie discutée face au droit international : La logique internationale : pacta sunt servanda, article 55 de la Constitution ; CC 2004-505 DC, CE Sarran 1998, Cass. Fraisse 2000 : la primauté interne de la Constitution ; Le débat non tranché du constitutionnalisme global\n\n**Conseil :** Ne pas confondre le bloc de constitutionnalité (DDHC, préambule de 1946, Charte de l'environnement...) avec le seul texte de 1958. Rappeler que le légicentrisme n'est pas une absence de droit : la loi y était au contraire la norme la plus respectée, simplement incontestée devant un juge."
+  },
+  {
+   "id": "constit-diss-2",
+   "matiere": "constit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Pourquoi la France est-elle passée, en 2008, d'un modèle kelsénien à un modèle mixte de contrôle de constitutionnalité ? »",
+   "reponse": "**I. Les limites du modèle kelsénien appliqué en France de 1958 à 2008**\nA. Un contrôle concentré, abstrait et a priori : Saisine réservée aux acteurs politiques, indépendamment de tout litige ; Un contrôle exercé avant l'entrée en vigueur de la loi ; Une loi jugée conforme ou non déférée échappait ensuite à tout contrôle\nB. L'apport comparé du modèle américain : Contrôle décentralisé, concret, par voie d'exception (Marbury v. Madison, 1803) ; Tout justiciable peut soulever l'inconstitutionnalité à l'occasion d'un procès ; Mais la loi n'est jamais annulée, seulement écartée pour le litige en cause\n**II. La QPC, un modèle mixte entre déclenchement américain et traitement kelsénien**\nA. Un déclenchement ouvert aux justiciables depuis 2008 : Possibilité de soulever la question à l'occasion de tout procès ; Un filtrage par la Cour de cassation ou le Conseil d'État avant transmission ; Le Conseil constitutionnel reste seul compétent pour trancher\nB. Une sanction aménagée : l'abrogation plutôt que l'annulation : Article 62 : la loi inconstitutionnelle est abrogée, non annulée, car déjà entrée en vigueur ; Le Conseil peut différer l'abrogation pour éviter un vide juridique ; La décision Garde à vue du 30 juillet 2010 : un an laissé au législateur\n\n**Conseil :** Ne pas confondre annulation (modèle kelsénien, loi a priori) et abrogation (modèle mixte français, loi déjà en vigueur) : ce sont deux sanctions différentes. Le modèle américain n'annule jamais la loi : il ne fait que l'écarter pour le litige en cours."
+  },
+  {
+   "id": "constit-diss-3",
+   "matiere": "constit",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Souveraineté nationale et souveraineté populaire sous la Ve République. »",
+   "reponse": "**I. Deux doctrines aux conséquences institutionnelles opposées**\nA. La souveraineté nationale et le gouvernement représentatif : Sieyès : la Nation, entité abstraite et indivisible ; Électorat-fonction, suffrage censitaire, Constitution de 1791 ; Mandat représentatif : l'élu représente la Nation entière\nB. La souveraineté populaire et la démocratie directe : Rousseau : le peuple, somme des citoyens détenant chacun une part ; Électorat-droit et suffrage universel, Constitution de 1793 ; Mandat impératif et révocabilité des élus\n**II. Une synthèse assumée par la Ve République**\nA. La formule hybride de l'article 3 : « La souveraineté nationale appartient au peuple » ; Exercice par les représentants et par la voie du référendum ; Suffrage universel, égal et secret : héritage rousseauiste\nB. Une pratique qui renforce le lien direct au peuple : L'élection présidentielle au suffrage universel direct depuis la révision de 1962 ; Les référendums de l'article 11 et le référendum d'initiative partagée de 2008 ; Persistance de la logique nationale : l'article 27 déclare nul le mandat impératif\n\n**Conseil :** Ne pas dire que la France a « choisi » la souveraineté populaire : l'article 3 est une synthèse, et l'article 27 conserve la logique nationale. Bien distinguer Constitution de 1791 (souveraineté nationale) et Constitution de 1793 (souveraineté populaire) : ne pas inverser."
+  },
+  {
+   "id": "histoire-p1-1",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Pourquoi dit-on que l'histoire du droit est « du droit comparé dans le temps » ? (/3)",
+   "reponse": "Le droit comparé confronte des systèmes juridiques différents dans l'espace, à un même moment ; l'histoire du droit confronte au contraire les mêmes questions juridiques à travers le temps. Étudier le seul droit positif ne suffit pas à comprendre une règle : celle-ci n'est intelligible que rapportée à ce qu'elle prolonge, infléchit ou rompt. Le droit privé français doit énormément au droit romain ; le droit public français, lui, est d'abord le produit de la rupture révolutionnaire de 1789. L'enjeu n'est donc pas la mémorisation de dates mais la compréhension d'un raisonnement : pourquoi telle institution a pris telle forme compte tenu de ce qui existait avant elle. On rappellera aussi que le droit positif suppose deux conditions cumulatives, temporelle et spatiale (« ici et maintenant »), ce qui distingue précisément l'histoire du droit (ici, mais pas maintenant) du droit étranger (maintenant, mais pas ici)."
+  },
+  {
+   "id": "histoire-p1-2",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "En quoi le Code de Hammurabi n'est-il pas un code au sens moderne du terme ? (/3)",
+   "reponse": "Le Code de Hammurabi, gravé au XVIIIe siècle avant notre ère par le roi de Babylone sous l'autorité du dieu Shamash, ne généralise pas : il procède par une succession d'hypothèses casuistiques qui qualifient des situations concrètes (par exemple le vol) et leur associent des peines fixes, souvent selon la loi du Talion. Un code moderne énonce au contraire des règles générales et abstraites, détachées d'un cas particulier. Ce texte reste par ailleurs essentiellement pénal et commercial, sans dimension de droit public écrit, l'organisation des cités mésopotamiennes restant de l'ordre de la pratique non consignée. On notera enfin un point de méthode utile : la légalité criminelle, l'idée que la loi doit fixer par avance les peines, n'est pas une invention de l'Ancien Régime français ; elle est déjà présente dans ce droit du XVIIIe siècle avant notre ère."
+  },
+  {
+   "id": "histoire-p1-3",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Présentez les quatre assemblées qui structurent la vie publique à Athènes et leurs fonctions respectives. (/4)",
+   "reponse": "Quatre assemblées structurent la vie publique athénienne. L'ecclesia réunit tous les citoyens, en particulier pour le vote des lois ; longtemps dominée de fait par les aristocrates faute de temps libre, elle est corrigée par l'instauration du misthos, une indemnité permettant aux citoyens modestes d'y siéger. La boulè, conseil chargé de préparer les travaux de l'ecclesia, en filtre l'ordre du jour avant qu'il ne soit soumis au vote. L'héliée, tribunal populaire créé par Solon, juge les affaires soumises par l'action populaire, faculté qui permet à tout citoyen d'engager des poursuites même sans être directement victime, faute de ministère public à Athènes. L'aréopage, enfin, conseil des anciens de composition exclusivement aristocratique, joue un rôle majeur dans l'élaboration du droit, ce qui nuance la portée démocratique des trois autres assemblées."
+  },
+  {
+   "id": "histoire-p1-4",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le cursus honorum, et pourquoi les quatre magistratures ordinaires romaines sont-elles apparues dans l'ordre inverse de ce cursus ? (/3)",
+   "reponse": "Le cursus honorum est la carrière des honneurs : l'ordre obligatoire de parcours des magistratures romaines, du questeur (finances, sans impérium) à l'édile (questions municipales, sans impérium), puis au préteur (fonctions judiciaires, avec impérium) et enfin au consul (impérium suprême, deux par an). Il faut avoir occupé la charge précédente avant d'accéder à la suivante. Ces quatre magistratures sont pourtant apparues historiquement dans l'ordre inverse : le consulat d'abord, après la chute de la royauté en 509 av. J.-C., puis la préture, puis l'édilité, enfin la questure. Ce n'est qu'après cette apparition successive, dictée par les besoins concrets de la République naissante, qu'un ordre de carrière des charges les plus modestes vers les plus hautes s'est imposé à tous les candidats aux magistratures."
+  },
+  {
+   "id": "histoire-p1-5",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Sur quoi repose juridiquement le pouvoir d'Auguste en 27 avant notre ère ? (/4)",
+   "reponse": "Le pouvoir d'Auguste repose sur une combinaison précise d'attributions, non sur un titre monarchique qu'il évite soigneusement. Il détient l'imperium pro-consulaire, pouvoir d'un gouverneur de province prolongé sur dix ans, qui lui évite de revenir chaque année devant les électeurs. Il reçoit une puissance tribunicienne qui fait de lui le protecteur des plus faibles et lui donne un droit de veto, sur le modèle du tribun de la plèbe. Mais l'élément décisif est l'auctoritas : l'autorité de l'ensemble des sénateurs, transférée à sa personne, qui lui garantit seule le monopole que l'impérium, par nature partagé avec d'autres magistrats, ne pouvait lui assurer. Pour préserver les apparences républicaines, il refuse tout titre de roi et se fait appeler imperator ; les magistratures continuent d'être nommées chaque année. Le pouvoir impérial n'est donc pas une rupture institutionnelle brutale mais une accumulation de pouvoirs légaux existants, rendue irréversible par l'auctoritas."
+  },
+  {
+   "id": "histoire-p1-6",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que l'édit perpétuel de 130 apr. J.-C., et quelle conséquence a-t-il sur le droit prétorien ? (/3)",
+   "reponse": "Le droit prétorien est le droit créé par le préteur, magistrat chargé de la justice : chaque préteur publie pour son année de charge un édit énumérant les actions qu'il accordera, et son successeur reprend en général ce que le précédent avait accordé, de sorte que ce droit se construit et s'accumule, atteignant son apogée au IIe siècle avant notre ère. L'édit perpétuel, en 130 apr. J.-C., met fin à cette dynamique créatrice : sur ordre de l'empereur Hadrien, le juriste Salvius Julianus rédige et fige définitivement le contenu de l'édit du préteur, qui ne pourra plus créer de droit nouveau — chacun devant désormais reprendre strictement le droit de son prédécesseur. Cette fixation traduit la concentration croissante du pouvoir normatif entre les mains de l'empereur, qui ne tolère plus qu'un magistrat continue de créer du droit en dehors de son autorité."
+  },
+  {
+   "id": "histoire-p1-7",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Sur quoi repose la légitimité du roi mérovingien ? (/3)",
+   "reponse": "La légitimité royale mérovingienne repose sur deux fondements complémentaires. Le premier est l'hérédité : seules les personnes issues de la famille mérovingienne sont légitimes à régner, conviction du sang qui remonte à des croyances païennes antérieures à la christianisation. Le second est l'approbation de l'aristocratie, légitimité élective complémentaire, le roi ayant besoin du soutien de l'aristocratie pour exercer effectivement son pouvoir en tant que chef de guerre. Cette légitimité se traduit par deux attributs : le bannum, pouvoir de commandement qui permet d'ordonner, d'interdire et de contraindre, et le mundium, pouvoir protecteur comparable à celui du père de famille. Le pouvoir royal est ainsi présenté comme absolu et délié de tout contrat, mais reste en pratique dépendant du soutien aristocratique qui l'a porté au pouvoir."
+  },
+  {
+   "id": "histoire-p1-8",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le sacre carolingien, et en quoi se distingue-t-il du baptême ? (/4)",
+   "reponse": "Le baptême est ouvert à toute la population et a déjà été reçu par Clovis dès 496 ; c'est seulement avec les Carolingiens qu'apparaît la sacration, le rituel qui rend un individu sacré. En 751, Pépin le Bref, dépourvu de légitimité héréditaire mérovingienne, est sacré pour compenser ce défaut par une légitimité religieuse nouvelle. Le moment décisif du sacre est l'onction du saint chrême : le roi y devient sacré, « élu de Dieu », ce qui rend sa personne inviolable — s'en prendre à lui devient un sacrilège. Le sacre brouille ainsi les frontières entre le religieux et le politique : on parle de théocratie royale lorsque ce couple est dominé par le roi. Cette dynamique culmine en 800 avec le couronnement impérial de Charlemagne par le pape, Charlemagne continuant pourtant à se proclamer roi des Francs."
+  },
+  {
+   "id": "histoire-p1-9",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Facile",
+   "question": "Qu'est-ce que le wergeld, et quelle fonction remplit-il dans la loi salique ? (/3)",
+   "reponse": "À l'époque franque, les sources du droit reposent sur le système de la personnalité des lois : chacun est soumis à la loi de son peuple d'origine, et les Francs saliens appliquent la loi salique. Cette loi met fin à la faida, le cycle de vengeance privée entre familles, en fixant à l'avance un wergeld — le « prix de l'homme » — pour chaque préjudice corporel : deux tiers de la somme reviennent à la victime, un tiers à l'État. Le wergeld fait ainsi de la loi salique un droit essentiellement privé, réparateur, sans peine de mort, qui substitue une compensation pécuniaire fixée d'avance à la vengeance privée, imprévisible et potentiellement sans fin."
+  },
+  {
+   "id": "histoire-p1-10",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Quelles sont les trois étapes de l'émancipation des administrateurs royaux à la fin de l'époque carolingienne ? (/4)",
+   "reponse": "L'effondrement du pouvoir carolingien procède par trois étapes successives. La première, entre la fin du IXe et le début du Xe siècle, voit les grands commandements régionaux — ducs et marquis — s'émanciper du pouvoir royal en arrachant au roi l'hérédité de leurs charges ; ils exercent désormais leur fonction dans leur intérêt propre. La deuxième étape, à partir du milieu du Xe siècle, voit les comtes, jusque-là sous la tutelle des ducs et marquis, s'émanciper à leur tour. La troisième concerne les vassaux, qui échappent au contrôle de leurs seigneurs. À l'issue de ce processus, le royaume devient une mosaïque de principautés et la royauté, réduite à sa seule seigneurie personnelle, ne peut même plus arbitrer les conflits entre les plus puissants — jusqu'à l'avènement des Capétiens en 987."
+  },
+  {
+   "id": "histoire-p1-11",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Distinguez la suzeraineté de la souveraineté à travers le renforcement du pouvoir capétien. (/4)",
+   "reponse": "La suzeraineté est le lien personnel entre le roi, suzerain suprême, et ses vassaux, fondé sur un serment de fidélité : le roi n'est chef que de ceux qui l'ont reconnu comme tel, pas de l'ensemble du royaume. La souveraineté, à l'inverse, suppose une autorité sur l'ensemble du territoire, sans puissance supérieure à soi. Le passage de l'une à l'autre se joue sur deux fronts. À l'intérieur, par la théorie de la mouvance développée par Suger, qui distingue les terres rattachées par l'hommage du domaine royal proprement dit, et par l'extension de ce domaine (mariages, cessions, conquêtes comme la Normandie en 1204). À l'extérieur, par le refus de toute tutelle : la décrétale Per venerabilem (1202) affirme que le roi ne connaît aucun supérieur temporel, confirmée par la victoire de Bouvines (1214) ; face au pape, le conflit sous Philippe le Bel (Unam sanctam, attentat d'Anagni) aboutit au gallicanisme. Sans cette double affirmation, le roi resterait un suzerain parmi d'autres, jamais un souverain."
+  },
+  {
+   "id": "histoire-p1-12",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "En quoi la distinction entre officiers et commissaires révèle-t-elle une tension dans l'administration royale sous l'Ancien Régime ? (/3)",
+   "reponse": "L'officier dispose d'un statut permanent et patrimonial : sa fonction est intégrée à son patrimoine, il ne peut être destitué qu'en cas de faute grave, et peut transmettre sa charge moyennant la paulette (1604). Ce statut protège l'agent mais prive le roi de tout moyen de contrôle rapide sur lui. Le commissaire, à l'inverse, a une mission temporaire et est nommé et révocable ad nutum, selon la seule volonté du roi, sans justification requise — l'intendant, ancêtre du préfet, en est l'exemple le plus net. Cette dualité révèle la tension propre à toute construction d'un pouvoir centralisé : les officiers offrent une administration stable mais échappant partiellement au contrôle royal, les commissaires un instrument souple et fidèle mais moins enraciné. La monarchie fait coexister ces deux logiques jusqu'à la fin de l'Ancien Régime, sans jamais trancher totalement entre stabilité et contrôle direct."
+  },
+  {
+   "id": "histoire-p1-13",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Quelles sont les principales limites qui encadrent l'absolutisme royal théorisé par Jean Bodin ? (/4)",
+   "reponse": "Pour Jean Bodin, dans Les Six Livres de la République (1576), la souveraineté du monarque doit être absolue, perpétuelle et indivisible. En pratique, pourtant, quatre catégories de limites encadrent ce pouvoir en principe sans borne. Une limite juridique : le roi doit respecter les coutumes de droit privé et ne peut retirer leur titre aux officiers sans motif. Une limite morale : il doit se conformer aux lois divines et naturelles. Une limite structurelle : l'instauration d'un nouvel impôt suppose en principe la consultation des États généraux, et les régions conservent leurs coutumes propres. Une limite conjoncturelle enfin : le roi doit composer avec le droit de remontrance des Parlements. S'y ajoutent les lois fondamentales (hérédité, primogéniture, masculinité, catholicité) et l'indisponibilité de la couronne, qui interdit au roi d'abdiquer ou de déshériter un successeur légitime : l'absolutisme n'est donc pas l'absence de toute limite, mais l'absence de contrôle institutionnalisé."
+  },
+  {
+   "id": "histoire-p1-14",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Moyen",
+   "question": "Qu'est-ce que le ius commune, et selon quel principe coexiste-t-il avec les coutumes locales de l'Ancien Droit ? (/3)",
+   "reponse": "Le ius commune, les « droits savants », est formé par le droit canonique (droit de l'Église, construit par étapes avec le Décret de Gratien puis les Décrétales de Grégoire IX) et le droit civil romain, redécouvert en Italie vers 1070 et commenté par les glossateurs puis les post-glossateurs. Ces droits savants coexistent avec les coutumes locales — principale source du droit, mises par écrit aux XIe-XIIe siècles — selon un principe de subsidiarité : ils ne s'appliquent que lorsque l'État les juge plus adaptés ou efficaces que la coutume. Le nord de la France reste ainsi dominé par le droit germanique, le sud par le droit romain. Cette coexistence n'empêche pas les droits savants de fournir au pouvoir royal des instruments décisifs, comme le principe « ce qui plaît au prince a force de loi »."
+  },
+  {
+   "id": "histoire-p1-15",
+   "matiere": "histoire",
+   "type": "Question de cours",
+   "categorie": "Question de cours · Difficile",
+   "question": "Qu'est-ce que le légicentrisme révolutionnaire, et quelle rupture marque-t-il avec les sources du droit de l'Ancien Régime ? (/4)",
+   "reponse": "Sous l'Ancien Régime, le droit procédait d'un pluralisme assumé : coutumes locales, droits savants, ordonnances royales et jurisprudence coexistaient selon des logiques de subsidiarité et de territorialité. Le légicentrisme révolutionnaire rompt radicalement avec cette logique en s'appuyant sur trois paradigmes nouveaux : la nation souveraine, qui remplace le roi comme titulaire de la souveraineté ; la séparation des pouvoirs ; l'égalité devant la loi, qui interdit toute justification par la naissance. Dans ce cadre, la loi, expression de la volonté générale proclamée par l'article 6 de la Déclaration des droits de l'homme et du citoyen, devient l'unique source normative légitime, supérieure même au roi selon la Constitution de 1791. Les autres sources héritées de l'Ancien Droit sont reléguées : la coutume, jugée archaïque et inégalitaire, perd son rôle central, et le juge, simple « bouche de la loi », n'a plus de pouvoir d'interprétation."
+  },
+  {
+   "id": "histoire-p2-1-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Facile",
+   "question": "« Si un homme a volé le bien d'un dieu ou d'un palais, cet homme sera mis à mort ; et celui qui aura reçu de sa main l'objet volé sera mis à mort lui aussi. » (Exercice d'entraînement : formule reconstituée sur le modèle des dispositions du Code de Hammurabi ; elle n'est pas présentée comme une citation d'époque authentifiée.)\n\nQu'est-ce qui, dans la structure même de cette formule, permet de dire qu'elle relève de la « casuistique » plutôt que d'une règle générale et abstraite ? (/3)",
+   "reponse": "La casuistique est la méthode consistant à énoncer le droit par une succession de solutions d'espèce (« si un homme a fait ceci, alors… ») plutôt que par des règles générales et abstraites. La formule qualifie une situation concrète précise — le vol d'un bien appartenant à un dieu ou à un palais — et lui associe directement une peine fixe, sans énoncer de principe général applicable à toute forme de vol. C'est exactement la structure des dispositions attribuées au Code de Hammurabi : un droit du XVIIIe siècle avant notre ère qui procède par hypothèses successives, non par catégories abstraites comme le fera un code moderne."
+  },
+  {
+   "id": "histoire-p2-1-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Facile",
+   "question": "« Si un homme a volé le bien d'un dieu ou d'un palais, cet homme sera mis à mort ; et celui qui aura reçu de sa main l'objet volé sera mis à mort lui aussi. » (Exercice d'entraînement : formule reconstituée sur le modèle des dispositions du Code de Hammurabi ; elle n'est pas présentée comme une citation d'époque authentifiée.)\n\nLa sanction évoquée ici (la mise à mort du voleur comme de son receleur) illustre quel principe pénal que l'on retrouve ailleurs dans le droit mésopotamien, et en quoi consiste-t-il ? (/3)",
+   "reponse": "Il s'agit de la loi du Talion, principe souvent appliqué par le Code de Hammurabi, qui fait correspondre à la gravité du fait une peine équivalente ou fixe (« œil pour œil, dent pour dent »). Ce principe illustre un point de méthode important pour le cours : la légalité criminelle, l'idée que la loi doit fixer par avance les peines, n'est pas une invention de l'Ancien Régime français ; on en trouve déjà une application dans ce droit mésopotamien du XVIIIe siècle avant notre ère, bien antérieur."
+  },
+  {
+   "id": "histoire-p2-1-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Facile",
+   "question": "« Si un homme a volé le bien d'un dieu ou d'un palais, cet homme sera mis à mort ; et celui qui aura reçu de sa main l'objet volé sera mis à mort lui aussi. » (Exercice d'entraînement : formule reconstituée sur le modèle des dispositions du Code de Hammurabi ; elle n'est pas présentée comme une citation d'époque authentifiée.)\n\nCe type de disposition pénale et commerciale occupe une place centrale dans les tablettes cunéiformes retrouvées ; qu'est-ce que cette abondance révèle, a contrario, sur l'état du droit public mésopotamien ? (/4)",
+   "reponse": "Les tablettes cunéiformes transmettent en abondance du droit pénal, des contrats et du commerce — les commerçants écrivaient pour se prémunir des litiges — ce qui en fait surtout un droit privé dans sa forme écrite. A contrario, il n'existe aucun véritable droit public écrit en Mésopotamie : l'organisation des cités-États, la légitimité divine du roi, intermédiaire entre les hommes et la divinité sans être lui-même un dieu, restent connues de manière indirecte, par la pratique institutionnelle, non par des textes qui les décriraient précisément. Il n'existe pas davantage de doctrine, au sens de juristes réfléchissant sur le droit pour lui-même, contrairement à ce que produira Rome plus tard."
+  },
+  {
+   "id": "histoire-p2-2-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Jusqu'à ce jour, seuls ceux qui siègent parmi les nobles connaissaient la règle ; qu'elle soit désormais gravée et exposée, afin que le pauvre comme le riche sache ce qui lui est permis et ce qui lui est défendu. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la réforme attribuée à Dracon ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nÀ quelle réforme précise de l'histoire du droit athénien ce texte fait-il référence, et quel problème cette réforme vient-elle résoudre ? (/3)",
+   "reponse": "Ce texte renvoie à la publication du droit par le législateur Dracon. Jusque-là, le droit athénien reposait sur des coutumes connues des seuls aristocrates, qui pouvaient en abuser face aux « gens d'en bas ». En rendant le droit public et accessible à tous, Dracon met fin à ce monopole de la connaissance juridique : c'est un progrès réel vers la démocratisation de l'accès au droit, même s'il ne change rien, dans l'immédiat, à qui fait le droit."
+  },
+  {
+   "id": "histoire-p2-2-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Jusqu'à ce jour, seuls ceux qui siègent parmi les nobles connaissaient la règle ; qu'elle soit désormais gravée et exposée, afin que le pauvre comme le riche sache ce qui lui est permis et ce qui lui est défendu. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la réforme attribuée à Dracon ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nLe texte évoque « le pauvre comme le riche » : quelle institution, créée plus tard par Solon, viendra corriger une inégalité de fait qui subsistait malgré cette publication ? (/3)",
+   "reponse": "Il s'agit du misthos, une indemnité instituée pour l'ecclesia, l'assemblée réunissant tous les citoyens. Malgré la publication du droit, l'ecclesia restait en effet dominée de fait par les aristocrates, seuls à disposer du temps nécessaire pour y siéger faute d'indemnité : connaître le droit ne suffisait pas à y participer réellement. Le misthos permet enfin aux citoyens les plus modestes de délaisser leur travail pour siéger à l'assemblée."
+  },
+  {
+   "id": "histoire-p2-2-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Jusqu'à ce jour, seuls ceux qui siègent parmi les nobles connaissaient la règle ; qu'elle soit désormais gravée et exposée, afin que le pauvre comme le riche sache ce qui lui est permis et ce qui lui est défendu. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la réforme attribuée à Dracon ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nCe progrès dans la connaissance du droit a-t-il, à lui seul, démocratisé l'élaboration du droit athénien ? Justifiez en citant l'institution qui continue d'en limiter la portée. (/4)",
+   "reponse": "Non : la publication du droit par Dracon ne change d'abord rien à qui fait le droit, seulement à qui peut le connaître. L'aréopage, conseil des anciens de composition exclusivement aristocratique, continue de jouer un rôle majeur dans l'élaboration du droit, indépendamment de sa publication. Ce n'est que progressivement, avec les réformes de Solon — facilitation de l'accès à l'assemblée, création de l'action populaire permettant à tout citoyen d'engager des poursuites, création de l'héliée — que la démocratisation se prolonge au-delà de la seule connaissance du droit."
+  },
+  {
+   "id": "histoire-p2-3-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Qu'aucun magistrat, fût-il revêtu de l'impérium, ne touche à la personne du tribun sous peine de mort ; et si la plèbe le juge nécessaire, qu'il puisse seul arrêter l'effet d'une loi votée, quand bien même elle aurait recueilli la majorité des suffrages. » (Exercice d'entraînement : formule reconstituée dans l'esprit des prérogatives attribuées au tribunat de la plèbe ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nIdentifiez les deux prérogatives du tribun de la plèbe évoquées successivement dans ce texte, et nommez-les avec précision. (/3)",
+   "reponse": "Le texte évoque d'abord l'inviolabilité du tribun de la plèbe : on ne peut le toucher sous peine de mort, quel que soit le magistrat en cause, fût-il détenteur de l'impérium. Il évoque ensuite le droit de veto, qui permet au tribun de s'opposer à une loi déjà votée, même à la majorité. Ces deux prérogatives sont créées après la sécession de la plèbe, pour donner à cette dernière, qui n'avait initialement ni droits ni accès aux charges publiques, un contre-pouvoir réel face aux patriciens."
+  },
+  {
+   "id": "histoire-p2-3-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Qu'aucun magistrat, fût-il revêtu de l'impérium, ne touche à la personne du tribun sous peine de mort ; et si la plèbe le juge nécessaire, qu'il puisse seul arrêter l'effet d'une loi votée, quand bien même elle aurait recueilli la majorité des suffrages. » (Exercice d'entraînement : formule reconstituée dans l'esprit des prérogatives attribuées au tribunat de la plèbe ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nLe texte précise que la protection du tribun vaut même face à un magistrat « revêtu de l'impérium » : que faut-il comprendre par ce terme, et pourquoi cette précision est-elle significative ? (/4)",
+   "reponse": "L'impérium est le pouvoir suprême de commandement civil et militaire, jadis détenu par le roi puis confié, sous la République, aux consuls et aux préteurs pour la durée limitée de leur charge. Préciser que l'inviolabilité du tribun vaut même face à un magistrat détenteur de l'impérium souligne que le tribunat constitue un contre-pouvoir opposable aux plus hautes magistratures de la République, et pas seulement aux magistratures inférieures : c'est bien un rééquilibrage entre patriciens, qui monopolisent les magistratures ordinaires, et plébéiens."
+  },
+  {
+   "id": "histoire-p2-3-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Qu'aucun magistrat, fût-il revêtu de l'impérium, ne touche à la personne du tribun sous peine de mort ; et si la plèbe le juge nécessaire, qu'il puisse seul arrêter l'effet d'une loi votée, quand bien même elle aurait recueilli la majorité des suffrages. » (Exercice d'entraînement : formule reconstituée dans l'esprit des prérogatives attribuées au tribunat de la plèbe ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nEn quoi ce droit de veto, bien qu'institué comme contre-pouvoir légitime, a-t-il fini par révéler les limites de ce dispositif institutionnel romain ? (/3)",
+   "reponse": "Le droit de veto du tribun de la plèbe, conçu pour protéger la partie la plus nombreuse du corps social, a rapidement donné lieu à des abus : un contre-pouvoir mal borné peut également bloquer le fonctionnement normal des institutions, un seul homme pouvant paralyser une décision votée à la majorité. Cela révèle que le système magistratuel romain, pensé pour limiter le pouvoir par l'annualité, la séparation des pouvoirs et le cursus honorum, portait aussi en lui les germes de ses propres débordements."
+  },
+  {
+   "id": "histoire-p2-4-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Que celui qui gouverne le peuple sache qu'il n'est pas maître mais serviteur : il doit régner avec équité et justice, procurer la paix, défendre les églises, les veuves, les orphelins et les indigents, et n'en rendre compte, à sa mort, qu'à Dieu seul. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la définition du ministère royal donnée par Jonas d'Orléan vers 830 ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nQuelle conception carolingienne du pouvoir royal ce texte théorise-t-il, et quel terme technique la désigne ? (/3)",
+   "reponse": "Ce texte théorise le ministère royal : la conception carolingienne selon laquelle le roi est un ministre, un serviteur de Dieu et du peuple qui lui est confié. Cette définition est donnée vers 830 par l'évêque Jonas d'Orléan. Le roi n'est donc plus seulement un chef de guerre : il doit s'armer de vertus — être juste, modeste, raisonnable."
+  },
+  {
+   "id": "histoire-p2-4-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Que celui qui gouverne le peuple sache qu'il n'est pas maître mais serviteur : il doit régner avec équité et justice, procurer la paix, défendre les églises, les veuves, les orphelins et les indigents, et n'en rendre compte, à sa mort, qu'à Dieu seul. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la définition du ministère royal donnée par Jonas d'Orléan vers 830 ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nLe texte précise que le roi ne rend compte « qu'à Dieu seul » : à quelle transformation antérieure de la légitimité royale carolingienne cette formule fait-elle écho ? (/4)",
+   "reponse": "Elle fait écho au sacre, apparu avec les Carolingiens pour compenser, chez Pépin le Bref, l'absence de légitimité héréditaire mérovingienne. Le moment décisif de cette cérémonie, l'onction du saint chrême, rend le roi sacré, « élu de Dieu », ce qui rend sa personne inviolable — s'en prendre à lui devient un sacrilège. L'idée que le roi ne répond qu'à Dieu découle directement de cette sacration, qui brouille les frontières entre le religieux et le politique : on parle de théocratie royale lorsque ce couple est dominé par le roi."
+  },
+  {
+   "id": "histoire-p2-4-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Moyen",
+   "question": "« Que celui qui gouverne le peuple sache qu'il n'est pas maître mais serviteur : il doit régner avec équité et justice, procurer la paix, défendre les églises, les veuves, les orphelins et les indigents, et n'en rendre compte, à sa mort, qu'à Dieu seul. » (Exercice d'entraînement : formule reconstituée dans l'esprit de la définition du ministère royal donnée par Jonas d'Orléan vers 830 ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nEn quoi cette conception du pouvoir comme service s'articule-t-elle avec le développement, à la même époque, des liens de fidélité entre seigneurs et vassaux ? (/3)",
+   "reponse": "À la même époque se développe la vassalité, évolution de la commendatio mérovingienne : un serment de fidélité lie désormais le vassal à son seigneur, en échange d'un bénéfice (une terre) et d'un service principalement militaire. Le capitulaire de Mersen (847) généralise ces liens en voulant que tout homme libre devienne vassal d'un seigneur. Ce double mouvement — un roi « ministre » au sommet, des liens de fidélité généralisés à la base — visait à consolider l'ordre carolingien, mais la seconde dynamique affaiblira paradoxalement le pouvoir royal qu'elle était censée renforcer."
+  },
+  {
+   "id": "histoire-p2-5-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« Le fief que je tiens de mon seigneur, je le tiens de lui et de nul autre ; mais la terre que je possède en propre, sans la devoir à personne, je la possède comme si elle n'avait jamais appartenu qu'à moi. » (Exercice d'entraînement : formule reconstituée pour illustrer la distinction féodale entre terres tenues en fief et terres libres de toute obligation ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nNommez juridiquement les deux catégories de terres évoquées dans ce texte et caractérisez chacune d'elles. (/4)",
+   "reponse": "La première phrase décrit un fief, terre seigneuriale concédée dans le cadre des relations féodo-vassaliques : son détenteur la tient d'un seigneur déterminé, à l'exclusion de tout autre, ce qui suppose un lien d'hommage. La seconde phrase décrit un alleu, terre libre de toute obligation envers un seigneur : son propriétaire n'a ni corvées ni cens à verser, à la différence des terres roturières classiques concédées sous le régime seigneurial."
+  },
+  {
+   "id": "histoire-p2-5-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« Le fief que je tiens de mon seigneur, je le tiens de lui et de nul autre ; mais la terre que je possède en propre, sans la devoir à personne, je la possède comme si elle n'avait jamais appartenu qu'à moi. » (Exercice d'entraînement : formule reconstituée pour illustrer la distinction féodale entre terres tenues en fief et terres libres de toute obligation ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nL'expression « je le tiens de lui et de nul autre » renvoie à quelle forme précise d'hommage féodal, et en quoi se distingue-t-elle de sa forme alternative ? (/3)",
+   "reponse": "Il s'agit de l'hommage lige, fidélité totale et prioritaire envers un seul seigneur. Il se distingue de l'hommage simple, qui permet à un vassal de s'engager envers un autre seigneur de manière plus limitée, sans exclusivité absolue. Cette distinction est importante à l'époque féodale, où un même vassal peut avoir plusieurs seigneurs par hommage simple, mais un seul auquel il doit l'hommage lige."
+  },
+  {
+   "id": "histoire-p2-5-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« Le fief que je tiens de mon seigneur, je le tiens de lui et de nul autre ; mais la terre que je possède en propre, sans la devoir à personne, je la possède comme si elle n'avait jamais appartenu qu'à moi. » (Exercice d'entraînement : formule reconstituée pour illustrer la distinction féodale entre terres tenues en fief et terres libres de toute obligation ; elle n'est pas présentée comme une citation authentique d'époque.)\n\nResituez cette distinction entre fief et terre libre dans le cadre plus général de la fragmentation du pouvoir à l'époque féodale décrite par le cours. (/3)",
+   "reponse": "À l'époque féodale, le pouvoir se fragmente au niveau de la seigneurie : chaque seigneur impose sa propre loi sur son territoire, rend lui-même la justice, et perçoit cens et corvées sur les terres roturières et serviles qu'il concède. La distinction entre fief (lien de dépendance) et alleu (terre libre) illustre que le pouvoir repose alors moins sur des liens personnels que sur la possession de la terre : c'est elle, plus que l'identité du possesseur, qui structure l'autorité, faisant de chaque seigneurie une entité quasi indépendante pendant que l'administration royale centrale devient résiduelle."
+  },
+  {
+   "id": "histoire-p2-6-1",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« La loi étant l'expression de la volonté générale, tous les citoyens ont droit de concourir personnellement, ou par leurs représentants, à sa formation ; elle doit être la même pour tous, soit qu'elle protège, soit qu'elle punisse. » (Exercice d'entraînement reprenant l'esprit de l'article 6 de la Déclaration des droits de l'homme et du citoyen du 26 août 1789 ; à utiliser ici comme support d'analyse, non comme fac-similé officiel du texte.)\n\nQuel principe révolutionnaire cet article consacre-t-il, et en quoi rompt-il avec la conception des sources du droit propre à l'Ancien Régime ? (/4)",
+   "reponse": "Cet article consacre le légicentrisme : il place la loi, expression de la volonté générale, au cœur du système juridique, en rupture avec le pluralisme de l'Ancien Droit — coutumes locales, droits savants, ordonnances royales et jurisprudence, qui coexistaient alors selon des logiques de subsidiarité et de territorialité. Désormais, la loi devient la norme suprême, supérieure même au roi selon la Constitution de 1791 (« il n'y a point en France d'autorité supérieure à la loi »), tandis que les autres sources du droit sont reléguées, jugées archaïques et inégalitaires."
+  },
+  {
+   "id": "histoire-p2-6-2",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« La loi étant l'expression de la volonté générale, tous les citoyens ont droit de concourir personnellement, ou par leurs représentants, à sa formation ; elle doit être la même pour tous, soit qu'elle protège, soit qu'elle punisse. » (Exercice d'entraînement reprenant l'esprit de l'article 6 de la Déclaration des droits de l'homme et du citoyen du 26 août 1789 ; à utiliser ici comme support d'analyse, non comme fac-similé officiel du texte.)\n\nL'article précise que la loi « doit être la même pour tous » : à quel nouveau paradigme révolutionnaire, distinct de la loi elle-même, cette exigence renvoie-t-elle ? (/3)",
+   "reponse": "Elle renvoie au paradigme de l'égalité devant la loi, l'un des trois nouveaux paradigmes qui fondent la mutation révolutionnaire des sources du droit, avec la nation souveraine — qui remplace le roi comme titulaire de la souveraineté — et la séparation des pouvoirs. Cette égalité ne peut plus être fondée sur la naissance ou sur des privilèges hérités, contrairement au système des ordres et des corps de l'Ancien Régime."
+  },
+  {
+   "id": "histoire-p2-6-3",
+   "matiere": "histoire",
+   "type": "Analyse d'extrait",
+   "categorie": "Analyse d'extrait · Difficile",
+   "question": "« La loi étant l'expression de la volonté générale, tous les citoyens ont droit de concourir personnellement, ou par leurs représentants, à sa formation ; elle doit être la même pour tous, soit qu'elle protège, soit qu'elle punisse. » (Exercice d'entraînement reprenant l'esprit de l'article 6 de la Déclaration des droits de l'homme et du citoyen du 26 août 1789 ; à utiliser ici comme support d'analyse, non comme fac-similé officiel du texte.)\n\nQuelle conséquence ce principe a-t-il sur le rôle du juge, et en quoi cette conséquence marque-t-elle une rupture avec la fonction créatrice que pouvait exercer, à Rome, le préteur par son édit ? (/3)",
+   "reponse": "Dans le cadre du légicentrisme, le juge n'a plus de pouvoir d'interprétation : il applique la loi de manière mécanique, en simple « bouche de la loi ». C'est l'inverse du rôle du préteur romain qui, en accordant ou refusant une action par son édit annuel, créait de fait un droit nouveau — le droit prétorien — avant que l'édit perpétuel de 130 apr. J.-C. ne fige ce pouvoir créateur. Le légicentrisme révolutionnaire pousse cette logique de limitation du juge jusqu'à son terme, en lui retirant toute marge d'interprétation face à la loi écrite."
+  },
+  {
+   "id": "histoire-cp-1",
+   "matiere": "histoire",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Un litige entre un Gallo-romain et un Franc salien\n\nSous le règne des premiers rois mérovingiens, un marchand gallo-romain, resté de culture et de religion romaines, conclut un contrat de prêt avec un Franc salien installé dans le même royaume. Un désaccord survient sur le remboursement de la dette. Le Franc invoque la loi salique ; le Gallo-romain affirme qu'elle ne le concerne pas.\n\nÀ l'époque franque, quelle loi s'applique à chacune des deux parties, et qui doit-on consulter pour trancher un tel litige entre personnes soumises à des lois différentes ?",
+   "reponse": "Le royaume des Francs fonctionne, à cette époque, selon le système de la personnalité des lois : chacun reste soumis à la loi de son peuple d'origine, quel que soit l'endroit où il se trouve. Le Gallo-romain reste donc soumis au droit romain — en pratique, au bréviaire d'Alaric, résumé du droit romain rédigé pour les populations romaines des royaumes barbares — tandis que le Franc salien applique la loi salique, loi personnelle de son peuple. Le Gallo-romain a donc raison : la loi salique ne le concerne pas en tant que telle. Un tel conflit entre deux lois personnelles différentes, par exemple pour déterminer la loi applicable à un contrat ou à une créance entre personnes de statuts différents, est précisément ce qui rend le système de la personnalité des lois compliqué en pratique. Il faut alors recourir aux rachimbourgs, spécialistes connaissant l'ensemble des lois personnelles en présence (loi salique, bréviaire d'Alaric, Code Euric, loi Gombette, loi ripuaire…), seuls en mesure de déterminer la règle applicable à ce type de situation mixte."
+  },
+  {
+   "id": "histoire-cp-2",
+   "matiere": "histoire",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Un roi prisonnier promet de céder une province\n\nCapturé par un souverain étranger à l'issue d'une défaite militaire, un roi de France, pour obtenir sa libération, s'engage par un traité à céder à son vainqueur une grande province faisant partie du domaine de la Couronne.\n\nCet engagement, une fois le roi libéré, est-il juridiquement valide et doit-il être exécuté ?",
+   "reponse": "Non, cet engagement n'est pas valable. Les lois fondamentales du royaume reposent sur le principe de l'indisponibilité de la couronne, défendu par le juriste Jean de Terre Vermeil après le traité de Troyes (1420) : la couronne de France relève du droit public, non du droit privé, ce qui rend la succession et le domaine royal insusceptibles d'être cédés par la seule volonté — même libre — du roi. Le domaine de la Couronne est de surcroît inaliénable, principe précisé par l'édit de Moulins (1566). Le cas est d'autant plus net ici que le consentement du roi n'a pas été donné librement, mais sous la contrainte de sa captivité : le précédent historique est celui de François Ier, prisonnier de Charles Quint, dont l'engagement de céder la Bourgogne n'a jamais été valide pour cette même raison. Le roi ne peut donc ni abdiquer, ni renoncer par anticipation à ses droits, ni aliéner le domaine royal : l'engagement pris sous la contrainte de la captivité est sans valeur juridique et ne lie pas la Couronne."
+  },
+  {
+   "id": "histoire-cp-3",
+   "matiere": "histoire",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Un péril grave menace la République romaine\n\nUne armée ennemie s'approche de Rome. Le sénat estime que la situation exige une décision rapide, qu'un débat entre les deux consuls en exercice, ou devant le sénat lui-même, retarderait dangereusement.\n\nQuelle magistrature extraordinaire romaine permet de répondre à une telle situation, et quelles limites strictes encadrent son exercice ?",
+   "reponse": "Il s'agit de la dictature, magistrature extraordinaire instituée précisément pour faire face rapidement à un péril grave que le débat sénatorial retarderait. À la différence des magistratures ordinaires, elle ne connaît ni collégialité (un seul homme, le dictateur, exerce le pouvoir, sans collègue pour le contrebalancer) ni annualité : mais elle reste strictement limitée à six mois, au terme desquels le dictateur doit impérativement rendre le pouvoir. Cette magistrature, bien qu'exceptionnelle, demeure donc légale et temporaire, encadrée par la Constitution romaine elle-même — ce qui la distingue nettement de la dictature au sens moderne du terme, qui désigne un pouvoir arbitraire et sans limite de durée. Elle a directement inspiré l'article 16 de la Constitution française de 1958, qui confère au président de la République des pouvoirs exceptionnels en cas de péril grave et immédiat."
+  },
+  {
+   "id": "histoire-diss-1",
+   "matiere": "histoire",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Le sacre a-t-il renforcé ou fragilisé le pouvoir royal carolingien ? »",
+   "reponse": "**I. Un renforcement décisif de la légitimité royale**\nA. Une réponse à un défaut de légitimité : Pépin le Bref, non mérovingien, sacré en 751 ; L'onction du saint chrême : un roi désormais inviolable et « élu de Dieu » ; Le couronnement impérial de Charlemagne en 800, à Rome, par le pape\nB. Une conception exigeante du pouvoir comme service : Le roi « ministre » de Dieu et du peuple selon Jonas d'Orléan (vers 830) ; Une obligation de justice, d'équité, de protection des plus faibles ; Une légitimité qui dépasse la seule force militaire du chef de guerre\n**II. Des effets fragilisants sur le temps long**\nA. Une confusion croissante du religieux et du politique : La théocratie royale, où le couple religion-royauté est dominé par le roi mais peut se retourner ; Le droit de regard croissant du clergé sur le pouvoir royal ; Un pouvoir royal de moins en moins maître de sa propre légitimité\nB. Une vassalité généralisée qui se retourne contre le roi : Le capitulaire de Mersen (847) : tout homme libre doit avoir un seigneur ; Des seigneurs de plus en plus puissants grâce à leurs propres vassaux ; Conclusion : un instrument de cohésion devenu, à terme, facteur de dislocation du pouvoir carolingien\n\n**Conseil :** Bien distinguer le sacre de Pépin le Bref (751), le baptême de Clovis (496, ouvert à toute la population, sans effet de sacration) et le couronnement impérial de Charlemagne (800) : trois cérémonies distinctes, de nature et de portée différentes. Terminer en montrant que le sacre légitime mais ne suffit jamais, seul, à préserver un pouvoir de sa propre dislocation — ce que confirmera l'effondrement carolingien du IXe-Xe siècle."
+  },
+  {
+   "id": "histoire-diss-2",
+   "matiere": "histoire",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Le passage de la suzeraineté à la souveraineté est-il seulement une affaire de politique intérieure ? »",
+   "reponse": "**I. Une affirmation d'abord intérieure**\nA. L'extension du domaine royal : La théorie de la mouvance, développée par Suger sous Louis VI le Gros ; Mariages, cessions (le Dauphiné), conquêtes : les instruments de l'extension territoriale ; L'exemple de la Normandie, reprise à Jean sans Terre en 1204\nB. Le recouvrement des prérogatives régaliennes : La paix du roi (1155, ordonnance de Soissons), avec l'accord des seigneurs ; Un pouvoir législatif encore négocié, non imposé ; Une souveraineté en construction, pas encore acquise\n**II. Une affirmation nécessairement extérieure**\nA. L'indépendance face à l'empereur : La décrétale Per venerabilem (1202) : aucun supérieur temporel au roi de France ; La victoire de Philippe Auguste à Bouvines (1214) sur l'empereur et le roi d'Angleterre coalisés ; Une bataille symbolique : tous les seigneurs du royaume combattent volontairement derrière le roi\nB. L'indépendance face au pape : Le procès de l'évêque Bernard Saisset et la bulle Unam sanctam de Boniface VIII ; L'attentat d'Anagni et l'installation d'un pape français à Avignon ; Conclusion : le gallicanisme, aboutissement institutionnel de cette double affirmation intérieure et extérieure\n\n**Conseil :** Ne pas confondre suzeraineté (lien personnel avec les vassaux directs, fondé sur l'hommage) et souveraineté (autorité sur l'ensemble du royaume, sans puissance supérieure, telle que la théorisera plus tard Jean Bodin). Bien montrer que la souveraineté ne se construit jamais sur un seul front : l'extension du domaine royal à l'intérieur ne suffit pas sans le refus simultané de toute tutelle impériale ou pontificale à l'extérieur."
+  },
+  {
+   "id": "orga-cp-1",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le petit litige de consommation\n\nUn consommateur assigne un vendeur devant le tribunal judiciaire pour un litige portant sur 4 000 €. Le tribunal rend son jugement et condamne le vendeur.\n\nLe vendeur, mécontent, peut-il faire appel ? À défaut, quelle voie de recours lui reste-t-il ?",
+   "reponse": "Non, l'appel est fermé : les litiges civils d'un montant inférieur ou égal à 5 000 € sont jugés en premier et dernier ressort devant le tribunal judiciaire. Le jugement est donc rendu en premier et dernier ressort. Le vendeur ne peut toutefois pas être privé de tout recours : le pourvoi en cassation reste ouvert de plein droit, même en premier et dernier ressort, car la Cour de cassation ne constitue pas un degré de juridiction supplémentaire mais contrôle la bonne application du droit."
+  },
+  {
+   "id": "orga-cp-2",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le licenciement contesté\n\nUne salariée de droit privé conteste son licenciement qu'elle estime sans cause réelle et sérieuse. Devant la juridiction saisie, les six conseillers se partagent à égalité sur la solution à retenir.\n\nQuelle juridiction est compétente, et comment l'affaire peut-elle néanmoins être tranchée malgré ce partage des voix ?",
+   "reponse": "Le litige relève du conseil de prud'hommes, juridiction civile spéciale prévue par le Code du travail, compétente pour les litiges nés du contrat de travail, composée à parité d'employeurs et de salariés. En cas de partage des voix — ce qui survient dans environ 20 % des affaires — un juge départiteur, magistrat professionnel du tribunal judiciaire, est appelé pour dégager une majorité et trancher le litige."
+  },
+  {
+   "id": "orga-cp-3",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le fonctionnaire sanctionné\n\nUn agent public conteste la sanction disciplinaire que lui a infligée son administration-employeur.\n\nCe fonctionnaire peut-il saisir le conseil de prud'hommes comme le ferait un salarié de droit privé ? Quelle est la juridiction réellement compétente ?",
+   "reponse": "Non : le conseil de prud'hommes n'est pas compétent pour les litiges concernant les fonctionnaires, qui relèvent du juge administratif. L'agent doit donc saisir le tribunal administratif, juridiction de droit commun du premier degré de l'ordre administratif, compétente notamment pour les conflits entre agents publics et leur administration-employeur (sanction disciplinaire, ancienneté)."
+  },
+  {
+   "id": "orga-cp-4",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "L'appel d'une condamnation correctionnelle\n\nUne personne poursuivie pour un vol simple est condamnée par le tribunal correctionnel, statuant à juge unique, à une peine d'emprisonnement.\n\nQuelle voie de recours s'ouvre à elle en premier lieu, devant quelle formation, et quelle voie reste ensuite ouverte ?",
+   "reponse": "La condamnée peut faire appel devant la cour d'appel, et plus précisément devant la chambre des appels correctionnels, qui rejuge l'affaire en fait et en droit et peut confirmer, infirmer ou réformer le jugement. Si elle conteste encore la décision rendue en appel, elle peut former un pourvoi en cassation devant la chambre criminelle de la Cour de cassation, qui ne rejugera que la bonne application du droit, sans revenir sur les faits souverainement appréciés par les juges du fond."
+  },
+  {
+   "id": "orga-cp-5",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Le conflit de compétence entre les deux ordres\n\nUn administré, victime d'un dommage causé par un ouvrage public, assigne la collectivité propriétaire devant le juge judiciaire. Le préfet estime que seul le juge administratif est compétent pour ce type de litige et entend s'y opposer.\n\nQuelle procédure le préfet doit-il suivre pour faire trancher ce désaccord de compétence, et devant quelle juridiction aboutit-elle ?",
+   "reponse": "Il s'agit d'un conflit positif, puisque le préfet estime que le juge judiciaire, saisi, est en réalité incompétent au profit du juge administratif. Le préfet dépose un déclinatoire de compétence devant le juge judiciaire ; si celui-ci maintient sa compétence, le préfet prend un arrêté de conflit, qui a pour effet de dessaisir le juge judiciaire et de saisir le Tribunal des conflits, composé à parité de 4 magistrats de la Cour de cassation et de 4 membres du Conseil d'État, seul compétent pour déterminer l'ordre réellement compétent."
+  },
+  {
+   "id": "orga-cp-6",
+   "matiere": "orga",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "La détention provisoire décidée seul\n\nAu cours d'une information judiciaire pour crime, le juge d'instruction, convaincu de la nécessité d'écarter le mis en examen de la société, décide lui-même et seul de le placer en détention provisoire, sans saisir aucun autre magistrat.\n\nCette décision est-elle régulière ? Quelle règle le juge d'instruction a-t-il méconnue, et depuis quand ?",
+   "reponse": "Cette décision est irrégulière. Depuis la loi du 15 juin 2000, le pouvoir de placer en détention provisoire a été retiré au juge d'instruction et confié au juge des libertés et de la détention (JLD), magistrat du siège extérieur à l'instruction. Le juge d'instruction ne peut que saisir le JLD par une ordonnance motivée ; c'est le JLD seul qui statue, après une audience publique et contradictoire (publique seulement si la personne est majeure). Cette séparation garantit l'impartialité : le magistrat qui a réuni les charges contre le mis en examen n'est pas celui qui décide de le priver de liberté."
+  },
+  {
+   "id": "orga-diss-1",
+   "matiere": "orga",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Le dualisme juridictionnel français est-il justifié ? »",
+   "reponse": "**I. Un dualisme historiquement et théoriquement fondé**\nA. Un héritage révolutionnaire : La méfiance envers les parlements d'Ancien Régime ; Loi des 16 et 24 août 1790, décret du 2 septembre 1795 ; De la justice retenue à la justice déléguée : loi du 24 mai 1872, arrêt Cadot de 1889\nB. Une spécificité irréductible du droit administratif : TC, Blanco, 1873 : des règles propres à la responsabilité de l'État ; Les prérogatives de puissance publique et la logique d'intérêt général ; Un juge spécialisé qui a construit un droit protecteur : recours pour excès de pouvoir\n**II. Un dualisme coûteux pour le justiciable**\nA. La complexité de la répartition des compétences : La difficulté de qualifier le litige pour identifier le bon ordre ; Les blocs de compétence créés par la loi pour simplifier ; Le juge judiciaire, gardien de la liberté individuelle et de la propriété\nB. Le coût procédural du règlement des conflits : Conflit positif et conflit négatif devant le Tribunal des conflits : des procédures longues ; L'indemnisation du préjudice né de la durée excessive due au dualisme lui-même ; Conclusion : un principe justifié, une mise en œuvre à simplifier\n\n**Conseil :** Ne jamais dater l'arrêt Blanco de 1889 ni l'arrêt Cadot de 1873 (Blanco : 1873, Cadot : 1889). Rappeler que le Tribunal des conflits ne tranche jamais le fond du litige, sauf les deux exceptions du conflit de décisions contradictoires et de l'indemnisation pour durée excessive due au dualisme."
+  },
+  {
+   "id": "orga-diss-2",
+   "matiere": "orga",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « La création des cours criminelles départementales a-t-elle affaibli le jugement par le peuple en matière criminelle ? »",
+   "reponse": "**I. Une réforme qui retire le jury populaire pour une partie des crimes**\nA. Le champ des cours criminelles départementales : Crimes punis d'au plus 20 ans d'emprisonnement ; Commis par des majeurs non récidivistes ; 5 magistrats professionnels, sans jury, siégeant en formation collégiale\nB. Les objectifs affichés de la réforme du 1er janvier 2023 : Désengorger les cours d'assises ; Limiter les condamnations de la France par la CEDH pour délai déraisonnable ; Lutter contre la correctionnalisation des crimes\n**II. Un jugement par le peuple redistribué plutôt que supprimé**\nA. La cour d'assises reste compétente pour les crimes les plus graves : Crimes punis de plus de 20 ans, jusqu'à la perpétuité ; Crimes commis par des récidivistes ; 3 juges et 6 jurés populaires (9 en appel), délibérant ensemble sur la culpabilité puis sur la peine\nB. La correctionnalisation, un recul plus ancien et plus silencieux du jury : Avant 2023, des crimes étaient déjà requalifiés en délits pour échapper aux assises ; La réforme de 2023 vise justement à limiter cette pratique ; Conclusion : un jugement par le peuple réorganisé, non supprimé\n\n**Conseil :** Bien distinguer la cour criminelle départementale (5 magistrats, sans jury, crimes ≤ 20 ans, majeurs non récidivistes) de la cour d'assises (3 juges + 6 jurés en premier ressort, 9 en appel). Ne pas confondre cette réforme de 2023 avec celle de la loi du 15 juin 2000, qui a créé le juge des libertés et de la détention et ouvert l'appel contre les arrêts de cour d'assises."
+  },
+  {
+   "id": "methodo-cp-1",
+   "matiere": "methodo",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Problématiser un sujet au premier regard trompeur\n\nSujet de dissertation : « Le juge est-il un simple exécutant de la loi ? »\n\nRédigez la problématique qui en découlerait, puis justifiez en quelques phrases pourquoi elle évite les trois pièges classiques de la problématisation.",
+   "reponse": "Une problématique possible : « Dans quelle mesure l'office d'interprétation reconnu au juge lui permet-il, sans usurper la fonction du législateur, de faire évoluer le sens de la loi ? » Elle évite les trois pièges du cours. Ce n'est pas une reformulation du sujet : elle introduit une tension (interprétation / séparation des pouvoirs) absente de l'intitulé. Ce n'est pas une question fermée : y répondre par oui ou par non ferait retomber dans un plan « pour / contre » stérile. Elle n'est pas trop large : elle ne porte pas sur l'ensemble du rôle du juge, mais précisément sur sa marge d'interprétation face au texte."
+  },
+  {
+   "id": "methodo-cp-2",
+   "matiere": "methodo",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Construire des titres appariés et un chapeau\n\nIdée directrice d'un devoir sur « Le principe de laïcité en France » : la partie I démontre que le principe est solidement affirmé ; la partie II démontre qu'il connaît des limites.\n\nRédigez le titre de la partie I, le titre de la partie II (apparié au premier), puis le chapeau de la partie I annonçant deux sous-parties de votre choix.",
+   "reponse": "Titre I : « Un principe constitutionnel solidement affirmé ». Titre II (apparié) : « Un principe concrètement circonscrit ». Chapeau de la partie I : « La laïcité, proclamée par la loi du 9 décembre 1905 relative à la séparation des Églises et de l'État, a été élevée au rang de principe constitutionnel par l'article 1er de la Constitution de 1958 (A), avant de se traduire par une obligation de neutralité qui pèse sur l'État et ses agents (B). » Les deux titres se répondent par opposition (affirmé / circonscrit), sont nominaux et affirmatifs, et le chapeau annonce ses deux sous-parties en une phrase."
+  },
+  {
+   "id": "methodo-cp-3",
+   "matiere": "methodo",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Construire un syllogisme avec une condition d'entrée en vigueur\n\nUne loi prévoit qu'un nouveau droit entre en vigueur « dans des conditions fixées par décret ». Six mois après la publication de la loi, le décret n'est toujours pas paru. Un justiciable souhaite déjà se prévaloir de ce droit.\n\nConstruisez le syllogisme juridique complet (majeure, mineure, conclusion) permettant de répondre à la question de savoir si ce justiciable peut déjà se prévaloir du droit en cause.",
+   "reponse": "Majeure : une disposition législative qui subordonne elle-même son application à un décret n'est pas d'application immédiate : le droit qu'elle institue n'existe juridiquement qu'à compter de l'entrée en vigueur du décret attendu, et le grief tiré de son inapplication ne peut prospérer tant que ce décret n'est pas intervenu. Mineure : en l'espèce, la loi renvoie expressément à un décret pour fixer les conditions du droit institué, et ce décret n'a pas été publié six mois après la loi. Conclusion : le justiciable ne peut pas encore se prévaloir de ce droit ; son entrée en vigueur reste suspendue à la publication du décret."
+  },
+  {
+   "id": "methodo-cp-4",
+   "matiere": "methodo",
+   "type": "Cas pratique",
+   "categorie": "Cas pratique",
+   "question": "Passer de la fiche d'arrêt au plan de la note\n\nCass. civ. 1re, 4 décembre 2013, n° 12-26.066 : la Cour de cassation, statuant sur un moyen relevé d'office fondé sur l'article 8 de la Convention européenne des droits de l'homme, casse partiellement sans renvoi l'arrêt ayant annulé, sur le fondement de l'article 161 du code civil, le mariage de Mme Denise X... avec son ex-beau-père Raymond Y..., célébré en 1983 et resté sans opposition jusqu'au décès de ce dernier en 2005 ; elle retient que le prononcé de la nullité constituait une ingérence injustifiée dans le droit au respect de la vie privée et familiale de Mme X..., dès lors que l'union avait duré plus de vingt ans sans contestation.\n\nRédigez la problématique de la note d'arrêt, puis les deux titres de parties (I et II) d'un plan possible.",
+   "reponse": "Problématique : l'annulation d'un mariage entre alliés en ligne directe, prohibé par l'article 161 du code civil mais célébré sans opposition et resté sans contestation pendant plus de vingt ans jusqu'au décès de l'époux, peut-elle constituer une ingérence injustifiée dans le droit au respect de la vie privée et familiale du conjoint survivant, au sens de l'article 8 de la Convention européenne des droits de l'homme ? Titre I : « Une prohibition matrimoniale d'origine légale strictement appliquée par les juges du fond ». Titre II : « Une neutralisation par le contrôle de conventionnalité opéré d'office ». Les deux titres s'articulent par opposition : une prohibition d'abord strictement appliquée (I), puis neutralisée par le contrôle de conventionnalité que la Cour exerce de sa propre initiative (II)."
+  },
+  {
+   "id": "methodo-diss-1",
+   "matiere": "methodo",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « La séparation des pouvoirs est-elle encore d'actualité ? »",
+   "reponse": "**I. La persistance formelle de la séparation des pouvoirs**\nA. Un principe constitutionnel affirmé depuis la Révolution : Une répartition entre celui qui fait la loi, celui qui l'exécute et celui qui juge ; La distinction entre séparation souple et séparation stricte des pouvoirs ; Un principe repris, sous une forme de collaboration, par la Constitution de 1958\nB. Un principe toujours mobilisé comme référence : Le contrôle de constitutionnalité comme garde-fou de la répartition des compétences ; La séparation des pouvoirs invoquée dans le débat institutionnel contemporain ; Un vocabulaire (exécutif, législatif, judiciaire) resté structurant pour penser l'État\n**II. Les mécanismes qui la relativisent en pratique**\nA. Une prédominance de l'exécutif sur la procédure législative : Les ordonnances de l'article 38 de la Constitution ; L'engagement de la responsabilité du Gouvernement sur un texte, article 49 alinéa 3 ; La maîtrise de l'ordre du jour parlementaire par l'exécutif\nB. Une collaboration des pouvoirs plus qu'une séparation stricte : La Constitution de 1958 organise une collaboration entre les pouvoirs plutôt qu'une séparation stricte ; Le pouvoir réglementaire comme extension matérielle du pouvoir exécutif ; Une distinction qui reste un principe organisateur, sans en être plus l'application rigide\n\n**Conseil :** Respecter les six alinéas de l'introduction (accroche reliée au sujet, contexte, définitions — distinguer séparation souple et séparation stricte —, intérêt du sujet, problématique, annonce de plan impersonnelle). Les deux titres doivent être appariés (persistance formelle / relativisation pratique), nominaux et affirmatifs. Aucune conclusion : le II-B doit clore le raisonnement de lui-même."
+  },
+  {
+   "id": "methodo-diss-2",
+   "matiere": "methodo",
+   "type": "Dissertation",
+   "categorie": "Dissertation",
+   "question": "Proposez un plan détaillé pour le sujet : « Qu'est-ce qui distingue un véritable commentaire de texte juridique d'une dissertation déguisée ? »",
+   "reponse": "**I. Ce que le commentaire de texte n'est pas**\nA. Une paraphrase du texte : Redire le texte dans d'autres mots ne commente rien ; Une citation reformulée mais non analysée reste de la paraphrase ; Un plan qui reprend les cas du texte un par un, dans son ordre, n'est qu'une paraphrase organisée\nB. Une dissertation déguisée : Partir du thème du texte pour réciter le cours est un hors-sujet, même exact ; Une connaissance du cours qui n'éclaire aucune ligne précise du texte n'a pas sa place ; Le commentaire reste au service du texte, jamais l'inverse\n**II. Ce que le commentaire de texte est réellement**\nA. Un exercice fondé sur le triptyque citer, expliquer, apprécier : Citer un extrait court, entre guillemets, avec son numéro de ligne ; Expliquer : confronter la citation au droit positif, à la jurisprudence, à la doctrine ; Apprécier : ce que le texte apporte, ce qu'il omet, ce qu'il coûte\nB. Un plan choisi selon la nature du texte : Le plan linéaire pour un discours ou un texte chronologique ; Le plan thématique pour un texte doctrinal ou une décision de justice ; Dans tous les cas, un plan qui dégage une idée derrière la succession du texte, et non un simple résumé\n\n**Conseil :** Ce sujet porte sur la méthode elle-même : chaque sous-partie doit s'appuyer sur un exemple concret de ce qui distingue paraphrase, dissertation déguisée et vrai commentaire, plutôt que de rester abstraite. Garder l'architecture binaire habituelle (chapeaux, transitions, pas de conclusion) même pour un sujet méthodologique."
+  },
+  {
+   "id": "methodo-err-1",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Un titre formulé en question\n\nExtrait de copie :\nI. La souveraineté est-elle encore affirmée dans l'ordre interne ?\n    A. Une affirmation historique ancienne\n    B. Des remises en cause récentes\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** Le titre de la partie I est formulé comme une question, alors qu'un titre doit toujours être une affirmation nominale et non interrogative.\n\n**Correction :** Reformuler en affirmation : « I. Une souveraineté affirmée dans l'ordre interne ». La tension (affirmation / remises en cause) se retrouve dans l'appariement avec le titre de la partie II, par exemple « II. Une souveraineté relativisée par les engagements internationaux »."
+  },
+  {
+   "id": "methodo-err-2",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Une annonce de plan à la première personne\n\nExtrait de copie :\nNous verrons dans une première partie que la séparation des pouvoirs reste affirmée en théorie, puis nous montrerons dans une seconde partie qu'elle est fortement relativisée en pratique.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** L'annonce de plan est rédigée à la première personne du pluriel (« nous verrons », « nous montrerons »), alors qu'elle doit toujours être impersonnelle.\n\n**Correction :** « Il conviendra d'étudier la persistance formelle de la séparation des pouvoirs (I), avant d'envisager les mécanismes qui la relativisent en pratique (II). »"
+  },
+  {
+   "id": "methodo-err-3",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Une citation reformulée sans analyse (paraphrase)\n\nExtrait de copie :\nLe texte dit que le pouvoir vient du peuple, c'est-à-dire que c'est bien le peuple qui est à l'origine du pouvoir dans l'État.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** La phrase du texte est seulement redite avec d'autres mots, sans citation précise ni analyse juridique : c'est de la paraphrase, pas un commentaire, même si le vocabulaire est reformulé.\n\n**Correction :** « En affirmant que le pouvoir « vient du peuple » (l. 3), l'auteur reprend, sans le nommer, le principe de souveraineté populaire. » — citer précisément, avec le numéro de ligne, puis expliquer à l'aide d'une connaissance du cours."
+  },
+  {
+   "id": "methodo-err-4",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Des faits de l'espèce glissés dans la majeure\n\nExtrait de copie :\nMajeure : Monsieur X, locataire de son appartement depuis 2010 et n'ayant jamais été mis en demeure, bénéficie du droit au maintien dans les lieux prévu par la loi.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** La majeure cite déjà les faits de l'espèce (la date de location, l'absence de mise en demeure de Monsieur X) : elle n'est donc plus une proposition générale et abstraite, mais un mélange avec la mineure.\n\n**Correction :** Majeure : « Le locataire qui n'a pas été mis en demeure de quitter les lieux bénéficie du droit au maintien dans les lieux prévu par la loi. » Les faits (Monsieur X, depuis 2010) n'apparaissent que dans la mineure, qui les qualifie au regard de cette règle générale."
+  },
+  {
+   "id": "methodo-err-5",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Un plan thèse/antithèse sans démonstration\n\nExtrait de copie :\nI. Le juge doit se contenter d'appliquer la loi telle qu'elle est écrite.\nII. Au contraire, le juge doit l'interpréter librement selon les circonstances.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** Les deux parties se contentent de s'opposer frontalement (thèse / antithèse) sans que chacune démontre réellement quelque chose à partir de connaissances juridiques précises : c'est le piège du plan pour/contre.\n\n**Correction :** Chaque partie doit démontrer une proposition étayée. Par exemple : « I. Une liberté d'interprétation encadrée par la lettre du texte » / « II. Une liberté d'interprétation qui s'exerce aussi par la construction de principes » — deux titres appariés, chacun appuyé sur des arguments de droit."
+  },
+  {
+   "id": "methodo-err-6",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Une conclusion ajoutée en dissertation\n\nExtrait de copie :\nEn conclusion, nous avons vu que la séparation des pouvoirs reste un principe affirmé mais largement relativisé par la pratique institutionnelle de la Ve République.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** La dissertation juridique ne comporte pas de conclusion, contrairement à la philosophie ou à l'HGGSP : cet alinéa final est une erreur de méthode, quelle que soit la qualité de son contenu.\n\n**Correction :** Supprimer ce paragraphe. Le plan doit se suffire à lui-même : le devoir s'achève directement avec le dernier développement du II-B, sans phrase de synthèse ajoutée."
+  },
+  {
+   "id": "methodo-err-7",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Un problème de droit qui reprend les faits\n\nExtrait de copie :\nProblème de droit : Monsieur Y, locataire depuis 2015, qui n'a pas payé ses loyers de mars et avril, peut-il être expulsé de son logement par son bailleur Madame Z ?\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** Le problème de droit reprend en détail les faits de l'espèce (les noms des parties, les mois d'impayés) au lieu de se formuler comme une question synthétique et générale.\n\n**Correction :** « Le défaut de paiement répété du loyer justifie-t-il la résiliation du bail aux torts du locataire ? » — une question qui pourrait se poser indépendamment du cas précis, les faits restant dans la fiche (rubrique « faits ») et la qualification dans la solution."
+  },
+  {
+   "id": "methodo-err-8",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Un plan déséquilibré\n\nExtrait de copie :\nI. Les conditions de validité du contrat (trois sous-parties : le consentement, la capacité, le contenu licite)\nII. Les effets du contrat (une seule sous-partie : la force obligatoire)\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** La partie I compte trois sous-parties et la partie II une seule : ce déséquilibre signale presque toujours que la seconde partie n'a pas été suffisamment pensée au brouillon.\n\n**Correction :** Rééquilibrer en deux sous-parties par partie, par exemple : I. A. Le consentement et la capacité / B. Le contenu licite du contrat ; II. A. La force obligatoire entre les parties / B. Les effets à l'égard des tiers."
+  },
+  {
+   "id": "methodo-err-9",
+   "matiere": "methodo",
+   "type": "Erreur à corriger",
+   "categorie": "Erreur à corriger",
+   "question": "Une critique des faits dans une note d'arrêt\n\nExtrait de copie :\nOn peut regretter que les juges du fond aient mal apprécié la durée du mariage de Mme X... : en réalité, celui-ci n'a duré que dix-huit ans et non plus de vingt ans comme ils l'affirment.\n\nRepérez l'erreur et corrigez-la.",
+   "reponse": "**Erreur :** La note d'arrêt rediscute les faits tels que les juges du fond les ont établis, alors que les faits sont donnés et non discutables en note d'arrêt : seule leur qualification juridique peut être commentée.\n\n**Correction :** Ne jamais rouvrir le débat sur les faits. On peut en revanche apprécier la qualification qu'en tire la Cour (par exemple le caractère disproportionné de l'ingérence au regard de la durée de l'union), jamais la matérialité du fait lui-même."
+  }
+ ]
+}
