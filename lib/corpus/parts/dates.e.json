@@ -1,0 +1,300 @@
+[
+  {
+    "id": "dates-14",
+    "order": 14,
+    "title": "Élaborer une Constitution : les grandes dates françaises (1814-1958)",
+    "teaser": "Charte octroyée, Charte négociée, référendums de 1946, crise de 1877 et référendum de 1958.",
+    "minutes": 5,
+    "brief": [
+      "Les modes d'élaboration des Constitutions se lisent dans l'histoire française. La **Charte du 4 juin 1814** est **octroyée** par Louis XVIII après l'abdication de Napoléon Ier : décision unilatérale du souverain. La **Charte du 14 août 1830**, après les Trois Glorieuses, est au contraire **négociée** : les chambres amendent la Charte de 1814 le 7 août et Louis-Philippe l'accepte le 9 août — c'est la technique du **contrat**, que reprend la Constitution belge de 1831.",
+      "La IVe République illustre le mode démocratique le plus complet : le référendum du **21 octobre 1945** met en place une assemblée constituante, le premier projet est **rejeté le 5 mai 1946**, le second est **adopté le 13 octobre 1946**, et la Constitution est promulguée le **27 octobre 1946**. La Ve République naît d'un projet gouvernemental (loi du 3 juin 1958, Debré, comité consultatif constitutionnel) approuvé par le **référendum du 28 septembre 1958**.",
+      "Entre-temps, la **crise du 16 mai 1877** a fixé la pratique de la IIIe République : le président Mac-Mahon dissout la Chambre, les électeurs confirment la majorité républicaine, Gambetta l'enjoint de « se soumettre ou se démettre », et Mac-Mahon démissionne en 1879. Ses successeurs renoncent à la dissolution, ouvrant la voie au régime d'assemblée."
+    ],
+    "keyPoints": [
+      "4 juin 1814 : Charte octroyée (Louis XVIII) ; 14 août 1830 : Charte négociée (monarchie de Juillet).",
+      "1945-1946 : référendum du 21 octobre 1945, rejet du 5 mai 1946, adoption du 13 octobre 1946, Constitution du 27 octobre 1946.",
+      "16 mai 1877 : crise qui conduit à l'abandon de la dissolution et au régime d'assemblée ; 28 septembre 1958 : référendum d'adoption de la Constitution de la Ve République."
+    ],
+    "definitions": [
+      {
+        "term": "4 juin 1814",
+        "text": "Charte octroyée par Louis XVIII : exemple de la technique de l'octroi, décision unilatérale du souverain."
+      },
+      {
+        "term": "14 août 1830",
+        "text": "Charte de la monarchie de Juillet, négociée entre Louis-Philippe et les chambres : exemple de la technique du contrat."
+      },
+      {
+        "term": "16 mai 1877",
+        "text": "Début de la crise entre le président Mac-Mahon et la majorité républicaine ; elle aboutit à l'abandon de la dissolution sous la IIIe République."
+      },
+      {
+        "term": "13 octobre 1946",
+        "text": "Adoption par référendum du second projet de Constitution de la IVe République, après le rejet du premier le 5 mai 1946."
+      },
+      {
+        "term": "28 septembre 1958",
+        "text": "Référendum d'adoption de la Constitution de la Ve République, élaborée par le gouvernement de Charles de Gaulle."
+      }
+    ],
+    "exam": {
+      "kind": "question",
+      "question": "Montrez, à l'aide de dates précises, la diversité des modes d'élaboration des Constitutions françaises.",
+      "concise": "La France a connu des modes **autoritaires** — l'**octroi** de la Charte du **4 juin 1814**, le **contrat** de la Charte du **14 août 1830** — et des modes **démocratiques** : la IVe République combine une constituante élue après le référendum du **21 octobre 1945** et deux référendums (rejet le **5 mai 1946**, adoption le **13 octobre 1946**) ; la Ve République est adoptée par le référendum du **28 septembre 1958** sur un projet gouvernemental.",
+      "plan": [
+        {
+          "title": "I. Les modes autoritaires",
+          "children": [
+            {
+              "title": "A. L'octroi",
+              "points": [
+                "4 juin 1814",
+                "Louis XVIII et la Restauration",
+                "Une décision unilatérale"
+              ]
+            },
+            {
+              "title": "B. Le contrat",
+              "points": [
+                "14 août 1830",
+                "Les Trois Glorieuses",
+                "Une Charte négociée avec les chambres"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Les modes démocratiques",
+          "children": [
+            {
+              "title": "A. La IVe République",
+              "points": [
+                "21 octobre 1945 : référendum et constituante",
+                "5 mai 1946 : rejet du premier projet",
+                "13 octobre 1946 : adoption"
+              ]
+            },
+            {
+              "title": "B. La Ve République",
+              "points": [
+                "Loi du 3 juin 1958",
+                "Debré et le comité consultatif constitutionnel",
+                "28 septembre 1958 : référendum"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas inverser 1814 (octroi) et 1830 (contrat).",
+        "La Constitution de la IVe République date du 27 octobre 1946 ; le référendum d'adoption a eu lieu le 13 octobre."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La Charte octroyée par Louis XVIII date du :",
+        "choices": [
+          "4 juin 1814",
+          "14 août 1830",
+          "4 octobre 1958",
+          "27 octobre 1946"
+        ],
+        "answer": 0,
+        "why": "Après l'abdication de Napoléon Ier, Louis XVIII accorde une Charte à ses sujets."
+      },
+      {
+        "q": "Le premier projet de Constitution de la IVe République est rejeté le :",
+        "choices": [
+          "21 octobre 1945",
+          "5 mai 1946",
+          "13 octobre 1946",
+          "28 septembre 1958"
+        ],
+        "answer": 1,
+        "why": "Le second projet est adopté par référendum le 13 octobre 1946."
+      },
+      {
+        "q": "La crise du 16 mai 1877 oppose :",
+        "choices": [
+          "Charles X aux chambres",
+          "Mac-Mahon à la majorité républicaine",
+          "De Gaulle au Parlement",
+          "Thiers à Gambetta"
+        ],
+        "answer": 1,
+        "why": "Elle conduit à la démission de Mac-Mahon en 1879 et à l'abandon de la dissolution."
+      },
+      {
+        "q": "La Constitution de la Ve République est adoptée par référendum le :",
+        "choices": [
+          "3 juin 1958",
+          "28 septembre 1958",
+          "4 octobre 1958",
+          "6 novembre 1962"
+        ],
+        "answer": 1,
+        "why": "Elle est promulguée le 4 octobre 1958."
+      },
+      {
+        "q": "La Charte du 14 août 1830 illustre la technique :",
+        "choices": [
+          "De l'octroi",
+          "Du contrat",
+          "De la constituante élue",
+          "Du plébiscite"
+        ],
+        "answer": 1,
+        "why": "Elle est négociée entre le roi et les chambres."
+      }
+    ]
+  },
+  {
+    "id": "dates-15",
+    "order": 15,
+    "title": "Le régime américain et la justice constitutionnelle : repères",
+    "teaser": "1787, Marbury v. Madison, l'élection directe des sénateurs, le 22e amendement et la résolution de 1973.",
+    "minutes": 5,
+    "brief": [
+      "La **Constitution fédérale de 1787**, élaborée à la Convention de Philadelphie, fonde le régime présidentiel. En **1803**, l'arrêt ***Marbury v. Madison***, rendu sous la présidence de John Marshall, consacre le contrôle de constitutionnalité des lois par le juge (*judicial review*) : la Constitution prime sur la loi.",
+      "Les institutions évoluent ensuite : les sénateurs sont **élus directement depuis 1913** ; le **22e amendement de 1951** limite en principe l'élection présidentielle à deux mandats, après les quatre élections de Franklin D. Roosevelt ; la **résolution de 1973** encadre les engagements militaires du président, avec un délai de 60 jours hors autorisation du Congrès. Côté théorie, Hans Kelsen oppose en **1942** le modèle diffus américain au modèle concentré européen.",
+      "Quelques repères illustrent les *Checks and Balances* : la procédure d'**impeachment** a visé **Andrew Johnson** en **1868**, puis **Bill Clinton** en **1998**, et Donald Trump à deux reprises ; Richard Nixon a démissionné avant sa mise en accusation (Watergate). En **1999**, le Sénat a refusé le traité d'interdiction complète des essais nucléaires, faute de la majorité des deux tiers. Côté exécutif, le budget fédéral est préparé sous l'autorité du président depuis **1921**, et James Madison a utilisé le *pocket veto* dès **1812**."
+    ],
+    "keyPoints": [
+      "1787 : Constitution fédérale américaine, berceau du régime présidentiel ; 1803 : Marbury v. Madison, judicial review.",
+      "1913 : élection directe des sénateurs ; 1951 : 22e amendement (deux mandats) ; 1973 : résolution sur les engagements militaires (60 jours).",
+      "1942 : Kelsen oppose le modèle diffus américain au modèle concentré européen."
+    ],
+    "definitions": [
+      {
+        "term": "1787",
+        "text": "Constitution fédérale des États-Unis, élaborée à la Convention de Philadelphie : berceau du régime présidentiel."
+      },
+      {
+        "term": "1803, Marbury v. Madison",
+        "text": "Arrêt de la Cour suprême (John Marshall) qui consacre le contrôle de constitutionnalité des lois par le juge."
+      },
+      {
+        "term": "1913",
+        "text": "Début de l'élection directe des sénateurs américains."
+      },
+      {
+        "term": "1951",
+        "text": "22e amendement : l'élection présidentielle américaine est limitée en principe à deux mandats."
+      },
+      {
+        "term": "1973",
+        "text": "Résolution du Congrès encadrant les engagements militaires du président, avec un délai de 60 jours hors autorisation."
+      }
+    ],
+    "exam": {
+      "kind": "question",
+      "question": "Retracez, à l'aide de dates précises, la construction du régime présidentiel américain.",
+      "concise": "La **Constitution de 1787** fonde le régime présidentiel ; **Marbury v. Madison (1803)** y ajoute le contrôle juridictionnel des lois. Le régime se démocratise et s'encadre ensuite : élection directe des sénateurs (**1913**), limitation à deux mandats par le **22e amendement (1951)**, encadrement des engagements militaires du président par la résolution de **1973**.",
+      "plan": [
+        {
+          "title": "I. Les fondations",
+          "children": [
+            {
+              "title": "A. La Constitution de 1787",
+              "points": [
+                "La Convention de Philadelphie",
+                "Madison et les Federalist Papers",
+                "Un exécutif monocéphale"
+              ]
+            },
+            {
+              "title": "B. Marbury v. Madison (1803)",
+              "points": [
+                "John Marshall",
+                "La Constitution prime sur la loi",
+                "La judicial review"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Les évolutions",
+          "children": [
+            {
+              "title": "A. La démocratisation du Sénat",
+              "points": [
+                "1913 : élection directe",
+                "100 sénateurs, 6 ans",
+                "Renouvellement par tiers"
+              ]
+            },
+            {
+              "title": "B. L'encadrement du président",
+              "points": [
+                "1951 : 22e amendement",
+                "Après les quatre élections de Roosevelt",
+                "1973 : résolution sur les engagements militaires"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Marbury v. Madison date de 1803, pas de 1787.",
+        "Le 22e amendement date de 1951, après la présidence de Franklin D. Roosevelt."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "L'arrêt Marbury v. Madison date de :",
+        "choices": [
+          "1787",
+          "1803",
+          "1913",
+          "1951"
+        ],
+        "answer": 1,
+        "why": "Il consacre la judicial review sous la présidence de John Marshall."
+      },
+      {
+        "q": "Les sénateurs américains sont élus directement depuis :",
+        "choices": [
+          "1787",
+          "1803",
+          "1913",
+          "1973"
+        ],
+        "answer": 2,
+        "why": "Ils sont deux par État, élus pour six ans."
+      },
+      {
+        "q": "Le 22e amendement limitant l'élection à deux mandats date de :",
+        "choices": [
+          "1913",
+          "1945",
+          "1951",
+          "1973"
+        ],
+        "answer": 2,
+        "why": "Il fait suite aux quatre élections de Franklin D. Roosevelt."
+      },
+      {
+        "q": "La résolution de 1973 encadre :",
+        "choices": [
+          "Le droit de veto",
+          "Les engagements militaires du président",
+          "L'impeachment",
+          "L'élection des grands électeurs"
+        ],
+        "answer": 1,
+        "why": "Elle prévoit notamment un délai de 60 jours hors autorisation du Congrès."
+      },
+      {
+        "q": "En 1942, Kelsen oppose :",
+        "choices": [
+          "Monarchie et République",
+          "Modèle diffus américain et modèle concentré européen",
+          "Régime présidentiel et parlementaire",
+          "Octroi et contrat"
+        ],
+        "answer": 1,
+        "why": "Le modèle européen repose sur une juridiction spécialisée."
+      }
+    ]
+  }
+]

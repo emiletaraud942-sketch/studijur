@@ -1,0 +1,152 @@
+[
+  {
+    "id": "articles-12",
+    "order": 12,
+    "title": "Le Code civil : la preuve",
+    "teaser": "Articles 1353, 1354, 1358 à 1362, 1383-2 et 1385-2 : qui doit prouver, avec quoi, et quand l'écrit est exigé.",
+    "minutes": 5,
+    "brief": [
+      "L'**article 1353** pose la charge de la preuve : « Celui qui réclame l'exécution d'une obligation doit la prouver. Réciproquement, celui qui se prétend libéré doit justifier le paiement ou le fait qui a produit l'extinction de son obligation. » L'**article 1354** définit les **présomptions légales**, qui dispensent leur bénéficiaire de prouver le fait présumé : elles sont **simples** (renversables par tout moyen), **mixtes** (la loi limite les moyens ou l'objet de la preuve contraire) ou **irréfragables** (aucune preuve contraire). L'**article 1356** permet aux parties d'aménager la preuve par convention pour les droits dont elles ont la libre disposition.",
+      "L'**article 1358** pose la liberté de principe : hors disposition contraire, la preuve peut être apportée par tout moyen. L'**article 1359** impose l'**écrit** (authentique ou sous signature privée) pour l'acte juridique portant sur une somme ou valeur excédant **1 500 euros**, et interdit de prouver outre ou contre un écrit sans un autre écrit. L'**article 1360** écarte cette exigence en cas d'**impossibilité matérielle ou morale** de se procurer un écrit, d'usage ou de perte par force majeure ; l'**article 1361** permet de suppléer l'écrit par l'**aveu judiciaire**, le **serment décisoire** ou un **commencement de preuve par écrit** corroboré, que définit l'**article 1362**.",
+      "Parmi les procédés, l'**écrit électronique** a la même force probante que l'écrit papier si l'auteur peut être dûment identifié et l'intégrité du document garantie (**art. 1366**). L'**acte authentique** fait foi jusqu'à inscription de faux (**art. 1371**). L'**aveu judiciaire** fait foi contre celui qui l'a fait ; il est indivisible et irrévocable sauf erreur de fait (**art. 1383-2**). Celui à qui le **serment décisoire** est déféré et qui le refuse ou ne veut pas le référer succombe dans sa prétention (**art. 1385-2**)."
+    ],
+    "keyPoints": [
+      "Art. 1353 : charge de la preuve sur celui qui réclame l'exécution ; celui qui se dit libéré prouve le paiement.",
+      "Art. 1354 : présomptions simple, mixte, irréfragable ; art. 1356 : conventions sur la preuve.",
+      "Art. 1358 (preuve libre) / 1359 (écrit au-delà de 1 500 €) / 1360 (impossibilité) / 1361-1362 (suppléance, commencement de preuve par écrit).",
+      "Art. 1366 (écrit électronique), 1371 (acte authentique), 1383-2 (aveu judiciaire), 1385-2 (refus du serment décisoire)."
+    ],
+    "definitions": [
+      {
+        "term": "Article 1353",
+        "text": "Celui qui réclame l'exécution d'une obligation doit la prouver ; celui qui se prétend libéré doit justifier le paiement ou le fait qui a produit l'extinction de son obligation."
+      },
+      {
+        "term": "Article 1354",
+        "text": "Définit la présomption légale, qui dispense son bénéficiaire de prouver le fait présumé : simple, mixte ou irréfragable selon les possibilités de preuve contraire."
+      },
+      {
+        "term": "Article 1359",
+        "text": "L'acte juridique portant sur une somme ou valeur excédant 1 500 euros doit être prouvé par écrit sous signature privée ou authentique."
+      },
+      {
+        "term": "Article 1362",
+        "text": "Le commencement de preuve par écrit est un écrit émanant de celui qui conteste un acte (ou de son représentant) et rendant vraisemblable ce qui est allégué."
+      },
+      {
+        "term": "Article 1385-2",
+        "text": "Celui à qui le serment décisoire est déféré et qui le refuse ou ne veut pas le référer, ou celui à qui il a été référé et qui le refuse, succombe dans sa prétention."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Quand le Code civil exige-t-il un écrit pour prouver, et comment peut-on suppléer son absence ?",
+      "concise": "Le principe est la **liberté de la preuve** (**art. 1358**). Par exception, l'**article 1359** exige un **écrit** (authentique ou sous signature privée) pour prouver un **acte juridique** portant sur plus de **1 500 euros**, et interdit de prouver outre ou contre un écrit sans un autre écrit. Cette exigence cède en cas d'**impossibilité matérielle ou morale** de se procurer un écrit, d'usage, ou de perte par force majeure (**art. 1360**). L'écrit peut aussi être **suppléé** (**art. 1361**) par l'aveu judiciaire, le serment décisoire ou un **commencement de preuve par écrit** — écrit émanant de celui qui conteste l'acte et rendant vraisemblable l'allégation (**art. 1362**) — à condition qu'il soit corroboré par un autre élément.",
+      "plan": [
+        {
+          "title": "I. L'exigence de l'écrit",
+          "children": [
+            {
+              "title": "A. Un principe de liberté",
+              "points": [
+                "Art. 1358 : preuve par tout moyen",
+                "Les faits juridiques se prouvent librement",
+                "Les conventions sur la preuve (art. 1356)"
+              ]
+            },
+            {
+              "title": "B. L'écrit exigé pour l'acte juridique",
+              "points": [
+                "Art. 1359 : au-delà de 1 500 euros",
+                "Pas de preuve outre ou contre un écrit",
+                "Écrit ad probationem et non ad solemnitatem"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Les tempéraments",
+          "children": [
+            {
+              "title": "A. L'impossibilité de se procurer un écrit",
+              "points": [
+                "Art. 1360 : impossibilité matérielle ou morale",
+                "Usage et perte par force majeure",
+                "Ex. : prêt entre proches"
+              ]
+            },
+            {
+              "title": "B. La suppléance de l'écrit",
+              "points": [
+                "Art. 1361 : aveu judiciaire, serment décisoire",
+                "Commencement de preuve par écrit (art. 1362)",
+                "Corroboré par un autre élément"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Le commencement de preuve par écrit doit émaner de celui qui conteste l'acte, pas de celui qui l'invoque.",
+        "Le seuil de 1 500 euros vise les actes juridiques, pas les faits juridiques."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Selon l'article 1358 du Code civil, hors disposition contraire, la preuve :",
+        "choices": [
+          "Doit être écrite",
+          "Peut être apportée par tout moyen",
+          "Est réservée au juge",
+          "Doit être authentique"
+        ],
+        "answer": 1,
+        "why": "C'est la liberté de principe de la preuve."
+      },
+      {
+        "q": "L'article 1359 exige un écrit pour l'acte juridique portant sur plus de :",
+        "choices": [
+          "500 euros",
+          "1 000 euros",
+          "1 500 euros",
+          "5 000 euros"
+        ],
+        "answer": 2,
+        "why": "Seuil fixé à 1 500 euros."
+      },
+      {
+        "q": "Une présomption que la loi permet de renverser seulement par certains moyens est dite :",
+        "choices": [
+          "Simple",
+          "Mixte",
+          "Irréfragable",
+          "Judiciaire"
+        ],
+        "answer": 1,
+        "why": "Art. 1354 : la présomption mixte limite les moyens ou l'objet de la preuve contraire."
+      },
+      {
+        "q": "Celui qui refuse le serment décisoire qui lui est déféré :",
+        "choices": [
+          "Est condamné à une amende",
+          "Succombe dans sa prétention",
+          "Peut le refuser sans conséquence",
+          "Doit produire un écrit"
+        ],
+        "answer": 1,
+        "why": "Art. 1385-2 C. civ."
+      },
+      {
+        "q": "L'écrit électronique a la même force probante que l'écrit papier si :",
+        "choices": [
+          "Il est imprimé",
+          "L'auteur est dûment identifié et l'intégrité du document garantie",
+          "Il est envoyé par courriel",
+          "Il est accompagné d'un témoignage"
+        ],
+        "answer": 1,
+        "why": "Art. 1366 C. civ."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "dates-16",
+    "order": 16,
+    "title": "Clovis et les lois des peuples germaniques (486-509)",
+    "teaser": "Soissons, Tolbiac, Vouillé : les victoires de Clovis, et les lois écrites qui les accompagnent.",
+    "minutes": 5,
+    "brief": [
+      "Avant Clovis, les Romains organisent l'installation des peuples germaniques par deux mécanismes : l'***hospitalitas***, fourniture de moyens de subsistance et d'installation durable, et le ***foedus***, pacte conclu avec un peuple fédéré pour rétablir ou maintenir la paix. En **476**, Odoacre dépose Romulus Augustule : c'est la fin de l'Empire d'Occident, et des royaumes germaniques se constituent sur le territoire de l'ancienne Gaule.",
+      "**Clovis**, roi des Francs saliens (**481-511**), conquiert l'essentiel de la Gaule par une série de victoires : **486**, bataille de **Soissons** contre Syagrius, représentant du pouvoir gallo-romain ; vers **496**, bataille de **Tolbiac** contre les Alamans et baptême de Clovis ; **507**, bataille de **Vouillé** contre les Wisigoths d'**Alaric II**. À sa mort en **511**, le royaume est partagé entre ses fils.",
+      "Ces conquêtes s'accompagnent de la mise par écrit des lois des peuples : en **506**, Alaric II promulgue le **bréviaire d'Alaric** (*Lex Romana Visigothorum*), compilation de droit romain tirée notamment du Code théodosien et destinée aux populations romaines ; en **509**, la **loi salique** (*Pactus legis Salicae*) des Francs saliens est mise par écrit. Chez les Burgondes, la **loi Gombette** est élaborée sous **Gondebaud** au début du VIe siècle ; chez les Wisigoths s'applique le **Code d'Euric**."
+    ],
+    "keyPoints": [
+      "Installation des Germains : hospitalitas (subsistance) et foedus (pacte de paix), deux mécanismes complémentaires.",
+      "Victoires de Clovis : Soissons (486), Tolbiac (vers 496, avec le baptême), Vouillé (507) ; mort et partage en 511.",
+      "Lois écrites : bréviaire d'Alaric (506, droit romain des Wisigoths), loi salique (509, Pactus legis Salicae).",
+      "Autres lois « barbares » : loi Gombette (Gondebaud, Burgondes), Code d'Euric (Wisigoths)."
+    ],
+    "definitions": [
+      {
+        "term": "486",
+        "text": "Bataille de Soissons : Clovis bat Syagrius, représentant du pouvoir gallo-romain."
+      },
+      {
+        "term": "Vers 496",
+        "text": "Bataille de Tolbiac contre les Alamans et baptême de Clovis."
+      },
+      {
+        "term": "506",
+        "text": "Alaric II, roi des Wisigoths, promulgue le bréviaire d'Alaric (Lex Romana Visigothorum), compilation de droit romain pour les populations romaines."
+      },
+      {
+        "term": "507",
+        "text": "Bataille de Vouillé : Clovis bat les Wisigoths d'Alaric II."
+      },
+      {
+        "term": "509",
+        "text": "Mise par écrit de la loi salique (Pactus legis Salicae), loi des Francs saliens."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment Clovis bâtit-il le royaume franc, et quelle place y occupent les lois écrites des différents peuples ?",
+      "concise": "Clovis (481-511) unifie les Francs saliens et conquiert l'essentiel de la Gaule par trois victoires : Soissons (486) contre Syagrius, Tolbiac (vers 496) contre les Alamans, Vouillé (507) contre les Wisigoths d'Alaric II. Son pouvoir s'appuie sur l'Église, institution déjà implantée auprès des Gallo-Romains. Le royaume reste pourtant juridiquement pluriel : chaque peuple conserve sa loi. La loi salique est mise par écrit en 509 ; le bréviaire d'Alaric (506) rassemble le droit romain des Wisigoths et continue d'être utilisé après la conquête franque ; Burgondes (loi Gombette, sous Gondebaud) et Wisigoths (Code d'Euric) ont leurs propres lois. C'est le système de la personnalité des lois.",
+      "plan": [
+        {
+          "title": "I. Les conquêtes de Clovis",
+          "children": [
+            {
+              "title": "A. L'installation des peuples germaniques",
+              "points": [
+                "Hospitalitas : subsistance et installation durable",
+                "Foedus : pacte de paix avec un peuple fédéré",
+                "476 : fin de l'Empire d'Occident"
+              ]
+            },
+            {
+              "title": "B. Trois victoires décisives",
+              "points": [
+                "486 : Soissons contre Syagrius",
+                "Vers 496 : Tolbiac et baptême",
+                "507 : Vouillé contre Alaric II"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Des lois écrites pour chaque peuple",
+          "children": [
+            {
+              "title": "A. Les lois germaniques",
+              "points": [
+                "509 : loi salique (Pactus legis Salicae)",
+                "Loi Gombette sous Gondebaud",
+                "Code d'Euric chez les Wisigoths"
+              ]
+            },
+            {
+              "title": "B. Le droit romain maintenu",
+              "points": [
+                "506 : bréviaire d'Alaric",
+                "Compilation tirée notamment du Code théodosien",
+                "Utilisé encore après la conquête de 507"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas confondre Soissons (486, contre Syagrius) et Vouillé (507, contre les Wisigoths).",
+        "Le bréviaire d'Alaric (506) est un recueil de droit romain, pas une loi germanique."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La bataille de Vouillé (507) oppose Clovis :",
+        "choices": [
+          "Aux Alamans",
+          "À Syagrius",
+          "Aux Wisigoths d'Alaric II",
+          "Aux Burgondes"
+        ],
+        "answer": 2,
+        "why": "À Vouillé, Clovis bat les Wisigoths d'Alaric II ; Soissons (486) l'opposait à Syagrius, Tolbiac aux Alamans."
+      },
+      {
+        "q": "Le bréviaire d'Alaric, promulgué en 506, est :",
+        "choices": [
+          "La loi des Francs saliens",
+          "Une compilation de droit romain pour les Romains du royaume wisigoth",
+          "Un capitulaire carolingien",
+          "La loi des Burgondes"
+        ],
+        "answer": 1,
+        "why": "Il compile des textes de droit romain, notamment du Code théodosien, pour les populations romaines."
+      },
+      {
+        "q": "La loi salique est mise par écrit (Pactus legis Salicae) en :",
+        "choices": [
+          "486",
+          "496",
+          "509",
+          "751"
+        ],
+        "answer": 2,
+        "why": "509, à la fin du règne de Clovis."
+      },
+      {
+        "q": "Le foedus désigne :",
+        "choices": [
+          "La fourniture de moyens de subsistance",
+          "Un pacte conclu avec un peuple fédéré pour maintenir la paix",
+          "Le prix de l'homme",
+          "Le serment des leudes"
+        ],
+        "answer": 1,
+        "why": "L'hospitalitas répond au besoin matériel d'installation ; le foedus fixe le cadre des relations avec le pouvoir romain."
+      },
+      {
+        "q": "La loi Gombette est la loi :",
+        "choices": [
+          "Des Wisigoths",
+          "Des Francs ripuaires",
+          "Des Burgondes, élaborée sous Gondebaud",
+          "Des Alamans"
+        ],
+        "answer": 2,
+        "why": "Les Wisigoths, eux, ont le Code d'Euric."
+      }
+    ]
+  },
+  {
+    "id": "dates-17",
+    "order": 17,
+    "title": "Des maires du palais à l'Ordinatio imperii (629-843)",
+    "teaser": "Rois fainéants, Pippinides, second sacre et crise successorale : la marche vers la royauté contractuelle.",
+    "minutes": 5,
+    "brief": [
+      "Après **Dagobert Ier** (**629-639**), dernier roi mérovingien fort, ses successeurs sont qualifiés de « **rois fainéants** » (**639-751**). Le **maire du palais**, d'abord responsable de l'entourage royal, devient le véritable détenteur du pouvoir. Les **Pippinides**, famille aristocratique d'Austrasie, monopolisent cette fonction : Pépin de Herstal, puis **Charles Martel** (**688-741**) et ses descendants. En **743**, Pépin et Carloman rétablissent encore Childéric III sur le trône, faute de pouvoir justifier leur propre accession.",
+      "En **751**, Pépin le Bref écarte Childéric III et se fait élire roi ; faute de sang mérovingien, il reçoit l'onction sacrée et reprend le titre de ***Rex Francorum***. La tradition de la **Sainte Ampoule** associe le saint chrême au baptême de Clovis par Rémi, évêque de Reims. En **754**, le pape **Étienne II** sacre une seconde fois Pépin et ses deux fils : l'excommunication menace ceux qui feraient régner une autre lignée.",
+      "En **817**, l'***Ordinatio imperii*** de **Louis le Pieux** tente de préserver l'unité de l'Empire en privilégiant son fils aîné Lothaire, contre la tradition de partage patrimonial. Après sa mort (840), ses fils s'affrontent : le **traité de Verdun** (**843**) partage l'Empire. La même année, au **pacte de Coulaines**, Charles le Chauve promet aux grands, laïcs et ecclésiastiques, de respecter leurs droits et honneurs et de ne plus les révoquer sans faute : la royauté devient **contractuelle**."
+    ],
+    "keyPoints": [
+      "Dagobert Ier (629-639), dernier mérovingien fort ; puis les « rois fainéants » (639-751).",
+      "Les Pippinides (Pépin de Herstal, Charles Martel 688-741) exercent le pouvoir effectif comme maires du palais.",
+      "751 : Pépin le Bref, roi élu et sacré (Rex Francorum) ; 754 : second sacre par le pape Étienne II.",
+      "817 : Ordinatio imperii (unité de l'Empire) ; 843 : traité de Verdun et pacte de Coulaines (royauté contractuelle)."
+    ],
+    "definitions": [
+      {
+        "term": "629-639",
+        "text": "Règne de Dagobert Ier, dernier roi mérovingien fort ; ses successeurs sont dits « rois fainéants »."
+      },
+      {
+        "term": "688-741",
+        "text": "Charles Martel, maire du palais de la famille des Pippinides, exerce le pouvoir effectif."
+      },
+      {
+        "term": "754",
+        "text": "Second sacre de Pépin le Bref et de ses deux fils par le pape Étienne II."
+      },
+      {
+        "term": "817",
+        "text": "Ordinatio imperii de Louis le Pieux : l'Empire doit rester uni sous l'autorité de son fils aîné Lothaire."
+      },
+      {
+        "term": "843 (pacte de Coulaines)",
+        "text": "Charles le Chauve s'engage envers les grands à respecter leurs droits et à ne plus les révoquer sans faute : royauté contractuelle."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment les Carolingiens prennent-ils le pouvoir, et pourquoi leur royauté devient-elle contractuelle dès 843 ?",
+      "concise": "Sous les « rois fainéants » (639-751), le pouvoir passe aux maires du palais pippinides, dont Charles Martel (688-741). En 751, Pépin le Bref devient roi : sans sang mérovingien, il fonde sa légitimité sur l'élection par les grands et surtout sur le sacre, renouvelé en 754 par le pape Étienne II. Les Carolingiens tentent de restaurer l'idée d'État : l'Ordinatio imperii (817) veut préserver l'unité de l'Empire en privilégiant l'aîné. Mais la conception patrimoniale l'emporte : le traité de Verdun (843) partage l'Empire, et le pacte de Coulaines (843) subordonne l'obéissance des grands au respect de leurs droits — la royauté devient contractuelle.",
+      "plan": [
+        {
+          "title": "I. L'ascension carolingienne",
+          "children": [
+            {
+              "title": "A. Le déclin mérovingien",
+              "points": [
+                "Dagobert Ier (629-639), dernier roi fort",
+                "Les « rois fainéants » (639-751)",
+                "Les maires du palais pippinides, dont Charles Martel"
+              ]
+            },
+            {
+              "title": "B. La légitimité par le sacre",
+              "points": [
+                "751 : élection et onction de Pépin le Bref",
+                "Titre de Rex Francorum, tradition de la Sainte Ampoule",
+                "754 : second sacre par Étienne II"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. L'unité impériale contrariée",
+          "children": [
+            {
+              "title": "A. Une tentative de préserver l'Empire",
+              "points": [
+                "817 : Ordinatio imperii de Louis le Pieux",
+                "Le fils aîné Lothaire privilégié",
+                "Rupture avec le partage patrimonial"
+              ]
+            },
+            {
+              "title": "B. Le retour du partage et du contrat",
+              "points": [
+                "843 : traité de Verdun",
+                "843 : pacte de Coulaines",
+                "La royauté devient contractuelle"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Charles Martel n'est pas roi : il est maire du palais.",
+        "L'Ordinatio imperii (817) précède le traité de Verdun (843), qui la contredit."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Dagobert Ier règne de :",
+        "choices": [
+          "481 à 511",
+          "629 à 639",
+          "688 à 741",
+          "768 à 814"
+        ],
+        "answer": 1,
+        "why": "Il est le dernier roi mérovingien fort ; ses successeurs sont les « rois fainéants »."
+      },
+      {
+        "q": "Charles Martel est :",
+        "choices": [
+          "Le dernier roi mérovingien",
+          "Un maire du palais pippinide",
+          "Le fils aîné de Louis le Pieux",
+          "Un évêque de Reims"
+        ],
+        "answer": 1,
+        "why": "Les Pippinides monopolisent la mairie du palais et exercent le pouvoir effectif."
+      },
+      {
+        "q": "Le second sacre de Pépin le Bref, en 754, est conféré par :",
+        "choices": [
+          "Rémi, évêque de Reims",
+          "Le pape Étienne II",
+          "Le pape Léon III",
+          "Boniface VIII"
+        ],
+        "answer": 1,
+        "why": "Léon III couronne Charlemagne en 800 ; Rémi baptise Clovis."
+      },
+      {
+        "q": "L'Ordinatio imperii (817) vise à :",
+        "choices": [
+          "Partager l'Empire entre les fils",
+          "Préserver l'unité de l'Empire en privilégiant le fils aîné",
+          "Rendre les comtés héréditaires",
+          "Créer la paix de Dieu"
+        ],
+        "answer": 1,
+        "why": "Louis le Pieux rompt avec la tradition franque de partage patrimonial."
+      },
+      {
+        "q": "Le pacte de Coulaines (843) rend la royauté :",
+        "choices": [
+          "Héréditaire",
+          "Élective",
+          "Contractuelle",
+          "Absolue"
+        ],
+        "answer": 2,
+        "why": "Les grands promettent fidélité à condition que le roi respecte leurs droits et ne les révoque pas sans faute."
+      }
+    ]
+  },
+  {
+    "id": "dates-18",
+    "order": 18,
+    "title": "L'Église, la paix et les droits savants (fin Xe-XIIIe siècle)",
+    "teaser": "Paix et trêve de Dieu, réforme grégorienne, Pepo et Irnerius, Latran IV : l'Église face au morcellement féodal.",
+    "minutes": 5,
+    "brief": [
+      "Faute de pouvoir royal capable d'imposer la paix, les guerres privées entre seigneurs se multiplient et l'Église met en place des mécanismes pour limiter les violences. La **paix de Dieu** (**fin du Xe siècle**) protège certaines catégories fragiles — paysans, ecclésiastiques, personnes sans défense — en raison de la qualité de la personne (*ratione personae*). La **trêve de Dieu** (**début du XIe siècle**) interdit de combattre à certains moments, notamment les jours de fêtes religieuses (*ratione temporis*).",
+      "La **réforme grégorienne** (**1075**) renforce le pouvoir normatif pontifical. Au même moment renaît l'étude du droit romain : vers **1080**, **Pepo** étudie les textes romains redécouverts, puis **Irnerius** enseigne à **Bologne**, où se forme l'école des **glossateurs**.",
+      "En **1215**, le **IVe concile du Latran** interdit aux clercs de participer aux rites d'ordalie du feu et de l'eau : les enquêtes, aveux, écrits et témoignages prennent une place croissante dans la preuve. Au XIIe siècle, le roi reprend la mission de paix : l'ordonnance de Soissons (**1155**) instaure une paix générale de dix ans."
+    ],
+    "keyPoints": [
+      "Paix de Dieu (fin Xe s.) : protection des personnes (ratione personae).",
+      "Trêve de Dieu (début XIe s.) : interdiction de combattre à certains moments (ratione temporis).",
+      "1075 : réforme grégorienne ; vers 1080 : Pepo, puis Irnerius à Bologne (renouveau du droit romain).",
+      "1215 : IVe concile du Latran, les clercs ne participent plus aux ordalies."
+    ],
+    "definitions": [
+      {
+        "term": "Fin du Xe siècle",
+        "text": "Paix de Dieu : l'Église protège certaines catégories (paysans, clercs, personnes sans défense) — ratione personae."
+      },
+      {
+        "term": "Début du XIe siècle",
+        "text": "Trêve de Dieu : interdiction de combattre à certains moments, notamment les fêtes religieuses — ratione temporis."
+      },
+      {
+        "term": "1075",
+        "text": "Réforme grégorienne : renforcement du pouvoir normatif pontifical."
+      },
+      {
+        "term": "Vers 1080",
+        "text": "Pepo étudie les textes romains redécouverts ; Irnerius enseigne ensuite à Bologne (glossateurs)."
+      },
+      {
+        "term": "1215",
+        "text": "IVe concile du Latran : l'Église interdit à ses membres de participer aux ordalies du feu et de l'eau."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment l'Église tente-t-elle de pacifier et d'encadrer la société féodale entre la fin du Xe et le XIIIe siècle ?",
+      "concise": "Dans une société morcelée où le roi ne peut plus imposer la paix, l'Église crée la paix de Dieu (fin du Xe siècle), qui protège des personnes, puis la trêve de Dieu (début du XIe siècle), qui interdit de combattre à certains moments. La réforme grégorienne (1075) renforce le pouvoir normatif du pape, tandis que le droit romain renaît à Bologne avec Pepo et Irnerius (vers 1080). En 1215, le IVe concile du Latran retire les clercs des ordalies, au profit de preuves rationnelles. Le roi reprend progressivement ce rôle de garant de la paix (ordonnance de Soissons, 1155).",
+      "plan": [
+        {
+          "title": "I. L'Église garante de la paix",
+          "children": [
+            {
+              "title": "A. La paix de Dieu",
+              "points": [
+                "Fin du Xe siècle",
+                "Protège paysans, clercs, personnes sans défense",
+                "Logique ratione personae"
+              ]
+            },
+            {
+              "title": "B. La trêve de Dieu",
+              "points": [
+                "Début du XIe siècle",
+                "Interdit de combattre certains jours",
+                "Logique ratione temporis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. L'Église et le renouveau juridique",
+          "children": [
+            {
+              "title": "A. Un pouvoir normatif pontifical renforcé",
+              "points": [
+                "1075 : réforme grégorienne",
+                "1215 : IVe concile du Latran",
+                "Recul des ordalies au profit de l'enquête et de l'aveu"
+              ]
+            },
+            {
+              "title": "B. La renaissance du droit romain",
+              "points": [
+                "Vers 1080 : Pepo",
+                "Irnerius enseigne à Bologne",
+                "Naissance de l'école des glossateurs"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Paix de Dieu = personnes ; trêve de Dieu = moments. L'inverse est une erreur classique.",
+        "Le IVe concile du Latran (1215) ne supprime pas toute preuve religieuse : il interdit aux clercs de participer aux ordalies."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La trêve de Dieu protège :",
+        "choices": [
+          "Certaines personnes",
+          "Certains moments",
+          "Certains lieux",
+          "Les biens d'Église seulement"
+        ],
+        "answer": 1,
+        "why": "Ratione temporis : interdiction de combattre à certains moments ; la paix de Dieu protège des personnes."
+      },
+      {
+        "q": "La paix de Dieu apparaît :",
+        "choices": [
+          "À la fin du Xe siècle",
+          "En 1075",
+          "En 1155",
+          "En 1215"
+        ],
+        "answer": 0,
+        "why": "La trêve de Dieu suit au début du XIe siècle."
+      },
+      {
+        "q": "La réforme grégorienne est datée de :",
+        "choices": [
+          "987",
+          "1075",
+          "1155",
+          "1215"
+        ],
+        "answer": 1,
+        "why": "Elle renforce le pouvoir normatif pontifical."
+      },
+      {
+        "q": "Vers 1080, le renouveau du droit romain commence avec :",
+        "choices": [
+          "Gratien",
+          "Pepo, puis Irnerius à Bologne",
+          "Accurse",
+          "Bartole"
+        ],
+        "answer": 1,
+        "why": "Gratien est canoniste (vers 1140-1150) ; Accurse achève la Grande Glose (1220-1234)."
+      },
+      {
+        "q": "En 1215, le IVe concile du Latran :",
+        "choices": [
+          "Crée la trêve de Dieu",
+          "Interdit aux clercs de participer aux ordalies",
+          "Interdit l'enseignement du droit romain à Paris",
+          "Installe la papauté en Avignon"
+        ],
+        "answer": 1,
+        "why": "L'interdiction du droit romain à Paris est la décrétale Super speculam (1219)."
+      }
+    ]
+  },
+  {
+    "id": "dates-19",
+    "order": 19,
+    "title": "Le roi face au pape (1296-1309)",
+    "teaser": "Clericis laicos, l'affaire Saisset, Anagni et Avignon : Philippe le Bel s'affranchit du pape.",
+    "minutes": 5,
+    "brief": [
+      "À la fin du XIIIe et au début du XIVe siècle, plusieurs conflits opposent **Philippe le Bel** au pape **Boniface VIII** : le roi refuse de subir une autorité extérieure dans ses affaires temporelles. Le **conflit fiscal** naît de la volonté du roi d'imposer le clergé sans l'autorisation du pape : la bulle ***Clericis laicos*** est datée de **1296** (le cours signale aussi la date de 1292).",
+      "Le **conflit de juridiction** suit : en **1301**, Bernard **Saisset**, évêque de Pamiers, est arrêté sur ordre du roi pour des propos hostiles à la monarchie. Boniface VIII invoque le **privilège du for** : un ecclésiastique doit être jugé par une juridiction d'Église (*ratione personae*). En **1302**, la bulle ***Unam sanctam*** affirme la supériorité du spirituel sur le temporel ; la même année se réunissent les premiers États généraux.",
+      "En **1303**, **Guillaume de Nogaret**, conseiller du roi, participe à l'arrestation du pape à **Anagni** (Italie) ; libéré par la population, Boniface VIII meurt environ un mois plus tard. En **1305**, le Français **Clément V** est élu pape ; en **1309**, la papauté s'installe en **Avignon**. Ces événements montrent la puissance croissante du roi de France face à la papauté."
+    ],
+    "keyPoints": [
+      "1296 : Clericis laicos, conflit fiscal sur l'imposition du clergé.",
+      "1301 : affaire Saisset, conflit de juridiction (privilège du for).",
+      "1302 : bulle Unam sanctam (supériorité du spirituel) ; 1303 : Nogaret et l'attentat d'Anagni.",
+      "1305 : élection de Clément V ; 1309 : papauté en Avignon."
+    ],
+    "definitions": [
+      {
+        "term": "1296",
+        "text": "Clericis laicos : conflit fiscal, le roi voulant imposer le clergé sans l'autorisation du pape."
+      },
+      {
+        "term": "1301",
+        "text": "Affaire Saisset : l'évêque de Pamiers est arrêté sur ordre du roi ; le pape invoque le privilège du for."
+      },
+      {
+        "term": "1303",
+        "text": "Attentat d'Anagni : Guillaume de Nogaret participe à l'arrestation de Boniface VIII, qui meurt un mois plus tard."
+      },
+      {
+        "term": "1305",
+        "text": "Élection du pape français Clément V."
+      },
+      {
+        "term": "1309",
+        "text": "Installation de la papauté en Avignon."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "En quoi le conflit entre Philippe le Bel et Boniface VIII marque-t-il l'indépendance du roi de France à l'égard du pape ?",
+      "concise": "Le conflit se déroule en trois temps. Un conflit fiscal d'abord : le roi veut imposer le clergé sans l'accord du pape (Clericis laicos, 1296). Un conflit de juridiction ensuite : en 1301, le roi fait arrêter l'évêque Saisset ; le pape invoque le privilège du for, puis affirme dans Unam sanctam (1302) la supériorité du spirituel sur le temporel. Le roi riposte enfin par la force : Nogaret participe en 1303 à l'arrestation du pape à Anagni. L'élection du Français Clément V (1305) et l'installation de la papauté en Avignon (1309) consacrent la puissance du roi de France, qui ne reconnaît aucun supérieur au temporel.",
+      "plan": [
+        {
+          "title": "I. Deux conflits de compétence",
+          "children": [
+            {
+              "title": "A. Le conflit fiscal",
+              "points": [
+                "Le roi veut imposer le clergé",
+                "Le pape conteste, étant le supérieur des clercs",
+                "1296 : Clericis laicos"
+              ]
+            },
+            {
+              "title": "B. Le conflit de juridiction",
+              "points": [
+                "1301 : arrestation de Bernard Saisset",
+                "Le privilège du for invoqué par le pape",
+                "1302 : Unam sanctam"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. La victoire du roi",
+          "children": [
+            {
+              "title": "A. Le coup de force",
+              "points": [
+                "1303 : attentat d'Anagni",
+                "Rôle de Guillaume de Nogaret",
+                "Mort de Boniface VIII un mois plus tard"
+              ]
+            },
+            {
+              "title": "B. Une papauté rapprochée du roi",
+              "points": [
+                "1305 : élection de Clément V",
+                "1309 : papauté en Avignon",
+                "Affirmation de l'indépendance temporelle du roi"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Le cours donne deux dates pour le conflit fiscal (1292 et 1296) : 1296 est retenue comme repère.",
+        "Nogaret est le conseiller du roi, pas un légat du pape."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "L'affaire Saisset (1301) est un conflit :",
+        "choices": [
+          "Fiscal",
+          "De juridiction",
+          "Successoral",
+          "Territorial"
+        ],
+        "answer": 1,
+        "why": "Le pape invoque le privilège du for : un clerc doit être jugé par une juridiction d'Église."
+      },
+      {
+        "q": "Clericis laicos (1296) concerne :",
+        "choices": [
+          "L'imposition du clergé",
+          "Le mariage des clercs",
+          "La succession royale",
+          "Les ordalies"
+        ],
+        "answer": 0,
+        "why": "C'est le conflit fiscal."
+      },
+      {
+        "q": "Guillaume de Nogaret est :",
+        "choices": [
+          "Évêque de Pamiers",
+          "Conseiller de Philippe le Bel",
+          "Pape français",
+          "Chancelier de Louis XV"
+        ],
+        "answer": 1,
+        "why": "Il participe à l'arrestation de Boniface VIII à Anagni en 1303."
+      },
+      {
+        "q": "La papauté s'installe en Avignon en :",
+        "choices": [
+          "1302",
+          "1303",
+          "1305",
+          "1309"
+        ],
+        "answer": 3,
+        "why": "Clément V est élu en 1305, la papauté s'installe en Avignon en 1309."
+      },
+      {
+        "q": "La bulle Unam sanctam (1302) affirme :",
+        "choices": [
+          "L'indépendance du roi",
+          "La supériorité du pouvoir spirituel sur le temporel",
+          "L'interdiction des ordalies",
+          "La paix de Dieu"
+        ],
+        "answer": 1,
+        "why": "Philippe le Bel refuse cette conception."
+      }
+    ]
+  },
+  {
+    "id": "dates-20",
+    "order": 20,
+    "title": "Les lois fondamentales du royaume (1374-1598)",
+    "teaser": "Majorité à 13 ans, succession instantanée, catholicité : les règles datées qui encadrent la Couronne.",
+    "minutes": 5,
+    "brief": [
+      "Les **lois fondamentales** fixent les règles de dévolution de la Couronne. En **1374**, **Charles V** fixe la **majorité royale à 13 ans** révolus (dans la 14e année), afin de limiter les périodes de régence ; le régent agit au nom du roi. Les édits de **1403 et 1407** de **Charles VI** posent l'**instantanéité** de la succession : le successeur devient roi au moment même de la mort de son prédécesseur — « le mort saisit le vif ». Le sacre devient **déclaratif**, non constitutif.",
+      "L'**indisponibilité** de la Couronne interdit au roi de disposer de la succession : pas d'abdication — François Ier, après **Pavie**, ne peut valablement céder la Bourgogne (**1526**) —, pas de renonciation anticipée, pas d'exhérédation, pas d'habilitation d'un héritier non appelé.",
+      "La **catholicité** s'affirme pendant les guerres de Religion. En **1588**, l'**édit d'Union** est pris sous la pression de la **Ligue catholique** : en France, contrairement au principe *cujus regio, ejus religio*, la religion majoritaire s'impose au souverain. L'**arrêt Lemaistre** (**28 juin 1593**) rappelle à la fois la catholicité et la succession masculine. Henri de Navarre abjure le **25 juillet 1593** et est sacré à Chartres en 1594 ; l'**édit de Nantes** (**1598**) reconnaît aux protestants la liberté de conscience et organise leur liberté de culte."
+    ],
+    "keyPoints": [
+      "1374 : majorité royale à 13 ans révolus (Charles V), pour limiter les régences.",
+      "1403 et 1407 : succession instantanée (Charles VI) ; le sacre est déclaratif.",
+      "Indisponibilité : pas d'abdication (François Ier après Pavie, 1526), pas de renonciation anticipée.",
+      "Catholicité : édit d'Union (1588, Ligue), arrêt Lemaistre (28 juin 1593), édit de Nantes (1598)."
+    ],
+    "definitions": [
+      {
+        "term": "1374",
+        "text": "Charles V fixe la majorité royale à 13 ans révolus, pour limiter les périodes de régence."
+      },
+      {
+        "term": "1403 et 1407",
+        "text": "Édits de Charles VI : succession instantanée — le successeur est roi dès la mort de son prédécesseur ; le sacre est déclaratif."
+      },
+      {
+        "term": "1588",
+        "text": "Édit d'Union, pris sous la pression de la Ligue catholique : la religion majoritaire s'impose au souverain."
+      },
+      {
+        "term": "28 juin 1593",
+        "text": "Arrêt Lemaistre : rappelle la catholicité et les règles de succession masculine."
+      },
+      {
+        "term": "1598",
+        "text": "Édit de Nantes : liberté de conscience et organisation de la liberté de culte des protestants."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Quelles règles datées encadrent la dévolution de la Couronne entre 1374 et 1598 ?",
+      "concise": "Les lois fondamentales forment une constitution coutumière que le roi ne peut modifier. Elles assurent la continuité de l'État : majorité royale fixée à 13 ans par Charles V (1374) pour limiter les régences ; succession instantanée par les édits de Charles VI (1403 et 1407), qui rendent le sacre déclaratif. L'indisponibilité de la Couronne interdit l'abdication (François Ier après Pavie, 1526). Pendant les guerres de Religion, la catholicité devient une condition : l'édit d'Union (1588), pris sous la pression de la Ligue, puis l'arrêt Lemaistre (28 juin 1593) l'affirment ; Henri IV abjure en 1593 et l'édit de Nantes (1598) organise la coexistence religieuse.",
+      "plan": [
+        {
+          "title": "I. Assurer la continuité de la Couronne",
+          "children": [
+            {
+              "title": "A. La majorité royale",
+              "points": [
+                "1374 : Charles V",
+                "13 ans révolus",
+                "Limiter les régences"
+              ]
+            },
+            {
+              "title": "B. La succession instantanée",
+              "points": [
+                "1403 et 1407 : édits de Charles VI",
+                "« Le mort saisit le vif »",
+                "Sacre déclaratif, non constitutif"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Protéger la Couronne contre le roi et les divisions",
+          "children": [
+            {
+              "title": "A. L'indisponibilité",
+              "points": [
+                "Pas d'abdication",
+                "François Ier après Pavie (1526)",
+                "Pas de renonciation anticipée ni d'exhérédation"
+              ]
+            },
+            {
+              "title": "B. La catholicité",
+              "points": [
+                "1588 : édit d'Union (Ligue)",
+                "28 juin 1593 : arrêt Lemaistre",
+                "1598 : édit de Nantes"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "La majorité royale est fixée à 13 ans révolus (14e année), pas à 14 ans.",
+        "L'arrêt Lemaistre écarte une princesse catholique étrangère : il défend aussi la masculinité, pas seulement la catholicité."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "En 1374, Charles V fixe la majorité royale à :",
+        "choices": [
+          "12 ans",
+          "13 ans révolus",
+          "16 ans",
+          "21 ans"
+        ],
+        "answer": 1,
+        "why": "Le but est de limiter les périodes de régence."
+      },
+      {
+        "q": "Les édits de 1403 et 1407 posent :",
+        "choices": [
+          "La catholicité",
+          "La succession instantanée",
+          "L'inaliénabilité du domaine",
+          "La majorité royale"
+        ],
+        "answer": 1,
+        "why": "Le successeur devient roi à la mort de son prédécesseur : le sacre est déclaratif."
+      },
+      {
+        "q": "L'édit d'Union (1588) est pris sous la pression de :",
+        "choices": [
+          "Les protestants",
+          "La Ligue catholique",
+          "Le Parlement de Paris",
+          "L'Angleterre"
+        ],
+        "answer": 1,
+        "why": "La religion majoritaire s'impose au souverain."
+      },
+      {
+        "q": "L'arrêt Lemaistre date du :",
+        "choices": [
+          "28 juin 1593",
+          "25 juillet 1593",
+          "1598",
+          "1588"
+        ],
+        "answer": 0,
+        "why": "Le 25 juillet 1593 est la date de l'abjuration d'Henri de Navarre."
+      },
+      {
+        "q": "L'édit de Nantes (1598) :",
+        "choices": [
+          "Interdit le protestantisme",
+          "Reconnaît la liberté de conscience des protestants et organise leur culte",
+          "Fixe la majorité royale",
+          "Rétablit les parlements"
+        ],
+        "answer": 1,
+        "why": "Il suit l'abjuration et le sacre d'Henri IV."
+      }
+    ]
+  },
+  {
+    "id": "dates-21",
+    "order": 21,
+    "title": "La querelle parlementaire et la Constitution civile du clergé (1641-1790)",
+    "teaser": "Saint-Germain, la Flagellation, Maupeou, 1774, puis 1790 : le roi, les parlements et l'Église.",
+    "minutes": 5,
+    "brief": [
+      "Les parlements, cours souveraines, enregistrent les actes royaux et disposent d'un **droit de remontrances** ; le roi peut toutefois imposer l'enregistrement par un **lit de justice**. En **1641**, l'**édit de Saint-Germain** réserve au roi les affaires de gouvernement et cantonne les cours à leur mission judiciaire. En **1648**, l'arrêt d'union des quatre cours parisiennes ouvre la **Fronde** (jusqu'en 1653) ; en **1673**, Louis XIV impose l'enregistrement avant les remontrances, rétablies comme préalables en **1715** par le Régent.",
+      "En **1766**, lors de la **séance de la Flagellation**, **Louis XV** réaffirme que le pouvoir souverain lui appartient, sans mettre fin aux contestations. En **1771**, le chancelier **Maupeou** remplace les parlements par des **conseils supérieurs de justice**, divise en sept le ressort du Parlement de Paris et supprime les offices de judicature : la justice doit redevenir une fonction publique. En **1774**, **Louis XVI rétablit les parlements**, dont l'opposition aux réformes reprend.",
+      "La Révolution transforme aussi les relations entre l'Église et l'État : le **12 juillet 1790**, la **Constitution civile du clergé** en est la première étape ; le 14 juillet 1790, à la fête de la Fédération, Louis XVI prête serment à la Constitution ; les 16-24 août 1790, la loi sépare les autorités administrative et judiciaire."
+    ],
+    "keyPoints": [
+      "Remontrances = retarder l'enregistrement ; lit de justice = l'imposer. Pas de partage de souveraineté.",
+      "1641 : édit de Saint-Germain ; 1648-1653 : Fronde ; 1673 puis 1715 : remontrances encadrées puis rétablies.",
+      "1766 : Flagellation ; 1771 : réforme Maupeou ; 1774 : rétablissement des parlements.",
+      "12 juillet 1790 : Constitution civile du clergé."
+    ],
+    "definitions": [
+      {
+        "term": "1641",
+        "text": "Édit de Saint-Germain : réserve au roi les affaires de gouvernement et limite les cours à leur mission judiciaire."
+      },
+      {
+        "term": "1766",
+        "text": "Séance de la Flagellation : Louis XV réaffirme que le pouvoir souverain lui appartient."
+      },
+      {
+        "term": "1771",
+        "text": "Réforme Maupeou : les parlements sont remplacés par des conseils supérieurs de justice, les offices de judicature supprimés."
+      },
+      {
+        "term": "1774",
+        "text": "Louis XVI rétablit les parlements ; leur opposition aux réformes reprend."
+      },
+      {
+        "term": "12 juillet 1790",
+        "text": "Constitution civile du clergé : première étape de la transformation des relations entre l'Église et l'État."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment la querelle entre le roi et les parlements se déroule-t-elle de 1641 à 1774 ?",
+      "concise": "Les parlements, qui enregistrent les actes royaux, disposent d'un droit de remontrances, que le roi peut surmonter par un lit de justice : ils limitent l'exercice du pouvoir sans partager la souveraineté. L'édit de Saint-Germain (1641) les cantonne à leur mission judiciaire, mais la Fronde (1648-1653) montre leur capacité de résistance ; Louis XIV encadre les remontrances (1673), que le Régent rétablit (1715). Sous Louis XV, la séance de la Flagellation (1766) réaffirme la souveraineté royale, puis la réforme Maupeou (1771) supprime les parlements et leurs offices. Louis XVI les rétablit en 1774, et leur opposition aux réformes contribue à la crise finale de la monarchie.",
+      "plan": [
+        {
+          "title": "I. Le roi contre les remontrances",
+          "children": [
+            {
+              "title": "A. Les armes des parlements et du roi",
+              "points": [
+                "Droit de remontrances",
+                "Lit de justice",
+                "Pas de veto souverain"
+              ]
+            },
+            {
+              "title": "B. Le temps de Louis XIV",
+              "points": [
+                "1641 : édit de Saint-Germain",
+                "1648-1653 : Fronde",
+                "1673 puis 1715 : remontrances encadrées puis rétablies"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. L'échec de la réforme",
+          "children": [
+            {
+              "title": "A. L'offensive de Louis XV",
+              "points": [
+                "1766 : séance de la Flagellation",
+                "1771 : réforme Maupeou",
+                "Suppression des offices de judicature"
+              ]
+            },
+            {
+              "title": "B. Le retour des parlements",
+              "points": [
+                "1774 : rétablissement par Louis XVI",
+                "Reprise de l'opposition aux réformes",
+                "Vers la Révolution (Constitution civile du clergé, 1790)"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "La séance de la Flagellation est sous Louis XV (1766), pas sous Louis XIV.",
+        "Les remontrances retardent l'enregistrement mais ne constituent pas un veto : le lit de justice l'impose."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La séance de la Flagellation a lieu en :",
+        "choices": [
+          "1641",
+          "1715",
+          "1766",
+          "1771"
+        ],
+        "answer": 2,
+        "why": "Louis XV y réaffirme que le pouvoir souverain lui appartient."
+      },
+      {
+        "q": "La réforme Maupeou (1771) :",
+        "choices": [
+          "Rétablit les parlements",
+          "Remplace les parlements par des conseils supérieurs de justice",
+          "Crée la Chambre des comptes",
+          "Abolit la monarchie"
+        ],
+        "answer": 1,
+        "why": "Elle supprime aussi les offices de judicature."
+      },
+      {
+        "q": "Les parlements sont rétablis en 1774 par :",
+        "choices": [
+          "Louis XIV",
+          "Louis XV",
+          "Louis XVI",
+          "Le Régent"
+        ],
+        "answer": 2,
+        "why": "Leur opposition aux réformes reprend aussitôt."
+      },
+      {
+        "q": "Le lit de justice permet au roi :",
+        "choices": [
+          "De dissoudre un parlement",
+          "D'imposer l'enregistrement de ses actes",
+          "De nommer les magistrats",
+          "De réunir les États généraux"
+        ],
+        "answer": 1,
+        "why": "Les remontrances ne sont donc pas un veto souverain."
+      },
+      {
+        "q": "La Constitution civile du clergé est adoptée le :",
+        "choices": [
+          "4 août 1789",
+          "26 août 1789",
+          "12 juillet 1790",
+          "16-24 août 1790"
+        ],
+        "answer": 2,
+        "why": "Les 16-24 août 1790, c'est la séparation des autorités administrative et judiciaire."
+      }
+    ]
+  },
+  {
+    "id": "dates-22",
+    "order": 22,
+    "title": "Repères de la monarchie capétienne (1226-1582)",
+    "teaser": "Saint Louis, la guerre de Cent Ans, la taille permanente, Pavie et le Corpus juris canonici.",
+    "minutes": 5,
+    "brief": [
+      "**Louis IX**, dit **Saint Louis** (**1226-1270**), est le roi justicier par excellence : rendre la justice est pour lui un droit mais aussi un devoir, et les sceaux le représentent assis en majesté. L'enquête par turbe, qui recueille l'accord d'au moins dix témoins sur une coutume, est généralisée sous son règne.",
+      "La **guerre de Cent Ans** (**1337-1453**) oppose la France à l'Angleterre et se termine par une victoire française en 1453. Elle naît de la rivalité dynastique qui suit l'avènement de Philippe VI de Valois. Pendant ce conflit, l'**ordonnance d'Orléans** de Charles VII (**1439**) rend la **taille royale permanente**, ce qui permet une armée permanente et une plus grande indépendance du roi.",
+      "En **1526**, François Ier, prisonnier après la défaite de **Pavie**, ne peut valablement abdiquer ni céder la Bourgogne : la Couronne est indisponible. En **1582**, le ***Corpus juris canonici*** regroupe les grandes collections de droit canonique, étudiées jusqu'au Code de droit canonique de 1917."
+    ],
+    "keyPoints": [
+      "Saint Louis (1226-1270) : roi justicier, débiteur de justice envers le peuple.",
+      "Guerre de Cent Ans (1337-1453) : victoire française en 1453.",
+      "1439 : ordonnance d'Orléans, la taille royale devient permanente.",
+      "1526 : François Ier après Pavie, pas d'abdication possible ; 1582 : Corpus juris canonici."
+    ],
+    "definitions": [
+      {
+        "term": "1226-1270",
+        "text": "Règne de Louis IX (Saint Louis), roi justicier par excellence."
+      },
+      {
+        "term": "1337-1453",
+        "text": "Guerre de Cent Ans contre l'Angleterre, terminée par une victoire française."
+      },
+      {
+        "term": "1439",
+        "text": "Ordonnance d'Orléans de Charles VII : la taille royale devient permanente."
+      },
+      {
+        "term": "1526",
+        "text": "François Ier, prisonnier après Pavie, ne peut valablement abdiquer ni céder la Bourgogne : la Couronne est indisponible."
+      },
+      {
+        "term": "1582",
+        "text": "Corpus juris canonici : regroupement des grandes collections canoniques, étudiées jusqu'au Code de 1917."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment la monarchie capétienne renforce-t-elle ses moyens d'action entre Saint Louis et le XVIe siècle ?",
+      "concise": "Saint Louis (1226-1270) incarne le roi justicier : la justice devient un devoir royal et la justice du roi s'impose au sommet. La guerre de Cent Ans (1337-1453) accélère le renforcement des moyens de l'État : l'ordonnance d'Orléans (1439) rend la taille permanente, finançant une armée permanente. Les lois fondamentales protègent la Couronne contre le roi lui-même : François Ier, prisonnier après Pavie, ne peut céder la Bourgogne (1526). Parallèlement, les droits savants se consolident, avec le Corpus juris canonici (1582).",
+      "plan": [
+        {
+          "title": "I. Le roi justicier et guerrier",
+          "children": [
+            {
+              "title": "A. Saint Louis",
+              "points": [
+                "1226-1270",
+                "La justice comme devoir royal",
+                "Généralisation de l'enquête par turbe"
+              ]
+            },
+            {
+              "title": "B. La guerre de Cent Ans",
+              "points": [
+                "1337-1453",
+                "Rivalité dynastique avec l'Angleterre",
+                "1439 : taille permanente"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Une Couronne et un droit consolidés",
+          "children": [
+            {
+              "title": "A. L'indisponibilité de la Couronne",
+              "points": [
+                "François Ier prisonnier après Pavie",
+                "1526 : pas de cession valable de la Bourgogne",
+                "Pas d'abdication"
+              ]
+            },
+            {
+              "title": "B. Les droits savants",
+              "points": [
+                "Droit romain et droit canonique",
+                "1582 : Corpus juris canonici",
+                "Étudié jusqu'au Code de 1917"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "La guerre de Cent Ans dure en réalité plus de cent ans (1337-1453).",
+        "La taille permanente date de 1439, pendant la guerre de Cent Ans, pas après."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Saint Louis règne de :",
+        "choices": [
+          "987 à 996",
+          "1180 à 1223",
+          "1226 à 1270",
+          "1285 à 1314"
+        ],
+        "answer": 2,
+        "why": "Il est le roi justicier par excellence."
+      },
+      {
+        "q": "La guerre de Cent Ans s'étend de :",
+        "choices": [
+          "1302 à 1402",
+          "1337 à 1453",
+          "1420 à 1453",
+          "1328 à 1428"
+        ],
+        "answer": 1,
+        "why": "Elle s'achève par une victoire française en 1453."
+      },
+      {
+        "q": "L'ordonnance d'Orléans (1439) :",
+        "choices": [
+          "Rend la taille royale permanente",
+          "Fixe la majorité royale",
+          "Interdit les ordalies",
+          "Rédige les coutumes"
+        ],
+        "answer": 0,
+        "why": "Elle permet une armée permanente."
+      },
+      {
+        "q": "François Ier ne peut valablement céder la Bourgogne après Pavie parce que :",
+        "choices": [
+          "Le Parlement s'y oppose",
+          "La Couronne est indisponible",
+          "Le pape l'interdit",
+          "La Bourgogne est un alleu"
+        ],
+        "answer": 1,
+        "why": "Le roi ne peut ni abdiquer ni disposer de la Couronne."
+      },
+      {
+        "q": "Le Corpus juris canonici est constitué en :",
+        "choices": [
+          "1140",
+          "1234",
+          "1582",
+          "1917"
+        ],
+        "answer": 2,
+        "why": "1917 est la date du Code de droit canonique qui lui succède."
+      }
+    ]
+  }
+]

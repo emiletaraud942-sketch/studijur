@@ -1,0 +1,1209 @@
+[
+  {
+    "id": "intro-23",
+    "order": 23,
+    "title": "Les sources réelles du droit",
+    "teaser": "Avant le texte, il y a un choix : la politique, la société et l'économie expliquent pourquoi une règle existe et ce qu'elle dit.",
+    "minutes": 5,
+    "brief": [
+      "Les **sources réelles** (ou matérielles) sont les facteurs **politiques, sociologiques, économiques, philosophiques et moraux** qui expliquent pourquoi une règle existe et ce qu'elle contient. Les **sources formelles** sont les instruments par lesquels ces choix acquièrent une expression juridique : Constitution, loi, règlement, convention, coutume. Le législateur traduit les besoins sociaux en règles ; les juges les interprètent ; les destinataires, en les suivant ou non, déterminent leur **effectivité**.",
+      "La **dimension politique** est la plus visible : le droit arbitre des conflits d'intérêts et organise la société selon des valeurs. La **loi du 17 mai 2013** ouvrant le mariage aux couples de même sexe traduit un choix d'égalité qui transforme les règles du mariage et de la filiation ; le **Préambule de 1946** traduit les choix sociaux de l'après-guerre. Derrière ces choix, deux grandes familles de pensée s'opposent. Le **jusnaturalisme** cherche un fondement supérieur au droit positif : ordre rationnel de la nature (**Aristote**), loi naturelle issue de la raison divine (**Thomas d'Aquin**), droits naturels attachés à la personne et limitant la puissance publique (**DDHC de 1789**, notamment art. 2). Le **positivisme** s'en tient au droit posé, sous trois formes : légaliste (le droit, c'est la loi régulièrement adoptée), normativiste (**Kelsen** : la validité vient de la norme supérieure) et sociologique (**Durkheim**, **H. Lévy-Bruhl** : la règle s'explique par le fait social). **Gény**, dans *Science et technique en droit privé positif*, distingue les données de la vie sociale de leur élaboration technique.",
+      "Les **acteurs** de cette production politique sont le Parlement et le Gouvernement, mais aussi les **groupes d'intérêts** (lobbies), les **pétitions** et les **conventions citoyennes** : la règle résulte d'arbitrages, non d'une technique neutre. Le juge y participe à travers le **contentieux stratégique** : des associations et des citoyens utilisent les recours pour obtenir le respect ou l'évolution des règles. Le **tribunal administratif de Paris** reconnaît ainsi, le **3 février 2021** (*Affaire du Siècle*), des carences de l'État en matière climatique ; la **CEDH**, en grande chambre, le **9 avril 2024** (*Verein KlimaSeniorinnen c. Suisse*), consacre des obligations étatiques de protection face aux effets du changement climatique.",
+      "La **dimension sociologique** se résume dans l'adage *Quid leges sine moribus ?* — « que valent les lois sans les mœurs ? » : une règle déconnectée des comportements réels risque d'être contestée ou inappliquée (**Carbonnier**, *Flexible droit*). Le droit peut être **en retard** sur les mœurs (il s'adapte après coup, comme pour le divorce) ou **en avance** (il cherche à transformer les comportements malgré des résistances, comme l'**abolition de la peine de mort en 1981**). La **dimension économique** est étudiée par l'**analyse économique du droit** : effets des règles sur les comportements, les coûts, les incitations ; les **études d'impact** aident à apprécier une réforme. Mais l'efficacité économique n'est pas la seule finalité du droit, qui protège aussi la dignité, l'ordre public, la santé et l'égalité : l'**article 16-7 du Code civil**, qui frappe de nullité toute convention de gestation pour le compte d'autrui, illustre cet arbitrage entre logique économique et valeurs juridiques."
+    ],
+    "keyPoints": [
+      "Sources réelles (facteurs politiques, sociaux, économiques, moraux : pourquoi la règle existe) ≠ sources formelles (Constitution, loi, règlement, coutume : la forme qu'elle prend).",
+      "Dimension politique : choix de valeurs (loi du 17 mai 2013, Préambule de 1946) ; jusnaturalisme (Aristote, Thomas d'Aquin, DDHC) contre positivisme (légaliste, normativiste avec Kelsen, sociologique avec Durkheim).",
+      "Contentieux stratégique : Affaire du Siècle (TA Paris, 3 févr. 2021) ; KlimaSeniorinnen c. Suisse (CEDH, gde ch., 9 avr. 2024).",
+      "Quid leges sine moribus ? Droit en retard (divorce) ou en avance (abolition de la peine de mort, 1981) ; analyse économique du droit, limitée par les valeurs (art. 16-7 C. civ., GPA)."
+    ],
+    "definitions": [
+      {
+        "term": "Sources réelles",
+        "text": "Facteurs politiques, sociologiques, économiques, philosophiques et moraux qui expliquent pourquoi une règle existe et ce qu'elle contient."
+      },
+      {
+        "term": "Sources formelles",
+        "text": "Instruments par lesquels les choix sociaux acquièrent une expression juridique : Constitution, loi, règlement, convention, coutume."
+      },
+      {
+        "term": "Contentieux stratégique",
+        "text": "Utilisation des recours par des associations ou des citoyens pour obtenir le respect ou l'évolution des règles (ex. : Affaire du Siècle, TA Paris, 3 févr. 2021)."
+      },
+      {
+        "term": "Quid leges sine moribus ?",
+        "text": "« Que valent les lois sans les mœurs ? » : une règle déconnectée des comportements réels risque d'être contestée ou inappliquée."
+      },
+      {
+        "term": "Analyse économique du droit",
+        "text": "Étude des effets des règles sur les comportements, les coûts, les incitations et les échanges ; elle ne fait pas de l'efficacité économique la seule finalité du droit."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Distinguez les sources réelles et les sources formelles du droit, puis montrez comment les sources réelles pèsent sur le contenu des règles.",
+      "concise": "Les **sources formelles** sont les instruments qui donnent à une règle son expression juridique (Constitution, loi, règlement, convention, coutume) ; les **sources réelles** sont les facteurs politiques, sociologiques, économiques et moraux qui expliquent pourquoi elle existe et ce qu'elle contient. Les secondes pèsent sur le contenu des premières de trois manières. **Politiquement**, le droit traduit des choix de valeurs : la loi du 17 mai 2013 ouvre le mariage aux couples de même sexe au nom de l'égalité ; le jusnaturalisme et le positivisme s'opposent sur le fondement même de la règle ; associations et citoyens, par le **contentieux stratégique** (Affaire du Siècle, 2021 ; KlimaSeniorinnen, 2024), font évoluer les règles. **Sociologiquement**, *quid leges sine moribus ?* : la règle doit tenir compte des mœurs, qu'elle suive leur évolution (divorce) ou la devance (abolition de la peine de mort, 1981). **Économiquement**, l'analyse économique du droit et les études d'impact éclairent les réformes, mais la loi peut refuser la logique du marché au nom de la dignité (art. 16-7 C. civ.).",
+      "plan": [
+        {
+          "title": "I. Deux sortes de sources à ne pas confondre",
+          "children": [
+            {
+              "title": "A. Les sources formelles, expression juridique de la règle",
+              "points": [
+                "Constitution, loi, règlement, convention, coutume",
+                "La forme qui rend la règle obligatoire",
+                "Le législateur traduit les besoins sociaux en textes"
+              ]
+            },
+            {
+              "title": "B. Les sources réelles, raison d'être de la règle",
+              "points": [
+                "Facteurs politiques, sociologiques, économiques, moraux",
+                "Pourquoi la règle existe et ce qu'elle contient",
+                "Les destinataires déterminent ensuite son effectivité"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. L'influence des sources réelles sur le contenu du droit",
+          "children": [
+            {
+              "title": "A. La dimension politique",
+              "points": [
+                "Des choix de valeurs : loi du 17 mai 2013, Préambule de 1946",
+                "Jusnaturalisme et positivisme : le fondement de la règle",
+                "Contentieux stratégique : Affaire du Siècle, KlimaSeniorinnen"
+              ]
+            },
+            {
+              "title": "B. Les dimensions sociologique et économique",
+              "points": [
+                "Quid leges sine moribus ? (Carbonnier, Flexible droit)",
+                "Droit en retard (divorce) ou en avance (peine de mort, 1981)",
+                "Analyse économique et ses limites : art. 16-7 C. civ."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas confondre source réelle (la cause de la règle) et source formelle (son véhicule juridique) : la morale n'est pas une source formelle du droit.",
+        "L'analyse économique du droit n'en fait pas la seule finalité : la dignité et l'ordre public peuvent primer (art. 16-7 C. civ.)."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Les sources réelles du droit désignent :",
+        "choices": [
+          "Les textes officiellement publiés au Journal officiel",
+          "Les facteurs politiques, sociaux, économiques et moraux qui expliquent une règle",
+          "Les décisions de la Cour de cassation",
+          "Les traités internationaux ratifiés"
+        ],
+        "answer": 1,
+        "why": "Les sources réelles expliquent pourquoi la règle existe et ce qu'elle contient ; les textes en sont l'expression formelle."
+      },
+      {
+        "q": "L'adage Quid leges sine moribus signifie :",
+        "choices": [
+          "Nul n'est censé ignorer la loi",
+          "Que valent les lois sans les mœurs ?",
+          "La loi spéciale déroge à la loi générale",
+          "Le juge connaît le droit"
+        ],
+        "answer": 1,
+        "why": "Une règle déconnectée des comportements réels risque d'être contestée ou inappliquée."
+      },
+      {
+        "q": "L'abolition de la peine de mort en 1981 illustre, selon le cours :",
+        "choices": [
+          "Un droit en retard sur les mœurs",
+          "Un droit en avance sur les mœurs",
+          "Une coutume contra legem",
+          "Une loi de validation"
+        ],
+        "answer": 1,
+        "why": "Le législateur a cherché à transformer les comportements malgré des résistances : le droit était en avance."
+      },
+      {
+        "q": "L'Affaire du Siècle (TA Paris, 3 févr. 2021) est un exemple de :",
+        "choices": [
+          "Contentieux stratégique",
+          "Contrôle de constitutionnalité a priori",
+          "Coutume praeter legem",
+          "Loi de validation"
+        ],
+        "answer": 0,
+        "why": "Des associations ont utilisé le recours pour faire reconnaître des carences de l'État en matière climatique."
+      },
+      {
+        "q": "L'article 16-7 du Code civil, qui frappe de nullité les conventions de gestation pour autrui, illustre :",
+        "choices": [
+          "La primauté de l'efficacité économique",
+          "Les limites de la logique économique face aux valeurs juridiques",
+          "Une source formelle internationale",
+          "Un droit en retard sur les mœurs"
+        ],
+        "answer": 1,
+        "why": "La loi refuse la marchandisation du corps humain : l'efficacité économique n'est pas la seule finalité du droit."
+      }
+    ]
+  },
+  {
+    "id": "intro-24",
+    "order": 24,
+    "title": "L'emprise réelle de la règle : connaissance et effectivité",
+    "teaser": "Une loi valide peut rester lettre morte : encore faut-il qu'elle soit connue, comprise et suivie.",
+    "minutes": 5,
+    "brief": [
+      "Une règle valide et entrée en vigueur ne gouverne effectivement les comportements que si elle est **connue** et **suivie**. **Kafka**, dans « Devant la loi » (*Le Procès*), illustre la difficulté d'accéder à une loi pourtant existante. La publication (**art. 1er C. civ.**) rend la loi accessible et fonde l'adage ***Nemo censetur ignorare legem*** — nul n'est censé ignorer la loi. C'est une **fiction** : elle ne signifie pas que chacun connaît réellement toutes les règles, elle empêche d'échapper à leur application en invoquant sa seule ignorance. Sans elle, l'ignorance deviendrait un moyen de contourner le droit.",
+      "La présomption connaît des **tempéraments**. Le **rescrit** permet d'obtenir de l'administration une prise de position formelle sur une situation, opposable dans les conditions légales. L'**article 122-3 du Code pénal** dispose que « n'est pas pénalement responsable la personne qui justifie avoir cru, par une erreur sur le droit qu'elle n'était pas en mesure d'éviter, pouvoir légitimement accomplir l'acte » : l'erreur doit être **invincible**, non une simple ignorance. Face à l'inflation normative, le Conseil constitutionnel a dégagé un **objectif de valeur constitutionnelle d'accessibilité et d'intelligibilité de la loi** (**Cons. const., 16 déc. 1999, n° 99-421 DC**) ; Légifrance et l'ouverture des données facilitent l'accès aux textes. Mais **Bourdieu** (*La force du droit*, 1986) rappelle que la capacité réelle de reconnaître et d'invoquer un droit varie selon la position sociale : publication et accès effectif ne se confondent pas.",
+      "L'**effectivité** mesure l'obéissance réelle à la norme : les destinataires l'appliquent-ils, les autorités sanctionnent-elles sa violation ? Une norme peut être **valide mais ineffective**, pour des causes différentes — ignorance de la règle, tolérance des autorités, résistance volontaire ou contournement — et le remède dépend de la cause. Exemple : le code forestier impose le **débroussaillement** dans les zones à risque, mais un rapport du Sénat (n° 856, 2021-2022) relevait un taux de respect souvent inférieur à **30 %** ; la **loi n° 2023-580 du 10 juillet 2023** renforce notamment l'information des acquéreurs et locataires, agissant sur la connaissance de la règle. Le **devoir de vigilance** (loi du 27 mars 2017) montre l'activation progressive d'une règle par le contentieux.",
+      "Il faut distinguer **quatre questions** : une règle est **valide** si elle appartient à l'ordre juridique, **applicable** si son champ et ses conditions d'entrée en vigueur sont réunis, **effective** si elle est suivie, **efficace** si elle atteint son objectif. Une loi non appliquée ne disparaît pas par **désuétude** : son abrogation exige un acte juridique. Le cours oppose ainsi la loi sur la **majorité numérique du 7 juillet 2023**, restée sans dispositif effectif, à une censure constitutionnelle avant entrée en vigueur. Enfin, une règle suivie peut produire des **effets pervers** (l'« homéostasie du risque », hypothèse discutée selon laquelle une protection peut modifier les comportements et compenser le gain de sécurité), et la **désobéissance civile**, résistance publique et assumée à une règle jugée illégitime, n'efface ni le caractère juridique de la règle ni les sanctions possibles."
+    ],
+    "keyPoints": [
+      "Nemo censetur ignorare legem : fiction fondée sur la publication (art. 1er C. civ.), qui empêche d'invoquer sa seule ignorance.",
+      "Tempéraments : rescrit ; erreur de droit invincible (art. 122-3 C. pén.) ; objectif d'accessibilité et d'intelligibilité (Cons. const., 16 déc. 1999, n° 99-421 DC).",
+      "Effectivité = obéissance réelle ; causes d'ineffectivité : ignorance, tolérance, résistance, contournement (ex. : débroussaillement, loi n° 2023-580 du 10 juill. 2023).",
+      "Validité, applicabilité, effectivité, efficacité : quatre questions distinctes ; pas d'abrogation par désuétude ; la désobéissance civile n'efface pas la règle."
+    ],
+    "definitions": [
+      {
+        "term": "Nemo censetur ignorare legem",
+        "text": "« Nul n'est censé ignorer la loi » : fiction fondée sur la publication, qui interdit d'échapper à une règle en invoquant sa seule ignorance."
+      },
+      {
+        "term": "Rescrit",
+        "text": "Prise de position formelle de l'administration sur une situation, demandée par un administré et opposable dans les conditions légales."
+      },
+      {
+        "term": "Erreur de droit (art. 122-3 C. pén.)",
+        "text": "Erreur sur le droit que la personne n'était pas en mesure d'éviter et qui lui a fait croire pouvoir légitimement accomplir l'acte : elle exclut la responsabilité pénale si elle est invincible."
+      },
+      {
+        "term": "Effectivité",
+        "text": "Degré d'obéissance réelle à une norme : les destinataires l'appliquent-ils, les autorités sanctionnent-elles sa violation ?"
+      },
+      {
+        "term": "Efficacité",
+        "text": "Aptitude d'une règle effectivement suivie à atteindre l'objectif pour lequel elle a été adoptée."
+      }
+    ],
+    "exam": {
+      "kind": "dissertation",
+      "question": "« Nul n'est censé ignorer la loi » : fiction nécessaire ou garantie illusoire ?",
+      "concise": "L'adage *Nemo censetur ignorare legem* est une **fiction nécessaire** : fondé sur la publication (art. 1er C. civ.), il empêche chacun d'échapper à une règle en invoquant son ignorance, faute de quoi l'ignorance deviendrait un moyen de contourner le droit. Le droit en tempère la rigueur : le **rescrit** offre une prise de position opposable de l'administration ; l'**erreur de droit invincible** exclut la responsabilité pénale (**art. 122-3 C. pén.**). Mais cette fiction devient une garantie **en partie illusoire** quand l'inflation normative rend le droit inconnaissable : d'où l'**objectif de valeur constitutionnelle d'accessibilité et d'intelligibilité** (**Cons. const., 16 déc. 1999, n° 99-421 DC**). Et même connue, la règle n'est pas forcément suivie : l'accès réel au droit dépend de la position sociale (Bourdieu), et l'**effectivité** (débroussaillement, loi n° 2023-580) comme l'**efficacité** restent des questions distinctes de la validité.",
+      "plan": [
+        {
+          "title": "I. Une fiction nécessaire à l'ordre juridique",
+          "children": [
+            {
+              "title": "A. Le fondement : la publication de la loi",
+              "points": [
+                "Art. 1er C. civ. : la publication rend la loi accessible",
+                "Une fiction, non une connaissance réelle",
+                "Empêcher que l'ignorance contourne le droit"
+              ]
+            },
+            {
+              "title": "B. Des tempéraments ciblés",
+              "points": [
+                "Le rescrit, prise de position opposable",
+                "L'erreur de droit invincible (art. 122-3 C. pén.)",
+                "Une simple ignorance ne suffit jamais"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Une garantie en partie illusoire",
+          "children": [
+            {
+              "title": "A. Un droit difficile à connaître",
+              "points": [
+                "Inflation normative et complexité des textes",
+                "Objectif d'accessibilité et d'intelligibilité (99-421 DC)",
+                "Bourdieu : un accès réel inégal selon la position sociale"
+              ]
+            },
+            {
+              "title": "B. Une règle connue n'est pas une règle suivie",
+              "points": [
+                "Effectivité : ignorance, tolérance, résistance, contournement",
+                "Débroussaillement et loi n° 2023-580 du 10 juill. 2023",
+                "Validité, applicabilité, effectivité, efficacité : quatre questions"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "L'erreur de droit de l'art. 122-3 C. pén. doit être invincible : la simple ignorance de la loi ne suffit pas.",
+        "Une loi ineffective n'est pas abrogée par désuétude : seule un acte juridique l'abroge."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "L'adage Nemo censetur ignorare legem repose sur :",
+        "choices": [
+          "La connaissance réelle de toutes les lois par chacun",
+          "La publication de la loi, qui fonde une fiction",
+          "Le contrôle de constitutionnalité",
+          "La coutume"
+        ],
+        "answer": 1,
+        "why": "La publication (art. 1er C. civ.) rend la loi accessible ; la connaissance de tous est une fiction."
+      },
+      {
+        "q": "Selon l'article 122-3 du Code pénal, l'erreur de droit exclut la responsabilité pénale lorsqu'elle :",
+        "choices": [
+          "Porte sur une loi récente",
+          "Était impossible à éviter",
+          "Est invoquée de bonne foi, même évitable",
+          "Concerne une contravention"
+        ],
+        "answer": 1,
+        "why": "L'erreur doit être invincible : la personne n'était pas en mesure de l'éviter."
+      },
+      {
+        "q": "L'objectif de valeur constitutionnelle d'accessibilité et d'intelligibilité de la loi a été dégagé par :",
+        "choices": [
+          "Cons. const., 16 juill. 1971",
+          "Cons. const., 16 déc. 1999, n° 99-421 DC",
+          "Cass., ch. mixte, 24 mai 1975",
+          "CE, ass., 20 oct. 1989"
+        ],
+        "answer": 1,
+        "why": "La décision 99-421 DC du 16 décembre 1999 consacre cet objectif face à l'inflation normative."
+      },
+      {
+        "q": "Une règle suivie par ses destinataires mais qui n'atteint pas son objectif est :",
+        "choices": [
+          "Invalide",
+          "Inapplicable",
+          "Effective mais inefficace",
+          "Abrogée par désuétude"
+        ],
+        "answer": 2,
+        "why": "Effectivité (la règle est suivie) et efficacité (elle atteint son but) sont deux questions distinctes."
+      },
+      {
+        "q": "Une loi qui n'est plus appliquée depuis longtemps :",
+        "choices": [
+          "Disparaît automatiquement par désuétude",
+          "Reste en vigueur tant qu'un acte juridique ne l'abroge pas",
+          "Devient une coutume contra legem",
+          "Est annulée par le Conseil d'État"
+        ],
+        "answer": 1,
+        "why": "En droit français, la désuétude n'abroge pas la loi : il faut un acte juridique."
+      }
+    ]
+  },
+  {
+    "id": "intro-25",
+    "order": 25,
+    "title": "L'interprétation : l'office du juge",
+    "teaser": "Obligé de juger, interdit de légiférer : comment le juge donne un sens à la règle sans se faire législateur.",
+    "minutes": 5,
+    "brief": [
+      "Appliquer une règle suppose d'en déterminer le **sens**. Selon la **théorie de l'acte clair**, un texte clair n'a pas à être interprété ; seul un texte obscur appelle une recherche de sens. Cette présentation classique est limitée : en pratique, un texte « clair » est souvent un texte **non discuté** ; en théorie, le langage présente une **« texture ouverte »** (**H. L. A. Hart**), avec un noyau de sens certain et une zone d'incertitude. Même clair, un texte peut être vieilli, dépassé, contradictoire avec un autre ou absurde. La Cour de cassation exclut en principe la recherche de la volonté du législateur lorsque le texte est certain, **sauf si son application aboutit à l'absurde** (**Civ. 1re, 11 mai 2017, n° 16-15.549**). **Carbonnier** décrit l'interprétation comme une activité qui peut frôler la désobéissance intellectuelle : servir le texte peut imposer de dépasser sa lettre.",
+      "Deux articles encadrent l'office du juge. L'**article 4 du Code civil** l'oblige à juger : il ne peut refuser de statuer « sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi », sous peine de **déni de justice** ; il doit donc combler les lacunes du droit. L'**article 5** lui interdit de prononcer par voie de disposition générale et réglementaire : c'est l'interdiction des **arrêts de règlement**, réaction aux pratiques des parlements de l'Ancien Régime. L'**article 1355** limite en principe l'autorité de la chose jugée aux parties et à la demande concernée. Obligé de juger mais interdit de légiférer, le juge **interprète le droit à l'occasion d'une affaire concrète** et peut dégager une solution de principe dans ses motifs. **Portalis**, dans le *Discours préliminaire* (1801), demandait de suivre la loi claire, d'approfondir la loi obscure et de consulter l'usage ou l'équité en cas de lacune.",
+      "La décision de justice distingue les **motifs** et le **dispositif**. Dans l'arrêt ***Commune de Morsang-sur-Orge*** (**CE, ass., 27 oct. 1995, n° 136727**), les motifs dégagent le principe selon lequel la dignité humaine est une composante de l'ordre public ; le dispositif annule le jugement contesté et tranche les demandes. La portée jurisprudentielle se cherche dans les motifs. En procédure civile, l'**article 12 du CPC** impose au juge de trancher le litige conformément aux règles de droit et de restituer leur **exacte qualification** aux faits : l'**équité** peut guider l'interprétation, mais n'est pas une source autonome permettant d'écarter la loi — sauf mission expresse d'**amiable compositeur** confiée par les parties pour des droits dont elles ont la libre disposition. Le refus de juger est rare, mais une lenteur excessive peut engager l'État : l'**article L. 141-1 du COJ** l'oblige à réparer le dommage causé par le fonctionnement défectueux de la justice en cas de **faute lourde** ou de **déni de justice**.",
+      "La **Cour de cassation**, juge du droit, contrôle l'interprétation des règles et la **qualification juridique des faits**, mais ne substitue pas en principe son appréciation des faits et des preuves à celle des juges du fond, qui disposent d'un **pouvoir souverain d'appréciation** : dans une fiche d'arrêt, il faut distinguer la question de droit contrôlée et la question de fait laissée aux juges du fond. Le contentieux de l'**A69** (autoroute Castres-Toulouse) montre des lectures judiciaires divergentes de la notion de « raison impérative d'intérêt public majeur » : le juge administratif contrôle la **légalité** des autorisations, non l'opportunité politique du projet ; les recours et la hiérarchie des juridictions tranchent les désaccords, et une éventuelle loi de validation reste soumise aux conditions strictes de la rétroactivité."
+    ],
+    "keyPoints": [
+      "Théorie de l'acte clair limitée : texte « clair » = texte non discuté ; « texture ouverte » du langage (Hart) ; Civ. 1re, 11 mai 2017 : pas de recherche de la volonté du législateur si le texte est certain, sauf absurdité.",
+      "Art. 4 C. civ. (obligation de juger, déni de justice) + art. 5 (interdiction des arrêts de règlement) : le juge interprète à l'occasion d'une affaire ; Portalis, Discours préliminaire (1801).",
+      "Motifs (portée de principe) / dispositif (règle le litige) : Morsang-sur-Orge (CE, ass., 27 oct. 1995) ; art. 12 CPC : juger en droit, l'équité n'est pas une source autonome, sauf amiable compositeur.",
+      "Art. L. 141-1 COJ : responsabilité de l'État pour faute lourde ou déni de justice ; Cour de cassation juge du droit, pouvoir souverain des juges du fond sur les faits."
+    ],
+    "definitions": [
+      {
+        "term": "Théorie de l'acte clair",
+        "text": "Thèse selon laquelle un texte clair n'a pas à être interprété ; elle est limitée, car un texte dit clair est souvent un texte simplement non discuté."
+      },
+      {
+        "term": "Texture ouverte (Hart)",
+        "text": "Caractère du langage juridique, qui comporte un noyau de sens certain et une zone d'incertitude où l'interprétation est nécessaire."
+      },
+      {
+        "term": "Déni de justice",
+        "text": "Refus de juger sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi, interdit par l'article 4 du Code civil ; il engage la responsabilité de l'État (art. L. 141-1 COJ)."
+      },
+      {
+        "term": "Arrêt de règlement",
+        "text": "Décision par laquelle un juge statuerait par voie de disposition générale et réglementaire ; interdit par l'article 5 du Code civil en réaction aux parlements d'Ancien Régime."
+      },
+      {
+        "term": "Amiable compositeur",
+        "text": "Mission expressément confiée au juge par les parties, pour des droits dont elles ont la libre disposition, lui permettant de statuer en équité."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Comment le juge concilie-t-il l'obligation de juger (art. 4 C. civ.) et l'interdiction de légiférer (art. 5 C. civ.) ?",
+      "concise": "L'**article 4** oblige le juge à statuer même en cas de silence, d'obscurité ou d'insuffisance de la loi, sous peine de **déni de justice** : il doit donc interpréter et combler les lacunes. L'**article 5** lui interdit pourtant de statuer par voie de disposition générale et réglementaire : pas d'**arrêts de règlement**, en réaction aux parlements de l'Ancien Régime ; l'autorité de la chose jugée reste relative aux parties (art. 1355). La conciliation tient dans une formule : le juge **interprète le droit à l'occasion d'une affaire concrète**. Il peut dégager une solution de principe dans ses **motifs** — c'est là que se lit la portée jurisprudentielle (Morsang-sur-Orge, CE, ass., 27 oct. 1995) — tandis que le **dispositif** ne règle que le litige. Cette activité reste encadrée : juger conformément aux règles de droit et restituer leur exacte qualification aux faits (art. 12 CPC), sans faire de l'équité une source autonome, sous le contrôle de la Cour de cassation, juge du droit.",
+      "plan": [
+        {
+          "title": "I. Une double contrainte légale",
+          "children": [
+            {
+              "title": "A. L'obligation de juger (art. 4 C. civ.)",
+              "points": [
+                "Silence, obscurité, insuffisance de la loi : aucun prétexte",
+                "Sanction : le déni de justice",
+                "Responsabilité de l'État (art. L. 141-1 COJ)"
+              ]
+            },
+            {
+              "title": "B. L'interdiction de légiférer (art. 5 C. civ.)",
+              "points": [
+                "Pas d'arrêts de règlement",
+                "Réaction aux parlements d'Ancien Régime",
+                "Autorité relative de la chose jugée (art. 1355)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Une conciliation par l'interprétation",
+          "children": [
+            {
+              "title": "A. Interpréter à l'occasion d'une affaire",
+              "points": [
+                "Portalis : suivre, approfondir, consulter l'équité",
+                "Motifs de principe et dispositif : Morsang-sur-Orge",
+                "La portée jurisprudentielle se lit dans les motifs"
+              ]
+            },
+            {
+              "title": "B. Une interprétation encadrée",
+              "points": [
+                "Art. 12 CPC : juger en droit, exacte qualification",
+                "L'équité n'est pas une source autonome (sauf amiable compositeur)",
+                "Contrôle de la Cour de cassation, juge du droit"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas dire que le juge « crée la loi » : il interprète à l'occasion d'un litige, sans disposition générale.",
+        "Le dispositif règle le litige ; la portée de principe se cherche dans les motifs."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "L'article 4 du Code civil sanctionne le juge qui refuse de juger par :",
+        "choices": [
+          "La nullité du jugement",
+          "Le déni de justice",
+          "La forfaiture",
+          "L'arrêt de règlement"
+        ],
+        "answer": 1,
+        "why": "Le juge ne peut refuser de statuer sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi."
+      },
+      {
+        "q": "L'article 5 du Code civil interdit au juge :",
+        "choices": [
+          "D'interpréter la loi",
+          "De statuer par voie de disposition générale et réglementaire",
+          "De motiver ses décisions",
+          "De consulter l'équité"
+        ],
+        "answer": 1,
+        "why": "C'est l'interdiction des arrêts de règlement, héritée de la réaction contre les parlements d'Ancien Régime."
+      },
+      {
+        "q": "La « texture ouverte » du langage juridique est une idée de :",
+        "choices": [
+          "Kelsen",
+          "H. L. A. Hart",
+          "Portalis",
+          "Montesquieu"
+        ],
+        "answer": 1,
+        "why": "Hart montre que tout texte a un noyau de sens certain et une zone d'incertitude."
+      },
+      {
+        "q": "Selon l'article 12 du CPC, l'équité :",
+        "choices": [
+          "Permet toujours au juge d'écarter la loi",
+          "Peut guider l'interprétation mais n'est pas une source autonome, sauf mission d'amiable compositeur",
+          "Est interdite en toute matière",
+          "Prime sur les règles de droit"
+        ],
+        "answer": 1,
+        "why": "Le juge tranche conformément aux règles de droit ; il ne statue en équité que si les parties l'en chargent expressément."
+      },
+      {
+        "q": "Dans une décision de justice, la portée jurisprudentielle se recherche principalement dans :",
+        "choices": [
+          "Le dispositif",
+          "Les motifs",
+          "Les visas de procédure",
+          "Le nom des parties"
+        ],
+        "answer": 1,
+        "why": "Le dispositif règle le litige ; les motifs dégagent le principe, comme dans Morsang-sur-Orge."
+      }
+    ]
+  },
+  {
+    "id": "intro-26",
+    "order": 26,
+    "title": "Les méthodes d'interprétation",
+    "teaser": "Exégèse, système, finalité, libre recherche : quatre façons de faire parler un texte, testées sur le mariage de Bègles.",
+    "minutes": 6,
+    "brief": [
+      "L'interprétation détermine la **majeure** du syllogisme (la règle et son sens), la qualification en détermine la **mineure** (les faits juridiquement pertinents), la conclusion en déduit la conséquence. Choisir le sens d'une règle relève donc d'une **argumentation**, pas d'une simple déduction. Deux conceptions s'opposent : la conception **déclarative** (**Demolombe**, *Cours de Code Napoléon*, 1869) veut découvrir le sens exact de la loi, mais la rapidité des transformations de la société industrielle en révèle les limites (**Batbie**, 1866) ; la conception **volontariste** (**Cardozo**, juge américain) voit dans l'interprétation un choix entre plusieurs sens possibles. Position intermédiaire : le juge choisit, mais **sous la contrainte** du texte, des normes supérieures, des précédents et de l'obligation de motiver.",
+      "Quatre méthodes. La **méthode exégétique** recherche le sens de la loi dans sa lettre, sa grammaire, le contexte de son adoption et les **travaux préparatoires** ; associée à l'École de l'Exégèse et à la sécurité juridique, elle peine devant une situation nouvelle. La **méthode systémique** interprète une disposition à partir de sa **place et de sa cohérence** dans l'ensemble du système juridique (autres articles, principes, hiérarchie des normes). La **méthode téléologique** recherche la **finalité** de la règle (*ratio legis*) : l'**article 9 du Code civil**, adopté en 1970, protège la vie privée face aux réseaux sociaux ou à la géolocalisation, qui n'existaient pas alors. La **libre recherche scientifique** de **François Gény** (*Méthode d'interprétation et sources en droit privé positif*, 1899) invite, lorsque la loi ne fournit pas la solution, à chercher des données historiques, sociales, économiques et des principes de justice, sans décision arbitraire.",
+      "Le **mariage de Bègles** (2004) montre ces méthodes à l'œuvre. Avant la loi du **17 mai 2013**, les anciens articles **75 et 144** du Code civil évoquaient « mari et femme » sans formuler expressément une condition de sexe. La lecture exégétique recherchait la volonté des rédacteurs de 1804 ; la lecture systémique analysait la cohérence du mariage et de la filiation ; la téléologie questionnait la fonction du mariage ; la libre recherche considérait les mœurs et les droits étrangers. La **Cour de cassation (Civ. 1re, 13 mars 2007, n° 05-16.627)** juge que, selon la loi française, le mariage est l'union d'un homme et d'une femme ; le législateur change la règle en 2013. Le choix interprétatif **précède** la conclusion du syllogisme. Entre plusieurs sens possibles, le juge préfère celui compatible avec la Constitution, les traités et le droit de l'Union (**interprétation conforme**) et pèse les conséquences de sa solution : plus le texte fixe un **seuil chiffré**, moins la marge est grande ; un **standard** (« raisonnable », « intérêt de l'enfant ») en laisse davantage.",
+      "Le raisonnement mobilise trois **arguments** : ***a pari*** (analogie : étendre la solution à une situation de même raison d'être), ***a contrario*** (un cas non prévu échappe à la règle visant un cas déterminé), ***a fortiori*** (appliquer à plus forte raison la règle là où son objectif s'impose davantage). Ce sont des outils, pas des preuves autonomes : des arguments opposés peuvent se défendre à partir d'un même silence du texte, d'où le retour à la *ratio legis*. L'**article 6 du Code civil** vise les conventions, mais l'ordre public peut, par analogie, limiter un acte unilatéral ; en revanche, en droit pénal, l'**article 111-4 du Code pénal** impose une **interprétation stricte** : pas d'extension analogique au détriment de la personne poursuivie. Les règles spéciales priment les générales, les exceptions s'interprètent strictement, l'**effet utile** favorise le sens qui donne une portée au texte — et **Mazeaud** invite à tempérer la logique par le bon sens."
+    ],
+    "keyPoints": [
+      "Interprétation = détermination de la majeure ; conception déclarative (Demolombe) / volontariste (Cardozo) / intermédiaire (choix sous contraintes).",
+      "Quatre méthodes : exégétique (lettre, travaux préparatoires), systémique (cohérence du système), téléologique (ratio legis, art. 9 C. civ.), libre recherche scientifique (Gény, 1899).",
+      "Bègles : Civ. 1re, 13 mars 2007, n° 05-16.627 (mariage = union d'un homme et d'une femme selon la loi d'alors), puis loi du 17 mai 2013 ; interprétation conforme ; seuil chiffré / standard.",
+      "Arguments a pari, a contrario, a fortiori ; interprétation stricte de la loi pénale (art. 111-4 C. pén.) ; spécial > général, exceptions strictes, effet utile."
+    ],
+    "definitions": [
+      {
+        "term": "Méthode exégétique",
+        "text": "Recherche du sens de la loi dans sa lettre, sa grammaire, le contexte de son adoption et les travaux préparatoires (École de l'Exégèse)."
+      },
+      {
+        "term": "Méthode téléologique",
+        "text": "Recherche de la finalité de la règle (ratio legis) plutôt que de sa seule lettre ; ex. : l'art. 9 C. civ. appliqué aux réseaux sociaux."
+      },
+      {
+        "term": "Libre recherche scientifique",
+        "text": "Méthode de F. Gény (1899) : quand la loi ne donne pas la solution, rechercher des données historiques, sociales, économiques et des principes de justice."
+      },
+      {
+        "term": "Raisonnement a contrario",
+        "text": "Argument qui déduit qu'un cas non prévu échappe à la règle visant un cas déterminé."
+      },
+      {
+        "term": "Interprétation conforme",
+        "text": "Choix, entre plusieurs sens possibles d'un texte, de celui qui est compatible avec la Constitution, les traités et le droit de l'Union."
+      }
+    ],
+    "exam": {
+      "kind": "dissertation",
+      "question": "Interpréter la loi : connaître ou choisir ?",
+      "concise": "La conception **déclarative** (Demolombe) fait de l'interprétation un acte de **connaissance** : découvrir le sens exact voulu par le législateur, par la **méthode exégétique** (lettre, grammaire, travaux préparatoires), au service de la sécurité juridique. Mais la société change plus vite que les textes (Batbie) et le langage a une « texture ouverte » (Hart) : l'interprétation devient un **choix** (Cardozo). Les méthodes **systémique**, **téléologique** (art. 9 C. civ. et réseaux sociaux) et la **libre recherche scientifique** de Gény ouvrent plusieurs sens possibles, comme le montre le mariage de **Bègles** (Civ. 1re, 13 mars 2007), où le choix interprétatif précède la conclusion du syllogisme. Ce choix n'est pourtant pas libre : il est contraint par le texte, les normes supérieures (**interprétation conforme**), la nature du texte (seuil chiffré ou standard), les règles de raisonnement (a pari, a contrario, a fortiori ; interprétation stricte en matière pénale, art. 111-4 C. pén.) et l'obligation de motiver.",
+      "plan": [
+        {
+          "title": "I. Interpréter, c'est d'abord connaître le texte",
+          "children": [
+            {
+              "title": "A. La conception déclarative",
+              "points": [
+                "Demolombe : découvrir le sens exact de la loi",
+                "La méthode exégétique et les travaux préparatoires",
+                "Un idéal de sécurité juridique"
+              ]
+            },
+            {
+              "title": "B. Les limites de la connaissance",
+              "points": [
+                "Le texte vieillit (Batbie) : situations nouvelles",
+                "La « texture ouverte » du langage (Hart)",
+                "Plusieurs méthodes, plusieurs sens possibles"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Interpréter, c'est choisir sous contraintes",
+          "children": [
+            {
+              "title": "A. Un choix révélé par les méthodes",
+              "points": [
+                "Systémique, téléologique (art. 9 C. civ.), libre recherche (Gény)",
+                "Bègles : le choix précède la conclusion",
+                "Cardozo : la conception volontariste"
+              ]
+            },
+            {
+              "title": "B. Un choix encadré",
+              "points": [
+                "Interprétation conforme aux normes supérieures",
+                "Seuil chiffré ou standard : une marge variable",
+                "Arguments a pari / a contrario / a fortiori ; art. 111-4 C. pén."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas oublier que Civ. 1re, 13 mars 2007 a refusé le mariage de personnes de même sexe : c'est la loi du 17 mai 2013 qui a changé la règle.",
+        "L'analogie (a pari) est interdite au détriment de la personne poursuivie en droit pénal (art. 111-4 C. pén.)."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La méthode qui recherche la finalité de la règle (ratio legis) est la méthode :",
+        "choices": [
+          "Exégétique",
+          "Systémique",
+          "Téléologique",
+          "Littérale"
+        ],
+        "answer": 2,
+        "why": "La méthode téléologique fait prévaloir le but de la règle sur sa lettre (ex. : art. 9 C. civ. appliqué aux réseaux sociaux)."
+      },
+      {
+        "q": "La « libre recherche scientifique » est associée à :",
+        "choices": [
+          "Demolombe",
+          "François Gény",
+          "Portalis",
+          "Cardozo"
+        ],
+        "answer": 1,
+        "why": "Gény, Méthode d'interprétation et sources en droit privé positif (1899)."
+      },
+      {
+        "q": "Dans l'affaire du mariage de Bègles, la Cour de cassation (Civ. 1re, 13 mars 2007) :",
+        "choices": [
+          "Valide le mariage au nom de l'article 8 de la CEDH",
+          "Juge que selon la loi française le mariage est l'union d'un homme et d'une femme",
+          "Renvoie une QPC au Conseil constitutionnel",
+          "Déclare l'article 144 inconventionnel"
+        ],
+        "answer": 1,
+        "why": "La Cour rejette le pourvoi ; c'est la loi du 17 mai 2013 qui ouvrira le mariage aux couples de même sexe."
+      },
+      {
+        "q": "L'argument a contrario consiste à :",
+        "choices": [
+          "Étendre la règle à un cas semblable",
+          "Déduire qu'un cas non prévu échappe à la règle visant un cas déterminé",
+          "Appliquer la règle à plus forte raison",
+          "Rechercher les travaux préparatoires"
+        ],
+        "answer": 1,
+        "why": "C'est l'inverse de l'analogie (a pari)."
+      },
+      {
+        "q": "L'article 111-4 du Code pénal impose :",
+        "choices": [
+          "Une interprétation téléologique de la loi pénale",
+          "Une interprétation stricte de la loi pénale",
+          "L'analogie au détriment de la personne poursuivie",
+          "La primauté de l'équité"
+        ],
+        "answer": 1,
+        "why": "La loi pénale est d'interprétation stricte : pas d'extension analogique au détriment de la personne poursuivie."
+      }
+    ]
+  },
+  {
+    "id": "intro-27",
+    "order": 27,
+    "title": "Créer par l'interprétation : jurisprudence et revirements",
+    "teaser": "Abus de droit, responsabilité du fait des choses, imprévision : quand l'interprétation fait naître des règles, et quand le juge revient sur sa position.",
+    "minutes": 5,
+    "brief": [
+      "L'interprétation peut **créer des règles**. L'arrêt ***Clément-Bayard*** (**Req., 3 août 1915**) juge que l'exercice du droit de propriété dans l'intention de nuire peut constituer un **abus de droit**. L'arrêt ***Jand'heur*** (**Ch. réunies, 13 févr. 1930**) tire de l'ancien article 1384, alinéa 1er (aujourd'hui **1242**), un principe général de **responsabilité du fait des choses**. Un arrêt de la chambre civile du **21 novembre 1911** consacre l'**obligation de sécurité** du transporteur. Les **troubles anormaux du voisinage**, construction jurisprudentielle, sont désormais consacrés à l'**article 1253 du Code civil**. Ces règles montrent la portée créatrice des motifs.",
+      "La création a ses **limites**, que le juge s'impose parfois lui-même. Dans l'arrêt ***Canal de Craponne*** (**Civ., 6 mars 1876**), la Cour refuse de réviser un contrat au motif que ses conditions économiques avaient profondément changé : c'est le refus de l'**imprévision**, maintenu pendant près de **140 ans** au nom de la force obligatoire du contrat. C'est le législateur qui dépasse cette limite : l'**ordonnance du 10 février 2016** introduit l'**article 1195 du Code civil**, qui, sous conditions, ouvre une renégociation et, en dernier recours, une adaptation ou une fin judiciaire du contrat lorsqu'un changement de circonstances imprévisible rend l'exécution excessivement onéreuse.",
+      "Un **revirement de jurisprudence** est la modification d'une interprétation jusque-là constante. La nouvelle interprétation s'applique en principe au **litige en cours**, donc à des faits antérieurs : c'est sa **rétroactivité naturelle**. À la différence d'une loi nouvelle, la jurisprudence est présentée comme précisant le sens de la règle existante ; la sécurité juridique ne consacre pas de **droit acquis à une jurisprudence figée** (**Civ. 1re, 21 mars 2000** ; **Civ. 2e, 3 févr. 2011, n° 09-16.364**).",
+      "Cette application immédiate peut priver une partie d'un droit qu'elle croyait pouvoir exercer. Exceptionnellement, la Cour **module dans le temps** les effets de son revirement, pour préserver notamment l'**accès au juge** (**Civ. 2e, 8 juill. 2004** ; **Ass. plén., 21 déc. 2006**). Le **rapport Molfessis** (2004, publié en 2005) propose d'organiser cette modulation. La **motivation enrichie** des arrêts, qui explique pourquoi la jurisprudence change, contribue à la prévisibilité du droit vivant."
+    ],
+    "keyPoints": [
+      "Créations jurisprudentielles : abus de droit (Clément-Bayard, Req., 3 août 1915), responsabilité du fait des choses (Jand'heur, Ch. réunies, 13 févr. 1930), obligation de sécurité du transporteur (Civ., 21 nov. 1911), troubles du voisinage (art. 1253).",
+      "Limite : refus de l'imprévision (Canal de Craponne, Civ., 6 mars 1876) pendant près de 140 ans, dépassé par l'art. 1195 C. civ. (ord. 10 févr. 2016).",
+      "Revirement : rétroactivité naturelle, pas de droit acquis à une jurisprudence figée (Civ. 1re, 21 mars 2000 ; Civ. 2e, 3 févr. 2011).",
+      "Modulation exceptionnelle dans le temps pour préserver l'accès au juge (Civ. 2e, 8 juill. 2004 ; Ass. plén., 21 déc. 2006) ; rapport Molfessis (2004-2005)."
+    ],
+    "definitions": [
+      {
+        "term": "Abus de droit",
+        "text": "Exercice d'un droit dans l'intention de nuire à autrui, sanctionné par le juge (Clément-Bayard, Req., 3 août 1915)."
+      },
+      {
+        "term": "Imprévision",
+        "text": "Changement de circonstances imprévisible rendant l'exécution d'un contrat excessivement onéreuse ; refusée par Canal de Craponne (1876), admise par l'art. 1195 C. civ. depuis 2016."
+      },
+      {
+        "term": "Revirement de jurisprudence",
+        "text": "Modification par une juridiction d'une interprétation jusque-là constante d'une règle de droit."
+      },
+      {
+        "term": "Rétroactivité naturelle du revirement",
+        "text": "Application de la nouvelle interprétation au litige en cours, donc à des faits antérieurs, car la jurisprudence est censée préciser le sens d'une règle existante."
+      },
+      {
+        "term": "Modulation dans le temps",
+        "text": "Décision exceptionnelle d'une cour de ne pas appliquer immédiatement son revirement, pour préserver notamment l'accès au juge."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Le juge peut-il créer des règles de droit par l'interprétation ? Illustrez par la jurisprudence.",
+      "concise": "Oui, mais à l'occasion d'un litige et dans certaines limites. L'interprétation a fait naître des règles majeures : l'**abus de droit** (*Clément-Bayard*, Req., 3 août 1915), la **responsabilité générale du fait des choses** tirée de l'ancien art. 1384 al. 1er (*Jand'heur*, Ch. réunies, 13 févr. 1930), l'**obligation de sécurité du transporteur** (Civ., 21 nov. 1911), les **troubles anormaux du voisinage**, aujourd'hui codifiés à l'art. 1253. Mais le juge s'impose parfois des limites : il refuse l'**imprévision** (*Canal de Craponne*, Civ., 6 mars 1876) pendant près de 140 ans, et c'est le législateur qui la consacre (art. 1195, ord. 10 févr. 2016). La création jurisprudentielle se manifeste enfin par les **revirements**, naturellement rétroactifs (pas de droit acquis à une jurisprudence figée : Civ. 2e, 3 févr. 2011), que la Cour module exceptionnellement dans le temps pour préserver l'accès au juge (Ass. plén., 21 déc. 2006).",
+      "plan": [
+        {
+          "title": "I. Une création réelle",
+          "children": [
+            {
+              "title": "A. Des règles nées des motifs",
+              "points": [
+                "Clément-Bayard (1915) : l'abus de droit",
+                "Jand'heur (1930) : la responsabilité du fait des choses",
+                "Obligation de sécurité du transporteur (1911)"
+              ]
+            },
+            {
+              "title": "B. Des créations consacrées par la loi",
+              "points": [
+                "Troubles anormaux du voisinage : art. 1253 C. civ.",
+                "L'ancien art. 1384 al. 1er devenu 1242",
+                "La jurisprudence, source vivante du droit"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Une création encadrée",
+          "children": [
+            {
+              "title": "A. Des limites que le juge s'impose",
+              "points": [
+                "Canal de Craponne (1876) : refus de l'imprévision",
+                "Près de 140 ans de force obligatoire du contrat",
+                "Le législateur dépasse la limite : art. 1195 (2016)"
+              ]
+            },
+            {
+              "title": "B. Le régime des revirements",
+              "points": [
+                "Rétroactivité naturelle (Civ. 2e, 3 févr. 2011)",
+                "Modulation exceptionnelle (Civ. 2e, 8 juill. 2004 ; Ass. plén., 21 déc. 2006)",
+                "Rapport Molfessis et motivation enrichie"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas confondre la rétroactivité naturelle d'un revirement avec celle, exceptionnelle et encadrée, d'une loi.",
+        "Canal de Craponne refuse la révision pour imprévision : c'est l'art. 1195 (2016) qui l'admet, pas un revirement."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "L'arrêt Clément-Bayard (Req., 3 août 1915) consacre :",
+        "choices": [
+          "La responsabilité du fait des choses",
+          "L'abus du droit de propriété",
+          "L'imprévision",
+          "L'obligation de sécurité du transporteur"
+        ],
+        "answer": 1,
+        "why": "Exercer son droit de propriété dans l'intention de nuire peut constituer un abus de droit."
+      },
+      {
+        "q": "L'arrêt Jand'heur (Ch. réunies, 13 févr. 1930) fonde :",
+        "choices": [
+          "Un principe général de responsabilité du fait des choses",
+          "La théorie de l'imprévision",
+          "Les troubles anormaux du voisinage",
+          "Le contrôle de conventionnalité"
+        ],
+        "answer": 0,
+        "why": "Il est tiré de l'ancien art. 1384 al. 1er, aujourd'hui art. 1242 C. civ."
+      },
+      {
+        "q": "L'arrêt Canal de Craponne (Civ., 6 mars 1876) :",
+        "choices": [
+          "Admet la révision judiciaire du contrat pour imprévision",
+          "Refuse de réviser le contrat malgré le changement des circonstances économiques",
+          "Crée l'abus de droit",
+          "Module un revirement dans le temps"
+        ],
+        "answer": 1,
+        "why": "La force obligatoire du contrat l'emporte ; l'imprévision n'est admise qu'avec l'art. 1195 (ord. 10 févr. 2016)."
+      },
+      {
+        "q": "Un revirement de jurisprudence s'applique en principe :",
+        "choices": [
+          "Uniquement aux faits postérieurs à l'arrêt",
+          "Au litige en cours, donc à des faits antérieurs",
+          "Seulement après publication au Journal officiel",
+          "Jamais aux contrats en cours"
+        ],
+        "answer": 1,
+        "why": "C'est sa rétroactivité naturelle : nul n'a de droit acquis à une jurisprudence figée."
+      },
+      {
+        "q": "La modulation dans le temps d'un revirement vise notamment à préserver :",
+        "choices": [
+          "L'autorité de la loi",
+          "L'accès au juge",
+          "Le secret des délibérés",
+          "La compétence du Conseil d'État"
+        ],
+        "answer": 1,
+        "why": "Civ. 2e, 8 juill. 2004 ; Ass. plén., 21 déc. 2006 : la Cour évite de priver une partie de son droit d'agir."
+      }
+    ]
+  },
+  {
+    "id": "intro-28",
+    "order": 28,
+    "title": "La preuve : enjeux, charge et présomptions",
+    "teaser": "Avoir un droit ne suffit pas : encore faut-il le prouver. Qui doit prouver, et comment la loi déplace la charge.",
+    "minutes": 5,
+    "brief": [
+      "***Idem est non esse aut non probari*** : c'est la même chose de ne pas être et de ne pas être prouvé. Un droit peut exister mais rester sans efficacité dans le procès faute de preuve. Il faut donc examiner qui doit prouver (la **charge**), avec quoi (les **procédés**) et sous quelles conditions (**admissibilité, licéité, loyauté**). L'**objet** de la preuve, ce sont les faits pertinents et contestés : selon l'adage ***Jura novit curia***, le juge connaît le droit et l'applique (art. 12 CPC) ; les faits admis, notoires ou légalement présumés ne nécessitent en principe pas de preuve directe. La coutume peut être établie par un **parère** (attestation d'usage) ; la teneur d'une loi étrangère applicable est recherchée par le juge avec le concours des parties (Civ. 1re, 28 juin 2005).",
+      "Deux **systèmes** de preuve existent. Dans la **preuve libre** (ou morale), les moyens sont libres et le juge apprécie leur valeur — ainsi l'**intime conviction** en matière pénale (art. 427 CPP). Dans la **preuve légale**, la loi impose certains procédés et fixe leur force probante, ce qui favorise la prévisibilité et la preuve préconstituée (ordonnance de **Moulins**, 1566 : « lettres passent témoins »). Le système civil français est **mixte** : liberté de principe (**art. 1358**), exigence d'un écrit dans certaines situations (**art. 1359**).",
+      "La **charge de la preuve** est posée par l'**article 1353 du Code civil** : « Celui qui réclame l'exécution d'une obligation doit la prouver. Réciproquement, celui qui se prétend libéré doit justifier le paiement ou le fait qui a produit l'extinction de son obligation. » L'**article 9 du CPC** ajoute que chaque partie doit prouver les faits nécessaires au succès de sa prétention. D'où deux adages : ***Actor incumbit probatio*** (la preuve incombe au demandeur) et ***Reus in excipiendo fit actor*** (le défendeur qui invoque un moyen de défense devient demandeur quant à ce moyen). Le bailleur qui réclame des loyers prouve le bail et le montant dû ; le locataire qui affirme avoir payé prouve le paiement. Si le juge reste dans le doute, il statue contre celui qui avait la charge de prouver : c'est le **risque de la preuve**. Le procès civil repose sur le **principe dispositif** : le juge peut ordonner des mesures d'instruction mais ne peut suppléer la carence d'une partie (art. 146, al. 2 CPC). La charge peut être **renversée** : selon l'arrêt ***Hédreul*** (**Civ. 1re, 25 févr. 1997, n° 94-19.685**), celui qui est légalement ou contractuellement tenu d'une obligation particulière d'information doit prouver qu'il l'a exécutée — le médecin doit prouver qu'il a informé son patient. Les parties peuvent aussi aménager la preuve par **convention** (**art. 1356**), dans certaines limites.",
+      "La **présomption légale** déplace l'objet de la preuve : selon l'**article 1354**, la présomption que la loi attache à certains actes ou faits en les tenant pour certains dispense celui au profit duquel elle existe d'en rapporter la preuve. Ainsi, l'enfant conçu ou né pendant le mariage a pour père le mari (art. 312) : le fait accessible (le mariage) fait présumer le fait difficile à établir (la paternité). Elle est **simple** lorsque la preuve contraire est admise par tout moyen, **mixte** lorsque la loi limite les moyens ou l'objet de la preuve contraire, **irréfragable** lorsqu'aucune preuve contraire n'est admise. Il ne faut pas la confondre avec la **présomption judiciaire** (ou du fait de l'homme), simple indice que le juge apprécie et qui doit être **grave, précis et concordant** (art. 1382) dans les matières où la preuve est libre."
+    ],
+    "keyPoints": [
+      "Idem est non esse aut non probari : sans preuve, un droit reste sans effet ; on prouve les faits, le juge connaît le droit (Jura novit curia, art. 12 CPC).",
+      "Systèmes : preuve libre (intime conviction, art. 427 CPP) / légale (Moulins, 1566) ; système civil mixte : art. 1358 (liberté) et 1359 (écrit).",
+      "Charge : art. 1353 C. civ. et art. 9 CPC ; actor incumbit probatio, reus in excipiendo fit actor ; le doute profite à celui qui n'avait pas la charge ; renversement par Hédreul (Civ. 1re, 25 févr. 1997).",
+      "Présomptions légales (art. 1354) : simple, mixte, irréfragable ; à distinguer des présomptions judiciaires graves, précises et concordantes (art. 1382)."
+    ],
+    "definitions": [
+      {
+        "term": "Actor incumbit probatio",
+        "text": "La preuve incombe au demandeur : celui qui réclame l'exécution d'une obligation doit la prouver (art. 1353 C. civ.)."
+      },
+      {
+        "term": "Reus in excipiendo fit actor",
+        "text": "Le défendeur qui invoque un moyen de défense devient demandeur quant à ce moyen et doit le prouver (ex. : le locataire qui prétend avoir payé)."
+      },
+      {
+        "term": "Présomption simple",
+        "text": "Présomption légale qui peut être renversée par la preuve contraire, apportée par tout moyen (art. 1354 C. civ.)."
+      },
+      {
+        "term": "Présomption irréfragable",
+        "text": "Présomption légale qui ne peut être renversée par aucune preuve contraire (art. 1354 C. civ.)."
+      },
+      {
+        "term": "Présomption judiciaire",
+        "text": "Indice laissé à l'appréciation du juge, qui doit être grave, précis et concordant, admis là où la preuve est libre (art. 1382 C. civ.)."
+      }
+    ],
+    "exam": {
+      "kind": "question de cours",
+      "question": "Sur qui pèse la charge de la preuve en droit civil, et comment peut-elle être déplacée ?",
+      "concise": "Le principe est posé par l'**article 1353 du Code civil** : celui qui réclame l'exécution d'une obligation doit la prouver ; celui qui se prétend libéré doit justifier le paiement ou le fait extinctif (voir aussi art. 9 CPC). La charge pèse donc sur le **demandeur** (*actor incumbit probatio*), mais le défendeur qui invoque un moyen de défense devient demandeur pour ce moyen (*reus in excipiendo fit actor*) : elle se répartit selon les allégations. En cas de doute, le juge statue contre celui qui avait la charge — c'est le **risque de la preuve**. Cette charge peut être **déplacée** : par la jurisprudence, qui la fait peser sur celui qui détient plus facilement les éléments (*Hédreul*, Civ. 1re, 25 févr. 1997 : le médecin prouve qu'il a informé) ; par les **conventions sur la preuve** (art. 1356), dans les limites légales ; surtout par les **présomptions légales** (art. 1354), simples, mixtes ou irréfragables, qui dispensent leur bénéficiaire de prouver le fait présumé (ex. : présomption de paternité, art. 312).",
+      "plan": [
+        {
+          "title": "I. Le principe : la charge pèse sur celui qui allègue",
+          "children": [
+            {
+              "title": "A. L'article 1353 du Code civil",
+              "points": [
+                "Celui qui réclame l'exécution prouve l'obligation",
+                "Celui qui se dit libéré prouve le paiement",
+                "Art. 9 CPC : prouver les faits nécessaires à sa prétention"
+              ]
+            },
+            {
+              "title": "B. Une charge répartie et un risque",
+              "points": [
+                "Actor incumbit probatio",
+                "Reus in excipiendo fit actor",
+                "Le doute profite à celui qui n'avait pas la charge"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Les déplacements de la charge",
+          "children": [
+            {
+              "title": "A. Par le juge et par les parties",
+              "points": [
+                "Hédreul (Civ. 1re, 25 févr. 1997) : obligation d'information",
+                "Conventions sur la preuve (art. 1356)",
+                "Limites : présomptions irréfragables, aveu, serment"
+              ]
+            },
+            {
+              "title": "B. Par la loi : les présomptions",
+              "points": [
+                "Art. 1354 : dispense de prouver le fait présumé",
+                "Simple, mixte ou irréfragable",
+                "Ex. : présomption de paternité (art. 312)"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas confondre présomption légale (elle s'impose au juge) et présomption judiciaire (simple indice apprécié par le juge).",
+        "La charge de la preuve ne pèse pas sur la même partie pour tout le procès : elle suit chaque allégation."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Selon l'article 1353 du Code civil, celui qui réclame l'exécution d'une obligation :",
+        "choices": [
+          "N'a rien à prouver",
+          "Doit la prouver",
+          "Bénéficie d'une présomption irréfragable",
+          "Doit prouver l'absence de paiement"
+        ],
+        "answer": 1,
+        "why": "C'est le principe actor incumbit probatio ; celui qui se prétend libéré prouve le paiement."
+      },
+      {
+        "q": "L'arrêt Hédreul (Civ. 1re, 25 févr. 1997) décide que :",
+        "choices": [
+          "Le patient doit prouver qu'il n'a pas été informé",
+          "Le médecin doit prouver qu'il a informé son patient",
+          "La preuve est libre en matière médicale",
+          "Le juge supplée la carence des parties"
+        ],
+        "answer": 1,
+        "why": "Celui qui est tenu d'une obligation particulière d'information doit prouver qu'il l'a exécutée."
+      },
+      {
+        "q": "Une présomption qui ne peut être renversée par aucune preuve contraire est dite :",
+        "choices": [
+          "Simple",
+          "Mixte",
+          "Irréfragable",
+          "Judiciaire"
+        ],
+        "answer": 2,
+        "why": "Art. 1354 C. civ. : la présomption irréfragable ne peut être renversée."
+      },
+      {
+        "q": "Les présomptions judiciaires doivent être :",
+        "choices": [
+          "Écrites et signées",
+          "Graves, précises et concordantes",
+          "Prévues par un décret",
+          "Confirmées par un serment"
+        ],
+        "answer": 1,
+        "why": "Art. 1382 C. civ. : ce sont des indices appréciés par le juge, dans les matières où la preuve est libre."
+      },
+      {
+        "q": "Si le juge reste dans le doute sur un fait déterminant :",
+        "choices": [
+          "Il ordonne d'office une nouvelle audience",
+          "Il statue contre la partie qui avait la charge de le prouver",
+          "Il statue en équité",
+          "Il renvoie l'affaire à la Cour de cassation"
+        ],
+        "answer": 1,
+        "why": "C'est le risque de la preuve : il pèse sur celui qui avait la charge."
+      }
+    ]
+  },
+  {
+    "id": "intro-29",
+    "order": 29,
+    "title": "La preuve : modes, admissibilité et loyauté",
+    "teaser": "Écrit, aveu, serment, témoignage : ce qui prouve, quand l'écrit est exigé, et ce que change le revirement du 22 décembre 2023.",
+    "minutes": 6,
+    "brief": [
+      "Les **preuves parfaites** ont une force fixée par la loi : **écrit** probant, **aveu judiciaire**, **serment décisoire**. Les **preuves imparfaites** sont librement appréciées par le juge : témoignages, présomptions judiciaires, aveu extrajudiciaire. Pour l'écrit, **nul ne peut se constituer de titre à soi-même** (**art. 1363**) : une facture établie unilatéralement ne prouve pas l'accord de son destinataire. L'**acte authentique**, reçu par un officier public compétent (notaire), fait foi **jusqu'à inscription de faux** pour ce que l'officier a personnellement accompli ou constaté (**art. 1369 et 1371**). L'**acte sous signature privée** fait foi entre ceux qui l'ont souscrit lorsqu'il est reconnu (art. 1372) ; il obéit à la règle du **double original** pour les contrats synallagmatiques (art. 1375) et, pour l'engagement unilatéral de payer une somme, exige la mention de la somme **en lettres et en chiffres** (art. 1376). L'**écrit électronique** a la même force que l'écrit papier si l'auteur est dûment identifié et l'intégrité du document garantie (**art. 1366** ; signature : art. 1367).",
+      "L'**aveu** est la reconnaissance d'un fait susceptible de produire des conséquences juridiques contre son auteur (art. 1383). L'**aveu judiciaire** fait foi contre celui qui l'a fait ; il est **indivisible** et **irrévocable**, sauf erreur de fait (**art. 1383-2**). L'aveu extrajudiciaire purement verbal n'est reçu que là où la preuve est libre. Le **serment décisoire** est déféré par une partie à l'autre et décide du litige : celui qui le refuse ou ne veut pas le référer **succombe dans sa prétention** (**art. 1385-2**). Le **témoignage** (art. 1381) et les **présomptions judiciaires** (art. 1382) relèvent du pouvoir souverain d'appréciation des juges du fond.",
+      "L'**admissibilité** dépend de la distinction entre **actes et faits juridiques**. Principe : la preuve peut être apportée **par tout moyen** (**art. 1358**). Mais l'acte juridique portant sur une somme ou valeur excédant **1 500 euros** doit être prouvé par **écrit** authentique ou sous signature privée (**art. 1359** ; décret du 15 juill. 1980) ; il est aussi interdit de prouver outre ou contre un écrit sans un autre écrit, et de contourner le seuil en fractionnant la demande. L'écrit est alors exigé *ad probationem* (pour la preuve), à distinguer de l'écrit *ad solemnitatem* (condition de validité). Exceptions : les **actes de commerce** se prouvent par tous moyens à l'égard des commerçants (art. L. 110-3 C. com.) ; l'exigence cède en cas d'**impossibilité matérielle ou morale** de se procurer un écrit, d'usage, ou de perte par force majeure (**art. 1360**, ex. : prêt entre proches). L'écrit peut être **suppléé** par l'aveu judiciaire, le serment décisoire ou un **commencement de preuve par écrit** corroboré (**art. 1361**) : écrit émanant de celui qui conteste l'acte et rendant vraisemblable ce qui est allégué (**art. 1362**) — par exemple un SMS reconnaissant un prêt, associé à un virement.",
+      "Reste la **licéité et la loyauté** de la preuve. Longtemps, l'enregistrement recueilli à l'insu de son auteur était écarté (**Ass. plén., 7 janv. 2011, n° 09-14.316**). Par un **revirement**, l'**Assemblée plénière (22 déc. 2023, n° 20-20.648)** juge que, dans un procès civil, l'illicéité ou la déloyauté n'entraîne plus nécessairement l'exclusion de la preuve : à la demande d'une partie, le juge met en balance le **droit à la preuve** et les droits opposés, en préservant l'équité de la procédure. Contrôle en deux étapes : la production doit être **indispensable** à l'exercice du droit à la preuve, et l'atteinte **strictement proportionnée** au but poursuivi (Com., 17 sept. 2025 ; Civ. 2e, 30 janv. 2025). **Méthode du cas pratique de preuve** : identifier le fait contesté et répartir la charge (art. 1353, présomptions) ; qualifier acte ou fait juridique ; déterminer les procédés admis (art. 1358 à 1362) ; vérifier force probante, licéité et loyauté ; conclure en tenant compte du risque du doute."
+    ],
+    "keyPoints": [
+      "Preuves parfaites (écrit, aveu judiciaire, serment décisoire) / imparfaites (témoignages, présomptions judiciaires) ; acte authentique (foi jusqu'à inscription de faux) ; écrit électronique (art. 1366).",
+      "Aveu judiciaire indivisible et irrévocable sauf erreur de fait (art. 1383-2) ; refus du serment décisoire = échec de la prétention (art. 1385-2).",
+      "Art. 1358 (tout moyen) / art. 1359 (écrit au-delà de 1 500 €) ; exceptions : commerce (L. 110-3), impossibilité (1360), suppléance (1361), commencement de preuve par écrit (1362).",
+      "Ass. plén., 22 déc. 2023 : une preuve déloyale peut être admise si elle est indispensable et l'atteinte strictement proportionnée (revirement de Ass. plén., 7 janv. 2011)."
+    ],
+    "definitions": [
+      {
+        "term": "Acte authentique",
+        "text": "Acte reçu, avec les solennités requises, par un officier public compétent (ex. : notaire) ; il fait foi jusqu'à inscription de faux (art. 1369 et 1371 C. civ.)."
+      },
+      {
+        "term": "Aveu judiciaire",
+        "text": "Reconnaissance d'un fait en justice, qui fait foi contre son auteur, indivisible et irrévocable sauf erreur de fait (art. 1383-2 C. civ.)."
+      },
+      {
+        "term": "Serment décisoire",
+        "text": "Serment déféré par une partie à l'autre, dont dépend la solution du litige : celui qui le refuse succombe dans sa prétention (art. 1385-2 C. civ.)."
+      },
+      {
+        "term": "Commencement de preuve par écrit",
+        "text": "Écrit émanant de celui qui conteste l'acte et rendant vraisemblable ce qui est allégué, qui doit être corroboré par un autre élément (art. 1361 et 1362 C. civ.)."
+      },
+      {
+        "term": "Droit à la preuve",
+        "text": "Droit d'une partie de produire les éléments nécessaires à sa prétention ; depuis Ass. plén., 22 déc. 2023, il peut justifier une preuve déloyale si elle est indispensable et l'atteinte strictement proportionnée."
+      }
+    ],
+    "exam": {
+      "kind": "cas pratique",
+      "question": "Paul a prêté 2 000 euros en espèces à son ami Hugo, sans écrit. Hugo nie le prêt. Paul dispose d'un SMS d'Hugo (« merci pour les 2 000, je te rembourse vite ») et d'un relevé montrant le retrait de 2 000 euros la veille. Paul peut-il prouver le prêt ?",
+      "concise": "**Charge** : Paul réclame l'exécution d'une obligation de remboursement, il doit la prouver (**art. 1353 C. civ.**). **Qualification** : le prêt est un **acte juridique** portant sur plus de **1 500 euros** : il doit en principe être prouvé par écrit (**art. 1359**) ; aucun écrit signé n'existe. Paul peut invoquer l'**impossibilité morale** de se procurer un écrit entre amis (**art. 1360**), que le juge apprécie concrètement. Surtout, l'écrit peut être **suppléé** par un **commencement de preuve par écrit** corroboré (**art. 1361**) : le SMS est un écrit, il émane d'Hugo, qui conteste l'acte, et rend vraisemblable le prêt (**art. 1362**) ; il est **corroboré** par le relevé de retrait. La preuve a été obtenue loyalement (message reçu par Paul) : pas besoin du contrôle de proportionnalité de l'Ass. plén. du 22 déc. 2023. **Conclusion** : Paul devrait pouvoir prouver le prêt.",
+      "plan": [
+        {
+          "title": "I. La charge et le régime de la preuve",
+          "children": [
+            {
+              "title": "A. La charge pèse sur Paul",
+              "points": [
+                "Art. 1353 : celui qui réclame l'exécution prouve",
+                "Fait contesté : l'existence du prêt",
+                "Risque du doute contre Paul"
+              ]
+            },
+            {
+              "title": "B. Un acte juridique soumis à l'écrit",
+              "points": [
+                "Prêt = acte juridique",
+                "Plus de 1 500 € : écrit exigé (art. 1359)",
+                "Pas d'écrit signé : le principe ne joue pas pour Paul"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Les moyens de surmonter l'absence d'écrit",
+          "children": [
+            {
+              "title": "A. L'impossibilité morale (art. 1360)",
+              "points": [
+                "Relation d'amitié",
+                "Appréciation concrète par le juge",
+                "Argument subsidiaire"
+              ]
+            },
+            {
+              "title": "B. Le commencement de preuve par écrit corroboré",
+              "points": [
+                "SMS : écrit émanant d'Hugo, rendant vraisemblable (art. 1362)",
+                "Corroboré par le relevé de retrait (art. 1361)",
+                "Preuve loyale : pas de contrôle de proportionnalité"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Ne pas oublier que le commencement de preuve par écrit doit émaner de l'adversaire et être corroboré par un autre élément.",
+        "Ne pas traiter un fait juridique (preuve libre) comme un acte juridique (écrit au-delà de 1 500 €), ni l'inverse."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Un acte juridique portant sur 2 000 euros doit en principe être prouvé :",
+        "choices": [
+          "Par tout moyen",
+          "Par écrit (art. 1359 C. civ.)",
+          "Par témoins uniquement",
+          "Par serment"
+        ],
+        "answer": 1,
+        "why": "Au-delà de 1 500 euros, l'écrit est exigé pour prouver l'acte juridique."
+      },
+      {
+        "q": "Le commencement de preuve par écrit doit :",
+        "choices": [
+          "Émaner de la personne qui conteste l'acte et rendre vraisemblable l'allégation",
+          "Être un acte authentique",
+          "Émaner de celui qui l'invoque",
+          "Être signé électroniquement"
+        ],
+        "answer": 0,
+        "why": "Art. 1362 : il doit en plus être corroboré par un autre élément (art. 1361)."
+      },
+      {
+        "q": "L'aveu judiciaire est :",
+        "choices": [
+          "Révocable à tout moment",
+          "Indivisible et irrévocable sauf erreur de fait",
+          "Laissé à l'appréciation du juge",
+          "Admis seulement en matière pénale"
+        ],
+        "answer": 1,
+        "why": "Art. 1383-2 C. civ."
+      },
+      {
+        "q": "Depuis l'arrêt d'Assemblée plénière du 22 décembre 2023, une preuve déloyale en matière civile :",
+        "choices": [
+          "Est toujours écartée",
+          "Est toujours admise",
+          "Peut être admise si elle est indispensable et l'atteinte strictement proportionnée",
+          "N'est admise qu'en matière commerciale"
+        ],
+        "answer": 2,
+        "why": "Le juge met en balance le droit à la preuve et les droits opposés."
+      },
+      {
+        "q": "Entre commerçants, les actes de commerce se prouvent :",
+        "choices": [
+          "Uniquement par acte authentique",
+          "Par tous moyens, sauf texte contraire",
+          "Par écrit au-delà de 1 500 euros",
+          "Par serment décisoire seulement"
+        ],
+        "answer": 1,
+        "why": "Art. L. 110-3 C. com. : la rapidité des échanges justifie un régime plus souple."
+      }
+    ]
+  },
+  {
+    "id": "intro-30",
+    "order": 30,
+    "title": "Conclusion : ordre juridique et État de droit",
+    "teaser": "Kelsen, Santi Romano, le réseau, le juge et la loi : ce qui fait tenir l'ordre juridique, et pourquoi l'État de droit en dépend.",
+    "minutes": 4,
+    "brief": [
+      "Trois modèles complémentaires décrivent l'ordre juridique. Le **normativisme** de **Kelsen** fonde la validité d'une norme sur sa conformité à la norme supérieure : c'est la hiérarchie des normes, garantie par les contrôles. L'**institutionnalisme** de **Santi Romano** (*L'ordre juridique*) voit dans toute organisation sociale durable et structurée une source de droit ; **Maurice Hauriou** en développe une version française, la théorie de l'institution. Le modèle du **réseau** (**Ost et van de Kerchove**) insiste sur les normes en réseau et le dialogue entre juridictions. Le pluralisme et le réseau ne font pas disparaître la hiérarchie : ils montrent que **plusieurs hiérarchies coexistent** et s'articulent ; le droit international peut former un ordre juridique même sans pouvoir étatique mondial.",
+      "La **loi** demeure un instrument essentiel de la démocratie, mais elle n'est plus souveraine : Constitution, droit de l'Union, traités et droits fondamentaux en limitent le contenu et l'application, et le **juge** en assure le respect, interprète la règle et contribue à son adaptation. L'**État de droit**, c'est la soumission de la puissance publique au droit : hiérarchie normative, indépendance des juridictions et garantie effective des droits fondamentaux limitent l'arbitraire. La censure constitutionnelle de la **loi Duplomb** (7 août 2025), le contrôle administratif (**A69**) et l'éviction de lois inconventionnelles (*Jacques Vabre*, *Nicolo*) l'illustrent. Critiquer les décisions de justice reste légitime ; refuser le principe même du contrôle juridictionnel remettrait en cause la logique de l'État de droit.",
+      "Un ordre juridique doit enfin concilier **stabilité** et **adaptation** : codification, réformes, droit transitoire et modulation des revirements répondent à ce double besoin de sécurité juridique et de progrès. **Rudolf von Ihering** (*La lutte pour le droit*, 1872) le résume : la paix est le but du droit, la lutte en est le moyen. Le droit ne se réduit ni à la loi ni au jugement : c'est un ensemble de règles, de pouvoirs, de raisonnements et de garanties dont l'application et l'effectivité exigent un travail permanent."
+    ],
+    "keyPoints": [
+      "Normativisme (Kelsen : validité par la norme supérieure) / institutionnalisme (Santi Romano ; Hauriou, théorie de l'institution) / réseau (Ost et van de Kerchove) : plusieurs hiérarchies coexistent.",
+      "La loi n'est plus souveraine : limitée par la Constitution, le droit de l'UE, les traités et les droits fondamentaux ; montée du juge.",
+      "État de droit : soumission de la puissance publique au droit (censure de la loi Duplomb, A69, Jacques Vabre, Nicolo).",
+      "Stabilité et adaptation ; Ihering, La lutte pour le droit (1872) : la paix est le but, la lutte le moyen."
+    ],
+    "definitions": [
+      {
+        "term": "Normativisme",
+        "text": "Théorie de Kelsen selon laquelle la validité d'une norme résulte de sa conformité à la norme supérieure, dans un ordre hiérarchisé."
+      },
+      {
+        "term": "Institutionnalisme",
+        "text": "Théorie de Santi Romano, développée en France par Maurice Hauriou, selon laquelle toute institution sociale durable et structurée produit du droit."
+      },
+      {
+        "term": "Modèle du réseau",
+        "text": "Représentation d'Ost et van de Kerchove : des normes en réseau et un dialogue entre juridictions, où plusieurs hiérarchies coexistent."
+      },
+      {
+        "term": "État de droit",
+        "text": "Soumission de la puissance publique au droit, assurée par la hiérarchie normative, l'indépendance des juridictions et la garantie effective des droits fondamentaux."
+      },
+      {
+        "term": "La lutte pour le droit",
+        "text": "Ouvrage de Rudolf von Ihering (1872) : la paix est le but du droit, la lutte en est le moyen."
+      }
+    ],
+    "exam": {
+      "kind": "dissertation",
+      "question": "La loi est-elle encore souveraine ?",
+      "concise": "La loi reste un **instrument essentiel de la démocratie** : expression de la volonté générale, elle traduit les choix politiques et occupe une place centrale dans la hiérarchie des normes décrite par **Kelsen**. Mais elle n'est **plus souveraine**. Elle est encadrée par des normes supérieures — Constitution, traités, droit de l'Union, droits fondamentaux — dont le respect est assuré par le **juge** : censure constitutionnelle (loi Duplomb, 7 août 2025), éviction des lois inconventionnelles (*Jacques Vabre*, *Nicolo*), contrôle administratif (A69). L'ordre juridique se pense désormais aussi en **institutions** (Santi Romano, Hauriou) et en **réseau** (Ost et van de Kerchove), où plusieurs hiérarchies coexistent. Ce recul relatif de la loi est la condition de l'**État de droit** : la soumission de toute puissance publique, législateur compris, au droit.",
+      "plan": [
+        {
+          "title": "I. La loi, instrument central de la démocratie",
+          "children": [
+            {
+              "title": "A. L'expression de choix politiques",
+              "points": [
+                "Volonté générale et choix de valeurs",
+                "Une place centrale dans la hiérarchie (Kelsen)",
+                "L'outil de la stabilité et des réformes"
+              ]
+            },
+            {
+              "title": "B. Une loi qui reste nécessaire",
+              "points": [
+                "Codification et droit transitoire",
+                "Le législateur peut dépasser une jurisprudence (art. 1195)",
+                "Ihering : la lutte pour le droit"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Une loi qui n'est plus souveraine",
+          "children": [
+            {
+              "title": "A. Des normes supérieures et un juge gardien",
+              "points": [
+                "Constitution, traités, droit de l'UE, droits fondamentaux",
+                "Censure de la loi Duplomb ; Jacques Vabre, Nicolo",
+                "Contrôle administratif : l'A69"
+              ]
+            },
+            {
+              "title": "B. Un ordre juridique pluraliste au service de l'État de droit",
+              "points": [
+                "Institutionnalisme : Santi Romano, Hauriou",
+                "Le réseau : Ost et van de Kerchove",
+                "L'État de droit : soumettre toute puissance publique au droit"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Le pluralisme et le réseau ne suppriment pas la hiérarchie : plusieurs hiérarchies coexistent.",
+        "Critiquer une décision de justice est légitime ; contester le principe même du contrôle juridictionnel remet en cause l'État de droit."
+      ]
+    },
+    "quiz": [
+      {
+        "q": "La théorie de l'institution a été développée en France par :",
+        "choices": [
+          "Kelsen",
+          "Maurice Hauriou",
+          "Portalis",
+          "Gény"
+        ],
+        "answer": 1,
+        "why": "Hauriou développe une théorie française de l'institution, proche de l'institutionnalisme de Santi Romano."
+      },
+      {
+        "q": "Pour le normativisme de Kelsen, une norme est valide lorsque :",
+        "choices": [
+          "Elle est effectivement appliquée",
+          "Elle est conforme à la norme supérieure",
+          "Elle correspond aux mœurs",
+          "Elle est juste"
+        ],
+        "answer": 1,
+        "why": "La validité résulte de l'appartenance à un ordre hiérarchisé et du respect de la norme supérieure."
+      },
+      {
+        "q": "Le modèle du réseau est associé à :",
+        "choices": [
+          "Ost et van de Kerchove",
+          "Durkheim et Lévy-Bruhl",
+          "Planiol et Ripert",
+          "Montesquieu et Rousseau"
+        ],
+        "answer": 0,
+        "why": "Il décrit des normes en réseau et un dialogue entre juridictions."
+      },
+      {
+        "q": "L'État de droit désigne :",
+        "choices": [
+          "La toute-puissance de la loi",
+          "La soumission de la puissance publique au droit",
+          "Le monopole du juge sur la création du droit",
+          "L'absence de contrôle juridictionnel"
+        ],
+        "answer": 1,
+        "why": "Il repose sur la hiérarchie normative, l'indépendance des juridictions et la garantie des droits fondamentaux."
+      },
+      {
+        "q": "Selon Ihering (La lutte pour le droit, 1872) :",
+        "choices": [
+          "La lutte est le but du droit",
+          "La paix est le but du droit, la lutte en est le moyen",
+          "Le droit est le produit spontané des mœurs",
+          "Le juge est la bouche de la loi"
+        ],
+        "answer": 1,
+        "why": "La formule résume le droit comme recherche et pratique de la justice."
+      }
+    ]
+  }
+]

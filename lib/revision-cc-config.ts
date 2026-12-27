@@ -29,11 +29,12 @@ export const REVISION_CC: Record<string, RevisionCCConfig> = {
       "histoire-07", "histoire-08", "histoire-09", "histoire-10", "histoire-11", "histoire-12",
       "histoire-13", "histoire-14", "histoire-15", "histoire-16", "histoire-17", "histoire-18",
     ],
-    // dates-01 à dates-06 : toute la frise "dates" (lib/corpus/parts/dates.*.json)
+    // dates-01 à dates-06 et dates-16 à dates-22 : toute la frise "dates" (lib/corpus/parts/dates.*.json)
     // qui relève de l'histoire du droit public, de l'Antiquité au Code civil
     // et ses réformes contemporaines — aucune leçon de la matière "dates"
     // rattachable à ce CC ne doit rester hors de la frise.
-    chronologieLessonIds: ["dates-01", "dates-02", "dates-03", "dates-04", "dates-05", "dates-06"],
+    chronologieLessonIds: ["dates-01", "dates-02", "dates-03", "dates-04", "dates-05", "dates-06",
+      "dates-16", "dates-17", "dates-18", "dates-19", "dates-20", "dates-21", "dates-22"],
   },
   constit: {
     id: "constit",
@@ -44,11 +45,12 @@ export const REVISION_CC: Record<string, RevisionCCConfig> = {
       "constit-05", "constit-06", "constit-07", "constit-08",
       "constit-09", "constit-10", "constit-11", "constit-12", "constit-13",
       "constit-14", "constit-15", "constit-16", "constit-17",
+      "constit-18", "constit-19", "constit-20", "constit-21", "constit-22", "constit-23", "constit-24", "constit-25",
     ],
-    // dates-07 (droit constitutionnel), dates-08 (bloc de conventionnalité)
-    // et dates-12 (État, nation, décentralisation) : les trois leçons de la
-    // matière "dates" qui relèvent du programme de constit.
-    chronologieLessonIds: ["dates-07", "dates-08", "dates-12"],
+    // dates-07 (droit constitutionnel), dates-08 (bloc de conventionnalité), dates-14 et dates-15 (élaboration des constitutions, régime américain)
+    // et dates-12 (État, nation, décentralisation) : les leçons de la
+    // matière "dates" qui relèvent du programme de constit (cinq avec dates-14 et dates-15).
+    chronologieLessonIds: ["dates-07", "dates-08", "dates-12", "dates-14", "dates-15"],
   },
   "intro-generale": {
     id: "intro-generale",
@@ -58,6 +60,7 @@ export const REVISION_CC: Record<string, RevisionCCConfig> = {
       "intro-01", "intro-02", "intro-03", "intro-04", "intro-05", "intro-06", "intro-07", "intro-08",
       "intro-09", "intro-10", "intro-11", "intro-12", "intro-13", "intro-14", "intro-15", "intro-16",
       "intro-17", "intro-18", "intro-19", "intro-20", "intro-21", "intro-22",
+      "intro-23", "intro-24", "intro-25", "intro-26", "intro-27", "intro-28", "intro-29", "intro-30",
     ],
     // dates-11 (construction européenne) et dates-13 (sources du droit) :
     // les deux leçons "dates" qui relèvent de l'intro générale au droit.
