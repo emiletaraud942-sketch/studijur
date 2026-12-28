@@ -63,6 +63,8 @@ export async function callModel(client: Anthropic, opts: CallOpts): Promise<stri
     } catch (err) {
       lastError = err;
       const status = (err as { status?: number })?.status;
+      // Les routes masquent l'erreur à l'étudiant : sans cette ligne, rien n'apparaît dans les logs Vercel.
+      console.error("Appel Claude refusé", model, status, (err as Error)?.message);
       // 404 = modèle inconnu : on tente le suivant. Toute autre erreur est réelle.
       if (status !== 404 && status !== 400) throw err;
     }
