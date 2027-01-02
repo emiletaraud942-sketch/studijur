@@ -15,22 +15,24 @@ function autorise(req: Request): boolean {
   return req.headers.get("authorization") === `Bearer ${attendu}`;
 }
 
-const SUJET = "Les CC et les partiels arrivent : révise un peu chaque jour";
+const SUJET = "Partiels de janvier : entraîne-toi sur des exercices type examen";
+
+const LIEN = "https://studijur.fr/entrainement/type-exam?utm_source=email&utm_medium=relance&utm_campaign=partiels-janvier";
 
 const HTML = `
   <p>Salut,</p>
-  <p>Les contrôles continus et les partiels approchent. Pas besoin de tout reprendre en une nuit : <strong>un peu chaque jour</strong> suffit, et StudiJur est fait pour ça.</p>
+  <p>Les partiels de janvier arrivent. Pour t'y préparer, StudiJur a maintenant des <strong>exercices au format de l'examen</strong>, corrigés par l'IA.</p>
   <ul style="padding-left:18px;line-height:1.6;">
-    <li><strong>Révise avec ce qui est déjà dans l'appli</strong> : le programme de L1 (introduction au droit, droit constitutionnel, organisation juridictionnelle, histoire du droit public, méthodologie) en séances de 5 minutes, avec définitions, question type examen corrigée et quiz.</li>
-    <li><strong>Ajoute tes propres cours au fur et à mesure</strong> : dépose un PDF ou une photo de ton polycopié, StudiJur en tire une leçon, un quiz et des flashcards (avec le pass 7 jours ou l'abonnement).</li>
-    <li><strong>Garde le rythme</strong> : une séance par jour, et un rappel le soir si tu l'actives dans ton profil.</li>
+    <li><strong>179 exercices</strong> : fiches d'arrêt, syllogismes, questions de cours, analyses de documents, cas pratiques et plans de dissertation, en introduction au droit, droit constitutionnel, histoire du droit, organisation juridictionnelle et méthodologie.</li>
+    <li><strong>Tu rédiges ta réponse, l'IA la corrige</strong> et te donne une note indicative, puis tu compares avec la réponse attendue. 2 corrections offertes, sans limite avec le pass 7 jours ou l'abonnement.</li>
+    <li><strong>Nouvelles leçons</strong> : régimes parlementaire et présidentiel, la preuve, l'interprétation de la loi, et les dates d'histoire du droit qui manquaient.</li>
   </ul>
   <p>
-    <a href="https://studijur.fr" style="display:inline-block;background:#1a2e22;color:#ffffff;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;">
-      Faire ma séance du jour →
+    <a href="${LIEN}" style="display:inline-block;background:#1a2e22;color:#ffffff;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;">
+      M'entraîner maintenant →
     </a>
   </p>
-  <p style="font-size:14px;">Tu as des cours à ajouter ? <a href="https://studijur.fr/mes-cours">Dépose-les ici</a>.</p>
+  <p style="font-size:14px;">Pas le temps aujourd'hui ? Une séance de 5 minutes sur <a href="https://studijur.fr">l'accueil</a> suffit pour garder le rythme.</p>
   <p style="color:#767676;font-size:13px;margin-top:28px;">
     Tu reçois cet email parce que tu as un compte StudiJur. Pour ne plus en recevoir, réponds simplement à ce message.
   </p>
@@ -75,7 +77,7 @@ export async function GET(req: Request) {
     if (data.users.length < 200) break;
   }
 
-  // Campagne ponctuelle de relance (voir la demande d'Émile du 08/11/2026) :
+  // Campagne ponctuelle de relance (demandes d'Émile du 08/11/2026 puis du 02/01/2027) :
   // contrairement au rappel quotidien automatique (app/api/cron/rappel/route.ts,
   // personnalisé par compte à rebours du CC le plus proche), celle-ci vise
   // tout le monde, y compris les comptes déjà abonnés au push.
