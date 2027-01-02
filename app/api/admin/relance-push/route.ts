@@ -16,8 +16,8 @@ function autorise(req: Request): boolean {
   return req.headers.get("authorization") === `Bearer ${attendu}`;
 }
 
-const TITRE = "Les CC approchent";
-const CORPS = "Une séance de 5 minutes aujourd'hui, ou dépose ton cours du jour. Un peu chaque jour suffit.";
+const TITRE = "Partiels : entraîne-toi comme le jour J";
+const CORPS = "Fiches d'arrêt, syllogismes, cas pratiques : rédige, l'IA te corrige. 10 minutes suffisent.";
 
 export async function GET(req: Request) {
   if (!autorise(req)) return NextResponse.json({ error: "Non autorisé." }, { status: 401 });
@@ -38,7 +38,7 @@ export async function GET(req: Request) {
     return NextResponse.json({ aEnvoyer: (abonnements ?? []).length });
   }
 
-  const charge = JSON.stringify({ titre: TITRE, corps: CORPS, url: "/" });
+  const charge = JSON.stringify({ titre: TITRE, corps: CORPS, url: "/entrainement/type-exam?utm_source=push&utm_campaign=partiels-janvier" });
   let envoyes = 0;
   const perimes: string[] = [];
 
